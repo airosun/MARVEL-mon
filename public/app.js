@@ -55,10 +55,10 @@
     const sex = gender === 'F' ? 'female' : gender === 'M' ? 'male' : null;
     const nonDefault = sex && window.GENDER && GENDER.image(id, gender, null);   // this gender has its own original art
     const pick = view => (sex && drawn.has(`${id}_${sex}_${view}`) && `${id}_${sex}_${view}`) || (!nonDefault && drawn.has(`${id}_${view}`) && `${id}_${view}`) || null;
-    // For now back views always use the front drawing mirrored; flip to true to use *_back drawings again.
+    // Your side shows the front sprite as-is (not mirrored); a *_back sprite is used if one exists.
     if (back && USE_DRAWN_BACKS) { const b = pick('back'); if (b) return { url: `/sprites/${b}.${sprExt(b)}`, flip: false, drawn: true }; }
     const fr = pick('front');
-    if (fr) return { url: `/sprites/${fr}.${sprExt(fr)}`, flip: back, drawn: true, h: (S.drawnH || {})[fr] || 0.9, hover: ((S.drawnH || {})._hover || []).includes(fr) };
+    if (fr) return { url: `/sprites/${fr}.${sprExt(fr)}`, flip: false, drawn: true, h: (S.drawnH || {})[fr] || 0.9, hover: ((S.drawnH || {})._hover || []).includes(fr) };
     const img = gender && window.GENDER ? GENDER.image(id, gender, full.image) : full.image;
     return { url: `/images/${encodeURIComponent(img)}`, flip: back, drawn: false };
   }

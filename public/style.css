@@ -775,7 +775,7 @@ a.goto:hover { text-decoration: underline; }
 .arena.doubles .mon.you.p0 { top: 100%; }
 .arena.doubles .mon.you.p1 { top: 102%; }
 .arena .mon.you .sprite.battle { width: 260px; height: 260px; transform: translateY(14%); }
-.arena .mon.you .sprite.battle.drawn { transform: translateY(calc(2.5% + var(--h, .9) * 26%)); }
+.arena .mon.you .sprite.battle.drawn { transform: translateY(calc(2.5% + var(--h, .9) * 18%)); }
 .arena.doubles .mon.you .sprite.battle { width: 200px; height: 200px; }
 @media (max-width: 600px) {
   .arena .mon.you .sprite.battle { width: 176px; height: 176px; }
