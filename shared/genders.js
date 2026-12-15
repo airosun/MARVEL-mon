@@ -136,6 +136,9 @@
  "blade": {
   "type": "M"
  },
+ "dracula": {
+  "type": "M"
+ },
  "angela": {
   "type": "F"
  },

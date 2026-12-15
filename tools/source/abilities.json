@@ -970,7 +970,7 @@
  },
  {
   "name": "God Butcher",
-  "desc": "Moves deal 1.3x damage to foes with a higher base stat total than Gorr.",
+  "desc": "Moves deal 1.3x damage to foes with a higher base stat total than Gorr, and 1.5x damage to God types.",
   "heroes": [
    "Gorr"
   ],
@@ -1003,5 +1003,23 @@
   ],
   "rogueCanCopy": true,
   "deadpoolCanRoll": true
+ },
+ {
+  "name": "Lord of the Vampires",
+  "desc": "Draining moves restore 1.5x as much HP.",
+  "heroes": [
+   "Dracula"
+  ],
+  "rogueCanCopy": true,
+  "deadpoolCanRoll": true
+ },
+ {
+  "name": "Children of the Night",
+  "desc": "A swarm of bats and wolves lowers the foes' Attack when he switches in (like Intimidate).",
+  "heroes": [
+   "Dracula"
+  ],
+  "rogueCanCopy": false,
+  "deadpoolCanRoll": false
  }
 ]

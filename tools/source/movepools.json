@@ -6814,5 +6814,221 @@
   "category": "Special",
   "power": 130,
   "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Bitter Blade",
+  "type": "Blood",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": "Vampiric sword strikes"
+ },
+ {
+  "hero": "Dracula",
+  "move": "Leech Life",
+  "type": "Blood",
+  "category": "Physical",
+  "power": 80,
+  "basedOn": "Blood Crystals (draining bites)"
+ },
+ {
+  "hero": "Dracula",
+  "move": "Drain Punch",
+  "type": "Blood",
+  "category": "Physical",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Super Fang",
+  "type": "Blood",
+  "category": "Physical",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Giga Drain",
+  "type": "Blood",
+  "category": "Special",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Draining Kiss",
+  "type": "Blood",
+  "category": "Special",
+  "power": 50,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Pain Split",
+  "type": "Blood",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Mean Look",
+  "type": "Dark",
+  "category": "Status",
+  "power": 0,
+  "basedOn": "Blood Manipulation grab"
+ },
+ {
+  "hero": "Dracula",
+  "move": "Obstruct",
+  "type": "Shield",
+  "category": "Status",
+  "power": 0,
+  "basedOn": "Blood Shield"
+ },
+ {
+  "hero": "Dracula",
+  "move": "Iron Defense",
+  "type": "Shield",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "U-turn",
+  "type": "Brawler",
+  "category": "Physical",
+  "power": 70,
+  "basedOn": "Bat Transformation escape"
+ },
+ {
+  "hero": "Dracula",
+  "move": "Revival Blessing",
+  "type": "God",
+  "category": "Status",
+  "power": 0,
+  "basedOn": "Eternal Night revive"
+ },
+ {
+  "hero": "Dracula",
+  "move": "Knock Off",
+  "type": "Dark",
+  "category": "Physical",
+  "power": 65,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Sucker Punch",
+  "type": "Dark",
+  "category": "Physical",
+  "power": 70,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Night Daze",
+  "type": "Dark",
+  "category": "Special",
+  "power": 85,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Foul Play",
+  "type": "Dark",
+  "category": "Physical",
+  "power": 95,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Taunt",
+  "type": "Dark",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Crunch",
+  "type": "Beast",
+  "category": "Physical",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Brave Bird",
+  "type": "Beast",
+  "category": "Physical",
+  "power": 120,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Roost",
+  "type": "Beast",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Roar",
+  "type": "Beast",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Hypnosis",
+  "type": "Psionic",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Psychic Fangs",
+  "type": "Psionic",
+  "category": "Physical",
+  "power": 85,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Swords Dance",
+  "type": "Weapon",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Bulk Up",
+  "type": "Brawler",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Substitute",
+  "type": "Magic",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
+ },
+ {
+  "hero": "Dracula",
+  "move": "Destiny Bond",
+  "type": "Dark",
+  "category": "Status",
+  "power": 0,
+  "basedOn": ""
  }
 ]

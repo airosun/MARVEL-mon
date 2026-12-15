@@ -38,7 +38,7 @@ def('Vampire Hunter', { vsType: { Blood: 1.5, Dark: 1.5 } });
 def('Monster Hunter', { vsType: { Beast: 1.5, Blood: 1.5, Dark: 1.5 } });
 def("Moon's Vengeance", { pinch: { type: 'God' } });
 def("Death's Embrace", { executioner: 1.3 });
-def('God Butcher', { godButcher: 1.3 });
+def('God Butcher', { godButcher: 1.3, vsType: { God: 1.5 } });
 def('Smartest Man Alive', { analytic: true });
 def(['Arsenal', 'Squirrel Army'], { skillLink: true });
 def('Psychic Stealth', { infiltrator: true });
@@ -55,7 +55,7 @@ def('Darkforce Hunger', { typeDrain: { Dark: 0.25 } });
 def(['Daywalker'], { drainAll: 0.125, statusImmune: ['brn'] });
 def('Vampiric', { drainAll: 0.125 });
 def('Draining Touch', { contactDrain: 0.25 });
-def('Kumiho Essence', { drainBoost: 1.5 });
+def(['Kumiho Essence', 'Lord of the Vampires'], { drainBoost: 1.5 });
 def(['Soul Gem', 'Feast'], { onKOHeal: 0.25 });
 
 // ---- Damage taken modifiers ----
@@ -109,7 +109,7 @@ def('Element Guns', { protean: true });
 def('Dance-Off', { dancer: true });
 
 // ---- Switch-in effects ----
-def('Too Cute', { intimidate: true });
+def(['Too Cute', 'Children of the Night'], { intimidate: true });
 def('God of Mischief', { illusion: true });
 def('Ice Queen', { startWeather: 'snow' });
 def(['Horn of Proteus', 'Goddess of the Storm'], { startWeather: 'rain' });

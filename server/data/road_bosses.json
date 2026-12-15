@@ -4095,7 +4095,7 @@
    },
    {
     "uid": "boss29-5",
-    "species": "venom",
+    "species": "dracula",
     "nature": "Adamant",
     "ivs": {
      "hp": 27,
@@ -4105,15 +4105,15 @@
      "spd": 31,
      "spe": 22
     },
-    "ability": "Feast",
+    "ability": "Children of the Night",
     "gender": "M",
     "moves": [
-     "Gunk Shot",
-     "Lash Out",
-     "Power Whip",
-     "Swords Dance"
+     "Bitter Blade",
+     "Drain Punch",
+     "Knock Off",
+     "Obstruct"
     ],
-    "item": "Codex of the Abyss"
+    "item": "Rocky Helmet"
    }
   ]
  },
@@ -4947,7 +4947,7 @@
    },
    {
     "uid": "boss35-5",
-    "species": "groot",
+    "species": "dracula",
     "nature": "Adamant",
     "ivs": {
      "hp": 30,
@@ -4957,13 +4957,13 @@
      "spd": 28,
      "spe": 28
     },
-    "ability": "I Am Groot",
+    "ability": "Children of the Night",
     "gender": "M",
     "moves": [
-     "Power Whip",
-     "Stone Edge",
-     "Body Press",
-     "Protect"
+     "Bitter Blade",
+     "Drain Punch",
+     "Knock Off",
+     "Obstruct"
     ],
     "item": "Focus Sash"
    }

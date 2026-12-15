@@ -4042,7 +4042,7 @@
   "abilities": [
    {
     "name": "God Butcher",
-    "desc": "Moves deal 1.3x damage to foes with a higher base stat total than Gorr."
+    "desc": "Moves deal 1.3x damage to foes with a higher base stat total than Gorr, and 1.5x damage to God types."
    }
   ],
   "hidden": {
@@ -4170,5 +4170,92 @@
   ],
   "notes": "",
   "image": "nightcrawler.webp"
+ },
+ {
+  "num": 56,
+  "id": "dracula",
+  "name": "Dracula",
+  "series": "Vanguard",
+  "role": "Vanguard",
+  "types": [
+   "Blood"
+  ],
+  "stats": {
+   "hp": 115,
+   "atk": 125,
+   "def": 100,
+   "spa": 75,
+   "spd": 90,
+   "spe": 65
+  },
+  "inGameHP": 650,
+  "abilities": [
+   {
+    "name": "Lord of the Vampires",
+    "desc": "Draining moves restore 1.5x as much HP."
+   }
+  ],
+  "hidden": {
+   "name": "Children of the Night",
+   "desc": "A swarm of bats and wolves lowers the foes' Attack when he switches in (like Intimidate)."
+  },
+  "signature": [
+   {
+    "move": "Bitter Blade",
+    "smash": "Vampiric sword strikes"
+   },
+   {
+    "move": "Leech Life",
+    "smash": "Blood Crystals (draining bites)"
+   },
+   {
+    "move": "Mean Look",
+    "smash": "Blood Manipulation grab"
+   },
+   {
+    "move": "Obstruct",
+    "smash": "Blood Shield"
+   },
+   {
+    "move": "U-turn",
+    "smash": "Bat Transformation escape"
+   },
+   {
+    "move": "Revival Blessing",
+    "smash": "Eternal Night revive"
+   }
+  ],
+  "learnset": [
+   "Bitter Blade",
+   "Leech Life",
+   "Drain Punch",
+   "Super Fang",
+   "Giga Drain",
+   "Draining Kiss",
+   "Pain Split",
+   "Mean Look",
+   "Obstruct",
+   "Iron Defense",
+   "U-turn",
+   "Revival Blessing",
+   "Knock Off",
+   "Sucker Punch",
+   "Night Daze",
+   "Foul Play",
+   "Taunt",
+   "Crunch",
+   "Brave Bird",
+   "Roost",
+   "Roar",
+   "Hypnosis",
+   "Psychic Fangs",
+   "Swords Dance",
+   "Bulk Up",
+   "Substitute",
+   "Destiny Bond",
+   "Protect"
+  ],
+  "notes": "",
+  "image": "dracula.webp"
  }
 ]

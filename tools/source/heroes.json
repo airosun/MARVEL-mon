@@ -2203,6 +2203,57 @@
   ]
  },
  {
+  "id": "dracula",
+  "num": 56,
+  "name": "Dracula",
+  "role": "Vanguard",
+  "types": [
+   "Blood"
+  ],
+  "inGameHP": 650,
+  "baseStats": {
+   "hp": 115,
+   "atk": 125,
+   "def": 100,
+   "spa": 75,
+   "spd": 90,
+   "spe": 65
+  },
+  "abilities": {
+   "0": "Lord of the Vampires",
+   "H": "Children of the Night"
+  },
+  "moves": [
+   "Bitter Blade",
+   "Leech Life",
+   "Drain Punch",
+   "Super Fang",
+   "Giga Drain",
+   "Draining Kiss",
+   "Pain Split",
+   "Mean Look",
+   "Obstruct",
+   "Iron Defense",
+   "U-turn",
+   "Revival Blessing",
+   "Knock Off",
+   "Sucker Punch",
+   "Night Daze",
+   "Foul Play",
+   "Taunt",
+   "Crunch",
+   "Brave Bird",
+   "Roost",
+   "Roar",
+   "Hypnosis",
+   "Psychic Fangs",
+   "Swords Dance",
+   "Bulk Up",
+   "Substitute",
+   "Destiny Bond"
+  ]
+ },
+ {
   "id": "hulk-bruce-banner-form",
   "num": "10b",
   "name": "Hulk (Bruce Banner form)",
