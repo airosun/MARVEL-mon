@@ -9,6 +9,7 @@ mirrored, so no back views are needed (a `<hero id>_back.webp` is still used if 
 - Ultimate Forms: `monster-hulk`, `darkchylde`, `the-hood-gun-demon-form`, `kumiho`, `endsong-inferno`,
   `feast-of-the-abyss`, `all-black-gorr` (each `_front`).
 - Battle-only looks: `the-hood-half-demon-form_front` (Demonic Energy) and `emma-frost-diamond-form_front` (Diamond Form).
+- `dracula_front` is ready for when Dracula joins the roster.
 - A hero or form with no sprite uses its official art from `public/images/` in battle.
 
 This folder is no longer used by the site; `npm run sprites` (tools/process_sprites.py) can still clean up
