@@ -6,8 +6,7 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Psychic",
-   "Fairy"
+   "Cosmic"
   ],
   "stats": {
    "hp": 80,
@@ -69,6 +68,8 @@
    "Calm Mind",
    "Recover",
    "Trick Room",
+   "Meteor Beam",
+   "Draco Meteor",
    "Protect"
   ],
   "notes": "",
@@ -81,8 +82,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Steel",
-   "Fighting"
+   "Brawler",
+   "Energy"
   ],
   "stats": {
    "hp": 80,
@@ -144,6 +145,8 @@
    "Bullet Punch",
    "Sucker Punch",
    "U-turn",
+   "Wild Charge",
+   "Thunder Punch",
    "Protect"
   ],
   "notes": "",
@@ -156,8 +159,7 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Electric"
+   "Gun"
   ],
   "stats": {
    "hp": 75,
@@ -176,7 +178,7 @@
   ],
   "hidden": {
    "name": "Widow's Bite",
-   "desc": "Electric moves have a 30% chance to paralyze."
+   "desc": "Energy moves have a 30% chance to paralyze."
   },
   "signature": [
    {
@@ -219,6 +221,7 @@
    "Focus Blast",
    "Feint",
    "U-turn",
+   "Snipe Shot",
    "Protect"
   ],
   "notes": "",
@@ -231,8 +234,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Fighting",
-   "Steel"
+   "Shield",
+   "Brawler"
   ],
   "stats": {
    "hp": 105,
@@ -294,6 +297,8 @@
    "Iron Defense",
    "Stone Edge",
    "Knock Off",
+   "Behemoth Bash",
+   "Psyshield Bash",
    "Protect"
   ],
   "notes": "",
@@ -306,7 +311,7 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Fairy"
+   "Light"
   ],
   "stats": {
    "hp": 80,
@@ -320,7 +325,7 @@
   "abilities": [
    {
     "name": "Eternal Bond",
-    "desc": "Cloak and Dagger tag in for each other. Before a Dark or Ghost move, Cloak (Dark, bulky) takes over; before a Fairy or Psychic move, Dagger (Fairy, fast attacker) takes over. With no ally, Ally Switch tags them. HP, status, boosts and item carry over."
+    "desc": "Cloak and Dagger tag in for each other. Before a Dark move, Cloak (Dark, bulky) takes over; before a Light move, Dagger (Light, fast attacker) takes over. With no ally, Ally Switch tags them. HP, status, boosts and item carry over."
    }
   ],
   "hidden": {
@@ -381,6 +386,7 @@
    "Calm Mind",
    "Light Screen",
    "Misty Terrain",
+   "Light of Ruin",
    "Protect"
   ],
   "notes": "",
@@ -393,8 +399,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Psychic",
-   "Ghost"
+   "Magic",
+   "Shield"
   ],
   "stats": {
    "hp": 110,
@@ -408,7 +414,7 @@
   "abilities": [
    {
     "name": "Sorcerer Supreme",
-    "desc": "Psychic and Ghost moves deal 1.2x damage."
+    "desc": "Magic and Shield moves deal 1.2x damage."
    }
   ],
   "hidden": {
@@ -456,6 +462,8 @@
    "Hex",
    "Focus Blast",
    "Psyshock",
+   "Mystical Fire",
+   "Flash Cannon",
    "Protect"
   ],
   "notes": "",
@@ -468,8 +476,7 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Grass",
-   "Rock"
+   "Nature"
   ],
   "stats": {
    "hp": 135,
@@ -543,8 +550,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Steel"
+   "Gun",
+   "Weapon"
   ],
   "stats": {
    "hp": 70,
@@ -606,6 +613,8 @@
    "U-turn",
    "Rapid Spin",
    "Sacred Sword",
+   "Triple Arrows",
+   "Thousand Arrows",
    "Protect"
   ],
   "notes": "",
@@ -618,8 +627,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Ghost",
-   "Dark"
+   "God",
+   "Gun"
   ],
   "stats": {
    "hp": 70,
@@ -681,6 +690,8 @@
    "Sucker Punch",
    "Taunt",
    "Ominous Wind",
+   "Judgment",
+   "Snipe Shot",
    "Protect"
   ],
   "notes": "",
@@ -693,8 +704,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Fighting",
-   "Poison"
+   "Brawler",
+   "Energy"
   ],
   "stats": {
    "hp": 115,
@@ -708,7 +719,7 @@
   "abilities": [
    {
     "name": "Puny Banner",
-    "desc": "At the end of a turn with HP below 1/3, reverts to Bruce Banner (Normal/Poison). Bruce turns back into Hulk once healed above 1/2 HP."
+    "desc": "At the end of a turn with HP below 1/3, reverts to Bruce Banner (Energy). Bruce turns back into Hulk once healed above 1/2 HP."
    }
   ],
   "hidden": {
@@ -756,6 +767,8 @@
    "Drain Punch",
    "Bulk Up",
    "Stomping Tantrum",
+   "Wild Charge",
+   "Thunder Punch",
    "Protect"
   ],
   "notes": "",
@@ -768,8 +781,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Dragon"
+   "Brawler",
+   "Magic"
   ],
   "stats": {
    "hp": 85,
@@ -833,6 +846,7 @@
    "Focus Energy",
    "Rapid Spin",
    "Low Kick",
+   "Spirit Break",
    "Protect"
   ],
   "notes": "",
@@ -845,8 +859,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Steel",
-   "Electric"
+   "Technology",
+   "Energy"
   ],
   "stats": {
    "hp": 70,
@@ -860,7 +874,7 @@
   "abilities": [
    {
     "name": "Arc Reactor",
-    "desc": "Immune to Electric moves; restores 1/4 max HP when hit by one (like Volt Absorb)."
+    "desc": "Immune to Energy moves; restores 1/4 max HP when hit by one (like Volt Absorb)."
    }
   ],
   "hidden": {
@@ -908,6 +922,7 @@
    "Flamethrower",
    "Volt Switch",
    "Charge",
+   "Electro Shot",
    "Protect"
   ],
   "notes": "",
@@ -920,8 +935,7 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Water",
-   "Ground"
+   "Water"
   ],
   "stats": {
    "hp": 75,
@@ -995,8 +1009,8 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Dark",
-   "Ice"
+   "God",
+   "Magic"
   ],
   "stats": {
    "hp": 80,
@@ -1058,6 +1072,8 @@
    "Trick",
    "Snarl",
    "Parting Shot",
+   "Judgment",
+   "Mystical Fire",
    "Protect"
   ],
   "notes": "",
@@ -1070,8 +1086,7 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Ice",
-   "Fairy"
+   "Crystal"
   ],
   "stats": {
    "hp": 80,
@@ -1145,8 +1160,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Dark",
-   "Psychic"
+   "Weapon",
+   "Dark"
   ],
   "stats": {
    "hp": 75,
@@ -1220,7 +1235,7 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Steel"
+   "Shield"
   ],
   "stats": {
    "hp": 110,
@@ -1234,12 +1249,12 @@
   "abilities": [
    {
     "name": "Master of Magnetism",
-    "desc": "Prevents Steel-type foes from switching out (like Magnet Pull)."
+    "desc": "Prevents Technology-type foes from switching out (like Magnet Pull)."
    }
   ],
   "hidden": {
    "name": "Electromagnetic Field",
-   "desc": "Steel moves deal 1.5x damage (like Steelworker)."
+   "desc": "Shield moves deal 1.5x damage (like Steelworker)."
   },
   "signature": [
    {
@@ -1294,8 +1309,8 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Psychic",
-   "Bug"
+   "Nature",
+   "Cosmic"
   ],
   "stats": {
    "hp": 75,
@@ -1357,6 +1372,7 @@
    "Quiver Dance",
    "Leech Seed",
    "Psyshock",
+   "Moonblast",
    "Protect"
   ],
   "notes": "",
@@ -1369,8 +1385,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Ghost"
+   "Weapon",
+   "God"
   ],
   "stats": {
    "hp": 75,
@@ -1384,7 +1400,7 @@
   "abilities": [
    {
     "name": "Moon's Vengeance",
-    "desc": "Ghost moves deal 1.5x damage when HP is below 1/3."
+    "desc": "God moves deal 1.5x damage when HP is below 1/3."
    }
   ],
   "hidden": {
@@ -1432,6 +1448,8 @@
    "Phantom Force",
    "Bulk Up",
    "Night Slash",
+   "Sacred Sword",
+   "Last Respects",
    "Protect"
   ],
   "notes": "",
@@ -1445,7 +1463,7 @@
   "role": "Duelist",
   "types": [
    "Water",
-   "Flying"
+   "Weapon"
   ],
   "stats": {
    "hp": 75,
@@ -1507,6 +1525,8 @@
    "Ice Beam",
    "Rain Dance",
    "Swords Dance",
+   "Smart Strike",
+   "Anchor Shot",
    "Protect"
   ],
   "notes": "",
@@ -1519,8 +1539,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Bug",
-   "Steel"
+   "Spider",
+   "Technology"
   ],
   "stats": {
    "hp": 110,
@@ -1594,8 +1614,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Psychic",
-   "Steel"
+   "Psionic",
+   "Weapon"
   ],
   "stats": {
    "hp": 70,
@@ -1669,8 +1689,7 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Dark",
-   "Normal"
+   "Gun"
   ],
   "stats": {
    "hp": 85,
@@ -1732,6 +1751,8 @@
    "Double-Edge",
    "Swords Dance",
    "Bullet Punch",
+   "Gunk Shot",
+   "Bullet Seed",
    "Protect"
   ],
   "notes": "",
@@ -1744,8 +1765,7 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Normal",
-   "Electric"
+   "Technology"
   ],
   "stats": {
    "hp": 75,
@@ -1807,6 +1827,9 @@
    "Tri Attack",
    "Spark",
    "U-turn",
+   "Iron Head",
+   "Magnet Bomb",
+   "Steel Beam",
    "Protect"
   ],
   "notes": "",
@@ -1819,7 +1842,7 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Psychic",
+   "Magic",
    "Dark"
   ],
   "stats": {
@@ -1894,8 +1917,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Bug",
-   "Fighting"
+   "Spider",
+   "Brawler"
   ],
   "stats": {
    "hp": 70,
@@ -1969,8 +1992,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Fairy"
+   "Nature",
+   "Beast"
   ],
   "stats": {
    "hp": 75,
@@ -2044,8 +2067,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Flying"
+   "Gun",
+   "Cosmic"
   ],
   "stats": {
    "hp": 75,
@@ -2107,6 +2130,9 @@
    "Fake Out",
    "Brave Bird",
    "Hyper Voice",
+   "Bullet Seed",
+   "Meteor Mash",
+   "Snipe Shot",
    "Protect"
   ],
   "notes": "",
@@ -2119,8 +2145,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Flying",
-   "Electric"
+   "Nature",
+   "Energy"
   ],
   "stats": {
    "hp": 70,
@@ -2139,7 +2165,7 @@
   ],
   "hidden": {
    "name": "Weather Witch",
-   "desc": "Electric and Flying moves deal 1.2x damage in any weather."
+   "desc": "Energy and Nature moves deal 1.2x damage in any weather."
   },
   "signature": [
    {
@@ -2194,8 +2220,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Electric",
-   "Fighting"
+   "God",
+   "Energy"
   ],
   "stats": {
    "hp": 100,
@@ -2214,7 +2240,7 @@
   ],
   "hidden": {
    "name": "Thorforce",
-   "desc": "Draws in Electric moves, is immune to them, and Attack rises by 1 stage when hit by one."
+   "desc": "Draws in Energy moves, is immune to them, and Attack rises by 1 stage when hit by one."
   },
   "signature": [
    {
@@ -2269,8 +2295,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Dark",
-   "Poison"
+   "Spider",
+   "Dark"
   ],
   "stats": {
    "hp": 120,
@@ -2284,7 +2310,7 @@
   "abilities": [
    {
     "name": "Symbiote",
-    "desc": "Takes 20% less damage from all moves, except Fire and sound-based moves, which deal 2x damage."
+    "desc": "Takes 20% less damage from all moves, except Energy and sound-based moves, which deal 2x damage."
    }
   ],
   "hidden": {
@@ -2344,8 +2370,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Steel",
-   "Dark"
+   "Gun",
+   "Technology"
   ],
   "stats": {
    "hp": 80,
@@ -2364,7 +2390,7 @@
   ],
   "hidden": {
    "name": "Cryo Stasis",
-   "desc": "Immune to Ice moves and freeze; restores 1/4 max HP when hit by an Ice move."
+   "desc": "Immune to Crystal moves and freeze; restores 1/4 max HP when hit by a Crystal move."
   },
   "signature": [
    {
@@ -2407,6 +2433,8 @@
    "Swords Dance",
    "Night Slash",
    "Flash Cannon",
+   "Gunk Shot",
+   "Bullet Seed",
    "Protect"
   ],
   "notes": "",
@@ -2419,8 +2447,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Steel"
+   "Weapon",
+   "Brawler"
   ],
   "stats": {
    "hp": 90,
@@ -2494,7 +2522,7 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Normal"
+   "Brawler"
   ],
   "stats": {
    "hp": 95,
@@ -2568,7 +2596,8 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Psychic"
+   "Light",
+   "Shield"
   ],
   "stats": {
    "hp": 80,
@@ -2630,6 +2659,8 @@
    "Calm Mind",
    "Force Palm",
    "Barrier",
+   "Dazzling Gleam",
+   "Flash Cannon",
    "Protect"
   ],
   "notes": "",
@@ -2642,8 +2673,7 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fire",
-   "Flying"
+   "Energy"
   ],
   "stats": {
    "hp": 70,
@@ -2657,7 +2687,7 @@
   "abilities": [
    {
     "name": "Flame On",
-    "desc": "Immune to Fire moves; when hit by one, his Fire moves get 1.5x power (like Flash Fire)."
+    "desc": "Immune to Energy moves; when hit by one, his Energy moves get 1.5x power (like Flash Fire)."
    }
   ],
   "hidden": {
@@ -2717,8 +2747,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Rock",
-   "Fighting"
+   "Crystal",
+   "Brawler"
   ],
   "stats": {
    "hp": 120,
@@ -2792,8 +2822,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Psychic",
-   "Rock"
+   "Psionic",
+   "Crystal"
   ],
   "stats": {
    "hp": 110,
@@ -2867,8 +2897,7 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Electric",
-   "Steel"
+   "Technology"
   ],
   "stats": {
    "hp": 70,
@@ -2930,6 +2959,7 @@
    "Discharge",
    "Volt Switch",
    "Nasty Plot",
+   "Electro Shot",
    "Protect"
   ],
   "notes": "",
@@ -2942,8 +2972,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fire",
-   "Psychic"
+   "Cosmic",
+   "Energy"
   ],
   "stats": {
    "hp": 75,
@@ -3005,6 +3035,8 @@
    "Expanding Force",
    "Calm Mind",
    "Shadow Ball",
+   "Moonblast",
+   "Draco Meteor",
    "Protect"
   ],
   "notes": "",
@@ -3017,8 +3049,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Dark",
-   "Steel"
+   "Weapon",
+   "Blood"
   ],
   "stats": {
    "hp": 90,
@@ -3037,7 +3069,7 @@
   ],
   "hidden": {
    "name": "Vampire Hunter",
-   "desc": "Moves deal 1.5x damage to Dark and Ghost types."
+   "desc": "Moves deal 1.5x damage to Blood and Dark types."
   },
   "signature": [
    {
@@ -3080,6 +3112,7 @@
    "Smart Strike",
    "Quick Attack",
    "Close Combat",
+   "Bitter Blade",
    "Protect"
   ],
   "notes": "",
@@ -3092,8 +3125,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Fighting",
-   "Flying"
+   "God",
+   "Weapon"
   ],
   "stats": {
    "hp": 95,
@@ -3107,7 +3140,7 @@
   "abilities": [
    {
     "name": "Angel of Heven",
-    "desc": "At full HP, Flying moves get +1 priority (like Gale Wings)."
+    "desc": "At full HP, God moves get +1 priority (like Gale Wings)."
    }
   ],
   "hidden": {
@@ -3167,8 +3200,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Dark"
+   "Brawler",
+   "Weapon"
   ],
   "stats": {
    "hp": 80,
@@ -3182,7 +3215,7 @@
   "abilities": [
    {
     "name": "Radar Sense",
-    "desc": "Ignores the target's evasion and accuracy drops; Normal and Fighting moves can hit Ghost types (like Mind's Eye)."
+    "desc": "Ignores the target's evasion and accuracy drops; its moves hit through type immunities (like Mind's Eye)."
    }
   ],
   "hidden": {
@@ -3226,6 +3259,7 @@
    "Bulk Up",
    "Feint",
    "Hone Claws",
+   "Smart Strike",
    "Protect"
   ],
   "notes": "",
@@ -3238,8 +3272,8 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Fairy",
-   "Fire"
+   "Energy",
+   "Weapon"
   ],
   "stats": {
    "hp": 70,
@@ -3301,6 +3335,7 @@
    "Sweet Kiss",
    "Nasty Plot",
    "Fake Out",
+   "Secret Sword",
    "Protect"
   ],
   "notes": "",
@@ -3313,7 +3348,8 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Fighting"
+   "Energy",
+   "Brawler"
   ],
   "stats": {
    "hp": 105,
@@ -3375,6 +3411,8 @@
    "Counter",
    "Body Press",
    "Bounce",
+   "Thunder Punch",
+   "Wild Charge",
    "Protect"
   ],
   "notes": "",
@@ -3387,8 +3425,8 @@
   "series": "Multi-Role",
   "role": "Multi-Role",
   "types": [
-   "Normal",
-   "Ghost"
+   "Gun",
+   "Weapon"
   ],
   "stats": {
    "hp": 90,
@@ -3449,7 +3487,9 @@
    "Fake Out",
    "Facade",
    "Spite",
-   "Last Resort"
+   "Last Resort",
+   "Gunk Shot",
+   "Bullet Seed"
   ],
   "notes": "",
   "image": "deadpool.webp"
@@ -3461,8 +3501,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Rock",
-   "Steel"
+   "Gun",
+   "Beast"
   ],
   "stats": {
    "hp": 70,
@@ -3481,7 +3521,7 @@
   ],
   "hidden": {
    "name": "Monster Hunter",
-   "desc": "Moves deal 1.5x damage to Dragon, Ghost and Dark types."
+   "desc": "Moves deal 1.5x damage to Beast, Blood and Dark types."
   },
   "signature": [
    {
@@ -3520,6 +3560,10 @@
    "Close Combat",
    "Bulldoze",
    "Heavy Slam",
+   "Gunk Shot",
+   "Spike Cannon",
+   "Body Slam",
+   "Crunch",
    "Protect"
   ],
   "notes": "",
@@ -3532,8 +3576,8 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Fairy",
-   "Fighting"
+   "Magic",
+   "Brawler"
   ],
   "stats": {
    "hp": 80,
@@ -3608,7 +3652,7 @@
   "role": "Duelist",
   "types": [
    "Dark",
-   "Normal"
+   "Brawler"
   ],
   "stats": {
    "hp": 75,
@@ -3682,8 +3726,7 @@
   "series": "Vanguard",
   "role": "Vanguard",
   "types": [
-   "Dragon",
-   "Fire"
+   "Beast"
   ],
   "stats": {
    "hp": 130,
@@ -3757,8 +3800,7 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Fighting"
+   "Energy"
   ],
   "stats": {
    "hp": 75,
@@ -3832,8 +3874,8 @@
   "series": "Strategist",
   "role": "Strategist",
   "types": [
-   "Electric",
-   "Fire"
+   "Energy",
+   "Blood"
   ],
   "stats": {
    "hp": 80,
@@ -3895,6 +3937,8 @@
    "Volt Switch",
    "Spark",
    "Explosion",
+   "Draining Kiss",
+   "Giga Drain",
    "Protect"
   ],
   "notes": "",
@@ -3908,7 +3952,7 @@
   "role": "Vanguard",
   "types": [
    "Dark",
-   "Fire"
+   "Gun"
   ],
   "stats": {
    "hp": 100,
@@ -3927,7 +3971,7 @@
   ],
   "hidden": {
    "name": "Levitation Boots",
-   "desc": "Immune to Ground moves (like Levitate)."
+   "desc": "Immune to ground-based moves like Earthquake (like Levitate)."
   },
   "signature": [
    {
@@ -3970,6 +4014,7 @@
    "Taunt",
    "Sucker Punch",
    "Infernal Parade",
+   "Snipe Shot",
    "Protect"
   ],
   "notes": "",
@@ -3982,8 +4027,8 @@
   "series": "Duelist",
   "role": "Duelist",
   "types": [
-   "Ghost",
-   "Steel"
+   "Dark",
+   "Weapon"
   ],
   "stats": {
    "hp": 90,
@@ -4058,7 +4103,7 @@
   "role": "Strategist",
   "types": [
    "Dark",
-   "Fairy"
+   "Light"
   ],
   "stats": {
    "hp": 80,
@@ -4120,6 +4165,7 @@
    "Heal Pulse",
    "Feint",
    "Throat Chop",
+   "Sunsteel Strike",
    "Protect"
   ],
   "notes": "",

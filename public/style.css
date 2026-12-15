@@ -2,9 +2,9 @@
   --bg: #0a0c12; --panel: #131722; --panel2: #1b2030; --line: #2a2f42; --text: #f2f3f7; --muted: #9097ab;
   --accent: #ffd21f; --accent2: #ec1d24; --good: #3ddc84; --warn: #ffcc4d; --bad: #ff5c5c;
   --radius: 12px; --mono: 'JetBrains Mono', ui-monospace, monospace;
-  --t-Normal: #a8a77a; --t-Fire: #ee8130; --t-Water: #6390f0; --t-Electric: #e0c020; --t-Grass: #5fbd4a; --t-Ice: #78cfcf;
-  --t-Fighting: #c22e28; --t-Poison: #a33ea1; --t-Ground: #d6b450; --t-Flying: #8f7fe8; --t-Psychic: #f95587; --t-Bug: #a6b91a;
-  --t-Rock: #b6a136; --t-Ghost: #735797; --t-Dragon: #6f35fc; --t-Dark: #705746; --t-Steel: #a0a0c0; --t-Fairy: #d685ad;
+  --t-Beast: #8B5A2B; --t-Blood: #7A0019; --t-Brawler: #B5462F; --t-Cosmic: #2E1A6B; --t-Crystal: #9EE3F0; --t-Dark: #2B2233;
+  --t-Energy: #FF7B1C; --t-God: #D4AF37; --t-Gun: #4F555C; --t-Light: #FFF2B3; --t-Magic: #B03FC9; --t-Nature: #4E9A3A;
+  --t-Psionic: #FF5FA8; --t-Shield: #3355CC; --t-Spider: #A6B91A; --t-Technology: #2FB8A0; --t-Water: #1F8FBF; --t-Weapon: #A7AEB6;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); font-family: Rubik, system-ui, sans-serif; font-size: 15px; }
@@ -53,6 +53,7 @@ main { padding: 16px; max-width: 1280px; margin: 0 auto; }
 .pill { font-size: 12px; padding: 2px 8px; border-radius: 99px; background: var(--panel2); color: var(--muted); }
 
 /* type chips & badges */
+.type.dk { color: #1a1720; text-shadow: none; }
 .type { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 2px 7px; border-radius: 5px; color: #fff; text-shadow: 0 1px 1px #0006; }
 .cat { font-size: 11px; padding: 2px 6px; border-radius: 5px; background: #080a10; color: var(--muted); }
 .badge { --c1: #555; --c2: #333; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: #fff; font-size: 15px; letter-spacing: -.03em; background: linear-gradient(135deg, var(--c1), var(--c2)); box-shadow: inset 0 -3px 0 #0003, 0 2px 6px #0005; text-shadow: 0 1px 2px #0008; flex-shrink: 0; }

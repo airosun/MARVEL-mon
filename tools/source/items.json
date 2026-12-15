@@ -98,7 +98,7 @@
  {
   "name": "Black Sludge",
   "category": "Standard",
-  "desc": "Each turn, if holder is a Poison type, restores 1/16 max HP; loses 1/8 if not.",
+  "desc": "Each turn, if holder is a Spider type, restores 1/16 max HP; loses 1/8 if not.",
   "restriction": null
  },
  {
@@ -116,7 +116,7 @@
  {
   "name": "Air Balloon",
   "category": "Standard",
-  "desc": "Holder is immune to Ground-type attacks. Pops when holder is hit.",
+  "desc": "Holder is immune to ground-based attacks like Earthquake. Pops when holder is hit.",
   "restriction": null
  },
  {
@@ -254,7 +254,7 @@
  {
   "name": "Terrain Extender",
   "category": "Standard",
-  "desc": "Holder's use of Electric/Grassy/Misty/Psychic Terrain lasts 8 turns instead of 5.",
+  "desc": "Holder's use of Electric/Misty/Psychic Terrain lasts 8 turns instead of 5.",
   "restriction": null
  },
  {
@@ -360,15 +360,15 @@
   "restriction": null
  },
  {
-  "name": "Silk Scarf",
+  "name": "Sacred Relic",
   "category": "Type boost",
-  "desc": "Holder's Normal-type attacks have 1.2x power.",
+  "desc": "Holder's God-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Charcoal",
   "category": "Type boost",
-  "desc": "Holder's Fire-type attacks have 1.2x power.",
+  "desc": "Holder's Energy-type attacks have 1.2x power.",
   "restriction": null
  },
  {
@@ -380,73 +380,73 @@
  {
   "name": "Magnet",
   "category": "Type boost",
-  "desc": "Holder's Electric-type attacks have 1.2x power.",
+  "desc": "Holder's Technology-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Miracle Seed",
   "category": "Type boost",
-  "desc": "Holder's Grass-type attacks have 1.2x power.",
+  "desc": "Holder's Nature-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Never-Melt Ice",
   "category": "Type boost",
-  "desc": "Holder's Ice-type attacks have 1.2x power.",
+  "desc": "Holder's Crystal-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Black Belt",
   "category": "Type boost",
-  "desc": "Holder's Fighting-type attacks have 1.2x power.",
+  "desc": "Holder's Brawler-type attacks have 1.2x power.",
   "restriction": null
  },
  {
-  "name": "Poison Barb",
+  "name": "Blood Vial",
   "category": "Type boost",
-  "desc": "Holder's Poison-type attacks have 1.2x power.",
+  "desc": "Holder's Blood-type attacks have 1.2x power.",
   "restriction": null
  },
  {
-  "name": "Soft Sand",
+  "name": "Stardust",
   "category": "Type boost",
-  "desc": "Holder's Ground-type attacks have 1.2x power.",
+  "desc": "Holder's Cosmic-type attacks have 1.2x power.",
   "restriction": null
  },
  {
-  "name": "Sharp Beak",
+  "name": "Feral Claw",
   "category": "Type boost",
-  "desc": "Holder's Flying-type attacks have 1.2x power.",
+  "desc": "Holder's Beast-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Twisted Spoon",
   "category": "Type boost",
-  "desc": "Holder's Psychic-type attacks have 1.2x power.",
+  "desc": "Holder's Psionic-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Silver Powder",
   "category": "Type boost",
-  "desc": "Holder's Bug-type attacks have 1.2x power.",
+  "desc": "Holder's Spider-type attacks have 1.2x power.",
   "restriction": null
  },
  {
-  "name": "Hard Stone",
+  "name": "Iron Plate",
   "category": "Type boost",
-  "desc": "Holder's Rock-type attacks have 1.2x power.",
+  "desc": "Holder's Shield-type attacks have 1.2x power.",
   "restriction": null
  },
  {
   "name": "Spell Tag",
   "category": "Type boost",
-  "desc": "Holder's Ghost-type attacks have 1.2x power.",
+  "desc": "Holder's Magic-type attacks have 1.2x power.",
   "restriction": null
  },
  {
-  "name": "Dragon Fang",
+  "name": "Hollow Points",
   "category": "Type boost",
-  "desc": "Holder's Dragon-type attacks have 1.2x power.",
+  "desc": "Holder's Gun-type attacks have 1.2x power.",
   "restriction": null
  },
  {
@@ -456,15 +456,15 @@
   "restriction": null
  },
  {
-  "name": "Metal Coat",
+  "name": "Whetstone",
   "category": "Type boost",
-  "desc": "Holder's Steel-type attacks have 1.2x power.",
+  "desc": "Holder's Weapon-type attacks have 1.2x power.",
   "restriction": null
  },
  {
-  "name": "Fairy Feather",
+  "name": "Prism Lens",
   "category": "Type boost",
-  "desc": "Holder's Fairy-type attacks have 1.2x power.",
+  "desc": "Holder's Light-type attacks have 1.2x power.",
   "restriction": null
  },
  {
@@ -482,7 +482,7 @@
  {
   "name": "Arc Reactor Core",
   "category": "Marvel",
-  "desc": "Restores 1/16 max HP at the end of each turn. Holder's Electric moves deal 1.1x damage.",
+  "desc": "Restores 1/16 max HP at the end of each turn. Holder's Energy moves deal 1.1x damage.",
   "restriction": null
  },
  {
@@ -500,19 +500,19 @@
  {
   "name": "Symbiote Fragment",
   "category": "Marvel",
-  "desc": "Holder's contact moves restore 1/8 of damage dealt, but it takes 1.5x damage from Fire moves.",
+  "desc": "Holder's contact moves restore 1/8 of damage dealt, but it takes 1.5x damage from Energy moves.",
   "restriction": null
  },
  {
   "name": "Darkhold",
   "category": "Marvel",
-  "desc": "Holder's Dark and Psychic moves deal 1.2x damage, but it loses 1/10 max HP after each attack.",
+  "desc": "Holder's Dark and Magic moves deal 1.2x damage, but it loses 1/10 max HP after each attack.",
   "restriction": null
  },
  {
   "name": "Mjolnir",
   "category": "Signature",
-  "desc": "Holder's Electric and Fighting moves deal 1.2x damage.",
+  "desc": "Holder's God and Energy moves deal 1.2x damage.",
   "restriction": "Thor only"
  },
  {

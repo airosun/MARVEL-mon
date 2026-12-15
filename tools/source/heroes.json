@@ -5,8 +5,7 @@
   "name": "Adam Warlock",
   "role": "Strategist",
   "types": [
-   "Psychic",
-   "Fairy"
+   "Cosmic"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -44,8 +43,8 @@
   "name": "Black Panther",
   "role": "Duelist",
   "types": [
-   "Steel",
-   "Fighting"
+   "Brawler",
+   "Energy"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -83,8 +82,7 @@
   "name": "Black Widow",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Electric"
+   "Gun"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -122,8 +120,8 @@
   "name": "Captain America",
   "role": "Vanguard",
   "types": [
-   "Fighting",
-   "Steel"
+   "Shield",
+   "Brawler"
   ],
   "inGameHP": 650,
   "baseStats": {
@@ -161,7 +159,7 @@
   "name": "Cloak & Dagger",
   "role": "Strategist",
   "types": [
-   "Fairy"
+   "Light"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -266,8 +264,8 @@
   "name": "Doctor Strange",
   "role": "Vanguard",
   "types": [
-   "Psychic",
-   "Ghost"
+   "Magic",
+   "Shield"
   ],
   "inGameHP": 650,
   "baseStats": {
@@ -305,8 +303,7 @@
   "name": "Groot",
   "role": "Vanguard",
   "types": [
-   "Grass",
-   "Rock"
+   "Nature"
   ],
   "inGameHP": 850,
   "baseStats": {
@@ -344,8 +341,8 @@
   "name": "Hawkeye",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Steel"
+   "Gun",
+   "Weapon"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -383,8 +380,8 @@
   "name": "Hela",
   "role": "Duelist",
   "types": [
-   "Ghost",
-   "Dark"
+   "God",
+   "Gun"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -422,8 +419,8 @@
   "name": "Hulk",
   "role": "Vanguard",
   "types": [
-   "Fighting",
-   "Poison"
+   "Brawler",
+   "Energy"
   ],
   "inGameHP": 700,
   "baseStats": {
@@ -464,8 +461,8 @@
   "name": "Iron Fist",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Dragon"
+   "Brawler",
+   "Magic"
   ],
   "inGameHP": 300,
   "baseStats": {
@@ -505,8 +502,8 @@
   "name": "Iron Man",
   "role": "Duelist",
   "types": [
-   "Steel",
-   "Electric"
+   "Technology",
+   "Energy"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -544,8 +541,7 @@
   "name": "Jeff the Land Shark",
   "role": "Strategist",
   "types": [
-   "Water",
-   "Ground"
+   "Water"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -583,8 +579,8 @@
   "name": "Loki",
   "role": "Strategist",
   "types": [
-   "Dark",
-   "Ice"
+   "God",
+   "Magic"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -622,8 +618,7 @@
   "name": "Luna Snow",
   "role": "Strategist",
   "types": [
-   "Ice",
-   "Fairy"
+   "Crystal"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -661,8 +656,8 @@
   "name": "Magik",
   "role": "Duelist",
   "types": [
-   "Dark",
-   "Psychic"
+   "Weapon",
+   "Dark"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -700,7 +695,7 @@
   "name": "Magneto",
   "role": "Vanguard",
   "types": [
-   "Steel"
+   "Shield"
   ],
   "inGameHP": 600,
   "baseStats": {
@@ -738,8 +733,8 @@
   "name": "Mantis",
   "role": "Strategist",
   "types": [
-   "Psychic",
-   "Bug"
+   "Nature",
+   "Cosmic"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -777,8 +772,8 @@
   "name": "Moon Knight",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Ghost"
+   "Weapon",
+   "God"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -817,7 +812,7 @@
   "role": "Duelist",
   "types": [
    "Water",
-   "Flying"
+   "Weapon"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -855,8 +850,8 @@
   "name": "Peni Parker",
   "role": "Vanguard",
   "types": [
-   "Bug",
-   "Steel"
+   "Spider",
+   "Technology"
   ],
   "inGameHP": 650,
   "baseStats": {
@@ -894,8 +889,8 @@
   "name": "Psylocke",
   "role": "Duelist",
   "types": [
-   "Psychic",
-   "Steel"
+   "Psionic",
+   "Weapon"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -933,8 +928,7 @@
   "name": "The Punisher",
   "role": "Duelist",
   "types": [
-   "Dark",
-   "Normal"
+   "Gun"
   ],
   "inGameHP": 300,
   "baseStats": {
@@ -972,8 +966,7 @@
   "name": "Rocket Raccoon",
   "role": "Strategist",
   "types": [
-   "Normal",
-   "Electric"
+   "Technology"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1011,7 +1004,7 @@
   "name": "Scarlet Witch",
   "role": "Duelist",
   "types": [
-   "Psychic",
+   "Magic",
    "Dark"
   ],
   "inGameHP": 250,
@@ -1050,8 +1043,8 @@
   "name": "Spider-Man",
   "role": "Duelist",
   "types": [
-   "Bug",
-   "Fighting"
+   "Spider",
+   "Brawler"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1089,8 +1082,8 @@
   "name": "Squirrel Girl",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Fairy"
+   "Nature",
+   "Beast"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1128,8 +1121,8 @@
   "name": "Star-Lord",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Flying"
+   "Gun",
+   "Cosmic"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1167,8 +1160,8 @@
   "name": "Storm",
   "role": "Duelist",
   "types": [
-   "Flying",
-   "Electric"
+   "Nature",
+   "Energy"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1206,8 +1199,8 @@
   "name": "Thor",
   "role": "Vanguard",
   "types": [
-   "Electric",
-   "Fighting"
+   "God",
+   "Energy"
   ],
   "inGameHP": 600,
   "baseStats": {
@@ -1245,8 +1238,8 @@
   "name": "Venom",
   "role": "Vanguard",
   "types": [
-   "Dark",
-   "Poison"
+   "Spider",
+   "Dark"
   ],
   "inGameHP": 750,
   "baseStats": {
@@ -1284,8 +1277,8 @@
   "name": "Winter Soldier",
   "role": "Duelist",
   "types": [
-   "Steel",
-   "Dark"
+   "Gun",
+   "Technology"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1323,8 +1316,8 @@
   "name": "Wolverine",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Steel"
+   "Weapon",
+   "Brawler"
   ],
   "inGameHP": 350,
   "baseStats": {
@@ -1362,7 +1355,7 @@
   "name": "Mister Fantastic",
   "role": "Duelist",
   "types": [
-   "Normal"
+   "Brawler"
   ],
   "inGameHP": 375,
   "baseStats": {
@@ -1400,7 +1393,8 @@
   "name": "Invisible Woman",
   "role": "Strategist",
   "types": [
-   "Psychic"
+   "Light",
+   "Shield"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1438,8 +1432,7 @@
   "name": "Human Torch",
   "role": "Duelist",
   "types": [
-   "Fire",
-   "Flying"
+   "Energy"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1477,8 +1470,8 @@
   "name": "The Thing",
   "role": "Vanguard",
   "types": [
-   "Rock",
-   "Fighting"
+   "Crystal",
+   "Brawler"
   ],
   "inGameHP": 725,
   "baseStats": {
@@ -1516,8 +1509,8 @@
   "name": "Emma Frost",
   "role": "Vanguard",
   "types": [
-   "Psychic",
-   "Rock"
+   "Psionic",
+   "Crystal"
   ],
   "inGameHP": 675,
   "baseStats": {
@@ -1555,8 +1548,7 @@
   "name": "Ultron",
   "role": "Strategist",
   "types": [
-   "Electric",
-   "Steel"
+   "Technology"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1594,8 +1586,8 @@
   "name": "Phoenix",
   "role": "Duelist",
   "types": [
-   "Fire",
-   "Psychic"
+   "Cosmic",
+   "Energy"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1633,8 +1625,8 @@
   "name": "Blade",
   "role": "Duelist",
   "types": [
-   "Dark",
-   "Steel"
+   "Weapon",
+   "Blood"
   ],
   "inGameHP": 350,
   "baseStats": {
@@ -1672,8 +1664,8 @@
   "name": "Angela",
   "role": "Vanguard",
   "types": [
-   "Fighting",
-   "Flying"
+   "God",
+   "Weapon"
   ],
   "inGameHP": 550,
   "baseStats": {
@@ -1711,8 +1703,8 @@
   "name": "Daredevil",
   "role": "Duelist",
   "types": [
-   "Fighting",
-   "Dark"
+   "Brawler",
+   "Weapon"
   ],
   "inGameHP": 300,
   "baseStats": {
@@ -1750,8 +1742,8 @@
   "name": "Gambit",
   "role": "Strategist",
   "types": [
-   "Fairy",
-   "Fire"
+   "Energy",
+   "Weapon"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1789,7 +1781,8 @@
   "name": "Rogue",
   "role": "Vanguard",
   "types": [
-   "Fighting"
+   "Energy",
+   "Brawler"
   ],
   "inGameHP": 625,
   "baseStats": {
@@ -1827,8 +1820,8 @@
   "name": "Deadpool",
   "role": "Multi-Role",
   "types": [
-   "Normal",
-   "Ghost"
+   "Gun",
+   "Weapon"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1866,8 +1859,8 @@
   "name": "Elsa Bloodstone",
   "role": "Duelist",
   "types": [
-   "Rock",
-   "Steel"
+   "Gun",
+   "Beast"
   ],
   "inGameHP": 250,
   "baseStats": {
@@ -1905,8 +1898,8 @@
   "name": "White Fox",
   "role": "Strategist",
   "types": [
-   "Fairy",
-   "Fighting"
+   "Magic",
+   "Brawler"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1945,7 +1938,7 @@
   "role": "Duelist",
   "types": [
    "Dark",
-   "Normal"
+   "Brawler"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -1983,8 +1976,7 @@
   "name": "Devil Dinosaur",
   "role": "Vanguard",
   "types": [
-   "Dragon",
-   "Fire"
+   "Beast"
   ],
   "inGameHP": 825,
   "baseStats": {
@@ -2022,8 +2014,7 @@
   "name": "Cyclops",
   "role": "Duelist",
   "types": [
-   "Normal",
-   "Fighting"
+   "Energy"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -2061,8 +2052,8 @@
   "name": "Jubilee",
   "role": "Strategist",
   "types": [
-   "Electric",
-   "Fire"
+   "Energy",
+   "Blood"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -2101,7 +2092,7 @@
   "role": "Vanguard",
   "types": [
    "Dark",
-   "Fire"
+   "Gun"
   ],
   "inGameHP": 550,
   "baseStats": {
@@ -2139,8 +2130,8 @@
   "name": "Gorr",
   "role": "Duelist",
   "types": [
-   "Ghost",
-   "Steel"
+   "Dark",
+   "Weapon"
   ],
   "inGameHP": 350,
   "baseStats": {
@@ -2179,7 +2170,7 @@
   "role": "Strategist",
   "types": [
    "Dark",
-   "Fairy"
+   "Light"
   ],
   "inGameHP": 275,
   "baseStats": {
@@ -2217,8 +2208,7 @@
   "name": "Hulk (Bruce Banner form)",
   "role": "Vanguard",
   "types": [
-   "Normal",
-   "Poison"
+   "Energy"
   ],
   "inGameHP": 200,
   "baseStats": {

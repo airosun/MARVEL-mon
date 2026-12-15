@@ -16,13 +16,13 @@ A Pokémon VGC-style battle site where every Marvel Rivals hero is a "mon" with 
 
 | Form | Hero | Item | Types | Ability |
 | --- | --- | --- | --- | --- |
-| Monster Hulk | Hulk | Gamma Bomb | Fighting / Poison | World Breaker: contact moves 1.3x, can't flinch, foes can't lower its stats |
-| Darkchylde | Magik | Limbo Bloodstone | Dark / Ghost | Queen of Limbo: Intimidate on transforming/entry, slicing moves 1.5x |
-| The Hood (Gun Demon Form) | The Hood | Dormammu's Cloak | Dark / Fire | Dormammu's Vessel: STAB is 2x (Adaptability) |
-| Kumiho | White Fox | Fox Bead | Fairy / Dark | Nine-Tailed Fox: heals 1/3 of damage dealt, contact may infatuate (30%) |
-| Endsong Inferno Phoenix | Phoenix | M'Kraan Shard | Fire / Psychic | Endsong: Fire and Psychic moves 1.3x, survives one KO hit with 1 HP |
-| Feast of the Abyss Venom | Venom | Codex of the Abyss | Dark / Poison | Feast of the Abyss: contact moves heal 1/3 of damage, KOs heal 1/4 |
-| All-Black Gorr | Gorr | All-Black Necrosword | Ghost / Dark | All-Black the Necrosword: Ghost moves 1.3x, each KO raises Attack |
+| Monster Hulk | Hulk | Gamma Bomb | Brawler / Energy | World Breaker: contact moves 1.3x, can't flinch, foes can't lower its stats |
+| Darkchylde | Magik | Limbo Bloodstone | Dark / Magic | Queen of Limbo: Intimidate on transforming/entry, slicing moves 1.5x |
+| The Hood (Gun Demon Form) | The Hood | Dormammu's Cloak | Dark / Energy | Dormammu's Vessel: STAB is 2x (Adaptability) |
+| Kumiho | White Fox | Fox Bead | Magic / Beast | Nine-Tailed Fox: heals 1/3 of damage dealt, contact may infatuate (30%) |
+| Endsong Inferno Phoenix | Phoenix | M'Kraan Shard | Cosmic / Psionic | Endsong: Cosmic and Energy moves 1.3x, survives one KO hit with 1 HP |
+| Feast of the Abyss Venom | Venom | Codex of the Abyss | Dark / Beast | Feast of the Abyss: contact moves heal 1/3 of damage, KOs heal 1/4 |
+| All-Black Gorr | Gorr | All-Black Necrosword | Dark / God | All-Black the Necrosword: Dark moves 1.3x, each KO raises Attack |
 
 The Hood's sprite switches to his Half-Demon look while Demonic Energy is active. Hulk must be Hulk (not Bruce Banner) to transform, and Monster Hulk never turns back into Bruce. Forms live in `shared/megas.js`; ability specs in `server/engine/abilities.js`.
 
@@ -42,7 +42,7 @@ The Hood's sprite switches to his Half-Demon look while Demonic Energy is active
 
 **Accounts:** sign in with a username and password (the **Sign in** button, top right) to save your roster, Strike Squads and daily Battle Pass rolls to your account, so they follow you to any device. You can still play as a guest: a guest's roster and teams are saved in that browser. When you sign in or create an account, that browser's roster, teams and today's Battle Pass rolls move into the account. Rolls already used that day still count, so switching accounts doesn't give extra rolls. Edits from another tab or device are picked up automatically. Each roster hero carries a server signature, so its nature, IVs and ability can't be edited before an Elite battle. Accounts have no email, so a forgotten password can't be reset from the site.
 
-**Hand-drawn sprites:** drawings on a white background go in `public/sprites-raw/` (named like `spider-man_front.png` / `spider-man_back.png`; see the README there). `npm run sprites` (`tools/process_sprites.py`) removes the white background, keeps each hero's size relative to its canvas, and lines everyone up on the same ground line in `public/sprites/`. Drawings are used only on the battlefield: front for the opponent's side, back for yours. The Herodex, Battler Cards and menus keep the official art, and so does any hero that hasn't been drawn yet.
+**Battle sprites:** the same sprites as Rivals Showdown, in `public/sprites/` as `<hero id>_front.webp` (see `public/sprites-raw/README.md` for form names). They're used only on the battlefield: as-is for the opponent's side, mirrored for yours. The Herodex, Battler Cards and menus keep the official art, and so does any hero that hasn't been drawn yet.
 
 **Battle screen:** a Pokémon-style field (opponents' heroes in the top right, yours seen from behind in the bottom left, each side on a platform, HP cards in the opposite corners) with animated turn playback (attacks, hits, faints, switches, stat changes) with a speed setting (normal, fast or off). Hover a move to see what it does. Tap a hero's image to target it, and every hero a move will hit flashes before you confirm. A **Type chart** button highlights the opposing heroes' types.
 
@@ -68,10 +68,16 @@ The **What is MARVEL-mon?** tab (`public/about.js`) is an in-site guide to every
 
 You can battle the CPU, find a random opponent (queues are separate for each mode and format), challenge an online player, or watch live matches. The home page shows the **most used heroes** today and all time. Each battle has its own chat.
 
+## Types
+
+MARVEL-mon has its own 18 types: Beast, Blood, Brawler, Cosmic, Crystal, Dark, Energy, God, Gun, Light, Magic, Nature, Psionic, Shield, Spider, Technology, Water and Weapon. The chart, colors and the one immunity (Blood can't hurt Technology) are in `shared/dex.js`.
+
+Moves are still real Pokémon moves. Each one keeps its Pokémon type as `origType` and gets a MARVEL-mon type from the `RETYPE` table at the bottom of `shared/moves.js` (anything not listed takes the default for its old type: Fire/Electric → Energy, Grass/Ground/Flying → Nature, Ice/Rock → Crystal, Bug/Poison → Spider, Ghost → Dark, Dragon → Beast, Steel → Technology, Fairy → Light, Normal/Fighting → Brawler). Type rules follow from that: Energy can't be burned or paralyzed, Spider and Technology can't be poisoned, Crystal can't be frozen and gets the snow Defense boost, Dark heroes can't be trapped, Nature heroes ignore powder moves and Leech Seed, Stealth Rock is Crystal-type, sun boosts Energy, and Earthquake-style moves (old Ground moves) still miss floating heroes. The type-boost items that had no fitting name were renamed (Sacred Relic, Blood Vial, Stardust, Feral Claw, Iron Plate, Hollow Points, Whetstone, Prism Lens); saved teams holding an old name get the new item.
+
 ## Marvel mechanics
 
-- **Hulk / Puny Banner:** below 1/3 HP at the end of a turn, Hulk turns back into **Bruce Banner** (Normal/Poison, frail but fast). Healed back above 1/2 HP, Bruce turns into Hulk again. HP percentage is kept, and Bruce uses Hulk's chosen moves.
-- **Cloak & Dagger:** one hero that starts each battle as Dagger. *Eternal Bond* tags Cloak (Dark, bulky) in before Dark/Ghost moves and Dagger (Fairy, fast attacker) in before Fairy/Psychic moves. *Light and Darkforce* swaps them at the end of every turn and heals the incoming partner 1/16. Ally Switch tags them in singles. HP, status, boosts and item carry over.
+- **Hulk / Puny Banner:** below 1/3 HP at the end of a turn, Hulk turns back into **Bruce Banner** (Energy, frail but fast). Healed back above 1/2 HP, Bruce turns into Hulk again. HP percentage is kept, and Bruce uses Hulk's chosen moves.
+- **Cloak & Dagger:** one hero that starts each battle as Dagger. *Eternal Bond* tags Cloak (Dark, bulky) in before Dark moves and Dagger (Light, fast attacker) in before Light moves. *Light and Darkforce* swaps them at the end of every turn and heals the incoming partner 1/16. Ally Switch tags them in singles. HP, status, boosts and item carry over.
 - **Rogue / Power Absorption:** copies the foe's ability on entry, but only abilities checked as copyable in the design sheet (`shared/abilityrules.js`). Anything else makes it fail.
 - **Deadpool / Fourth Wall:** rolls a random ability on entry from the abilities checked as rollable.
 - **Phoenix Force, Cocoon, Diamond Form, Demonic Energy, God Butcher, Bad Luck** and the other lore abilities are described in the in-site guide and implemented in `server/engine/abilities.js`.

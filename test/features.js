@@ -117,7 +117,7 @@ function pvp(timed = true) {
     const base = calc({ attacker: { species: 'captain-america', move: 'Flamethrower' }, defender: { species: 'spider-man' } });
     const sun = calc({ attacker: { species: 'captain-america', move: 'Flamethrower' }, defender: { species: 'spider-man' }, field: { weather: 'sun' } });
     assert(base.min < base.max); assert(Math.abs(sun.max / base.max - 1.5) < 0.03);
-    assert.equal(calc({ attacker: { species: 'captain-america', move: 'Earthquake' }, defender: { species: 'human-torch' } }).max, 0);
+    assert.equal(calc({ attacker: { species: 'captain-america', move: 'Earthquake' }, defender: { species: 'human-torch', item: 'Air Balloon' } }).max, 0);
     const scr = calc({ attacker: { species: 'captain-america', move: 'Flamethrower' }, defender: { species: 'spider-man' }, field: { lightscreen: true } });
     assert(Math.abs(scr.max / base.max - 0.5) < 0.03);
     const mj = calc({ attacker: { species: 'thor', move: 'Thunder Punch', item: 'Mjolnir' }, defender: { species: 'captain-america' } });

@@ -1,12 +1,15 @@
 # Battle sprites
 
-Put battle sprites here as `<hero id>_front.png` and `<hero id>_back.png`, either already transparent
-or on a plain white background, then run `npm run sprites`. The processed sprites go to `public/sprites/`
-and are used on the battlefield and in the Herodex (click a sprite there to see it large).
+Battle sprites now live straight in `public/sprites/` as `<hero id>_front.webp` (or `.png`), transparent, with the
+hero standing on the bottom edge. They're the same sprites as Rivals Showdown. Your own side uses the front view
+mirrored, so no back views are needed (a `<hero id>_back.webp` is still used if you add one).
 
-- Forms: Bruce Banner is `bruce-banner_*`, Cloak is `cloak-form_*` (Dagger, the base form, uses `cloak-and-dagger_*`).
-- Alternate genders: `<hero id>_female_front.png` (or `_male_`). `loki_female_*` is Lady Loki.
-- Ultimate Forms: `monster-hulk_*`, `darkchylde_*`, `the-hood-gun-demon-form_*`, `kumiho_*`, `endsong-inferno_*`,
-  `feast-of-the-abyss_*`, `all-black-gorr_*`.
-- The Hood's Half-Demon State (Demonic Energy) uses `the-hood-half-demon-form_*` while it lasts. Sprites for a
-  form that doesn't exist yet are skipped until it's added, then picked up.
+- Forms: Bruce Banner is `bruce-banner_front`, Cloak is `cloak-form_front` (Dagger, the base form, uses `cloak-and-dagger_front`).
+- Lady Loki: `loki_female_front`.
+- Ultimate Forms: `monster-hulk`, `darkchylde`, `the-hood-gun-demon-form`, `kumiho`, `endsong-inferno`,
+  `feast-of-the-abyss`, `all-black-gorr` (each `_front`).
+- Battle-only looks: `the-hood-half-demon-form_front` (Demonic Energy) and `emma-frost-diamond-form_front` (Diamond Form).
+- A hero or form with no sprite uses its official art from `public/images/` in battle.
+
+This folder is no longer used by the site; `npm run sprites` (tools/process_sprites.py) can still clean up
+drawings on a white background if you put them here.

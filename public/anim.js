@@ -9,26 +9,26 @@
   const pick = arr => arr[Math.floor(Math.random() * arr.length)];
 
   const TYPE = {
-    Normal: { c: '#e8e4d8', c2: '#ffffff', p: 'star' },
-    Fire: { c: '#ff7a1a', c2: '#ffd34d', p: 'flame' },
+    Beast: { c: '#a8743c', c2: '#e6c79a', p: 'dust' },
+    Blood: { c: '#b0102e', c2: '#ff6b7f', p: 'drop' },
+    Brawler: { c: '#e0452b', c2: '#ffb37a', p: 'star' },
+    Cosmic: { c: '#6a4cff', c2: '#e0d8ff', p: 'sparkle' },
+    Crystal: { c: '#8fe3ff', c2: '#ffffff', p: 'crystal' },
+    Dark: { c: '#4a3a5a', c2: '#a08cb8', p: 'shard' },
+    Energy: { c: '#ff7a1a', c2: '#ffd34d', p: 'flame' },
+    God: { c: '#e6be3a', c2: '#fff4c2', p: 'sparkle' },
+    Gun: { c: '#8a929c', c2: '#ffe08a', p: 'spark' },
+    Light: { c: '#fff2b3', c2: '#ffffff', p: 'sparkle' },
+    Magic: { c: '#b03fc9', c2: '#ecb3ff', p: 'wisp' },
+    Nature: { c: '#4cc94c', c2: '#b8f5a0', p: 'leaf' },
+    Psionic: { c: '#ff5c9d', c2: '#ffc2dc', p: 'ring' },
+    Shield: { c: '#4d74e0', c2: '#c9d8ff', p: 'ring' },
+    Spider: { c: '#9cc51b', c2: '#e3f59b', p: 'p' },
+    Technology: { c: '#2fb8a0', c2: '#b8fff0', p: 'spark' },
     Water: { c: '#3d8bff', c2: '#bfe3ff', p: 'drop' },
-    Electric: { c: '#ffd60a', c2: '#fff7b0', p: 'spark' },
-    Grass: { c: '#4cc94c', c2: '#b8f5a0', p: 'leaf' },
-    Ice: { c: '#8fe3ff', c2: '#ffffff', p: 'crystal' },
-    Fighting: { c: '#e0452b', c2: '#ffb37a', p: 'star' },
-    Poison: { c: '#a347c9', c2: '#e2a6ff', p: 'bubble' },
-    Ground: { c: '#c9a04a', c2: '#ecd49b', p: 'dust' },
-    Flying: { c: '#a8b8ff', c2: '#ffffff', p: 'feather' },
-    Psychic: { c: '#ff5c9d', c2: '#ffc2dc', p: 'ring' },
-    Bug: { c: '#9cc51b', c2: '#e3f59b', p: 'p' },
-    Rock: { c: '#b8a25a', c2: '#e3d6a8', p: 'rock' },
-    Ghost: { c: '#7a5cc9', c2: '#c9b3ff', p: 'wisp' },
-    Dragon: { c: '#6a4cff', c2: '#b9a8ff', p: 'flame' },
-    Dark: { c: '#4a3a33', c2: '#a08c80', p: 'shard' },
-    Steel: { c: '#b8c4d6', c2: '#ffffff', p: 'spark' },
-    Fairy: { c: '#ff8ad8', c2: '#ffe0f5', p: 'sparkle' },
+    Weapon: { c: '#c9d0d8', c2: '#ffffff', p: 'shard' },
   };
-  const T = t => TYPE[t] || TYPE.Normal;
+  const T = t => TYPE[t] || TYPE.Brawler;
 
   function make(ctx) {
     const { arena } = ctx;
@@ -482,7 +482,7 @@
       const style = DASH.has(c.name) ? 'dash' : JUMP.has(c.name) ? 'jump' : SPIN.has(c.name) ? 'spin' : CHARGE.has(c.name) ? 'charge' : 'normal';
       const hit = HIT_OF[c.name] || (c.flags.punch ? 'punch' : c.flags.bite ? 'bite' : c.flags.slicing ? 'slash' : 'plain');
       const ms = style === 'jump' ? 720 : style === 'charge' ? 640 : style === 'dash' ? 400 : 540;
-      if (style === 'charge' && c.type !== 'Normal') f.glow(c.user, t.c, ms);
+      if (style === 'charge') f.glow(c.user, t.c, ms);
       const d = f.lunge(c.user, c.from, c.t0, { ms, style, color: t.c });
       c.targets.forEach(x => { f.impact(x, hit, t.c, t.c2, d); if (style === 'jump' && ['Heavy Slam', 'Body Press', 'Gigaton Hammer', 'Dragon Hammer', 'Ice Hammer', 'Wood Hammer', 'Hammer Arm'].includes(c.name)) f.shake(undefined, 7, 400, d); });
       return d + 480;
@@ -490,7 +490,7 @@
     // special attack or a physical one with no contact (thrown, shot)
     const from = c.user ? c.from : null;
     c.targets.forEach(x => {
-      if (from) f.projectile(from, x, { color: t.c, color2: t.c2, size: 28, ms: 420, kind: { Fire: 'flame', Water: 'drop', Grass: 'leaf', Ice: 'crystal', Rock: 'rock', Ghost: 'shadow', Poison: 'blob', Electric: 'orb', Fairy: 'orb' }[c.type] || 'orb', spin: c.type === 'Grass' || c.type === 'Rock' });
+      if (from) f.projectile(from, x, { color: t.c, color2: t.c2, size: 28, ms: 420, kind: { Energy: 'flame', Water: 'drop', Nature: 'leaf', Crystal: 'crystal', Dark: 'shadow', Magic: 'shadow', Spider: 'blob', Blood: 'blob', Light: 'orb', Cosmic: 'orb' }[c.origType] || { Fire: 'flame', Water: 'drop', Grass: 'leaf', Ice: 'crystal', Rock: 'rock', Ghost: 'shadow', Poison: 'blob' }[c.origType] || { Energy: 'flame', Water: 'drop', Nature: 'leaf', Crystal: 'crystal', Dark: 'shadow', Magic: 'shadow', Spider: 'blob', Blood: 'blob' }[c.type] || 'orb', spin: c.type === 'Nature' || c.origType === 'Rock' });
       f.later(from ? 420 : 0, () => { f.burst(x, t.c, 100, 420); f.particles(x, { kind: t.p === 'ring' ? 'sparkle' : t.p, color: t.c, n: 8, spread: 55 }); });
     });
     if (c.user) f.glow(c.user, t.c, 560);

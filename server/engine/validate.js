@@ -3,7 +3,7 @@
 // one of each item.
 const MOVES = require('../../shared/moves.js');
 const FIGHTERS = require('../../shared/fighters.json');
-const { NATURES, ITEMS, RENAMED_ABILITIES, canHold } = require('../../shared/dex.js');
+const { NATURES, ITEMS, RENAMED_ABILITIES, RENAMED_ITEMS, canHold } = require('../../shared/dex.js');
 const { FINAL_SMASHES } = require('../../shared/megas.js');
 const GENDER = require('../../shared/genders.js');
 const BY_ID = Object.fromEntries(FIGHTERS.map(f => [f.id, f]));
@@ -16,7 +16,7 @@ function buildSet(base, build, errors) {
   const moves = [...new Set((build.moves || []).filter(Boolean))];
   if (moves.length < 1 || moves.length > 4) errors.push(`${f.name}: choose 1 to 4 moves.`);
   for (const mv of moves) if (!MOVES[mv] || !f.learnset.includes(mv)) errors.push(`${f.name} can't learn ${mv}.`);
-  const item = build.item || '';
+  const item = RENAMED_ITEMS[build.item] || build.item || ''; // saved before the type-item renames
   const fs = FINAL_SMASHES[item];
   if (item && !ITEMS[item] && !fs) errors.push(`${f.name}: unknown item ${item}.`);
   if (fs && !fs.bases.includes(f.id)) errors.push(`${item} only works for ${fs.bases.map(b => BY_ID[b].name).join(' or ')}.`);

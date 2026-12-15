@@ -33,7 +33,7 @@
     bodypress: "Uses the user's Defense instead of Attack.",
     counter: 'Moves last; hits back the last fighter that used a physical move on the user for double the damage.',
     mirrorcoat: 'Moves last; hits back the last fighter that used a special move on the user for double the damage.',
-    thousandarrows: 'Hits Flying types and fighters that are floating.',
+    thousandarrows: 'Hits heroes that are floating, too.',
     pivot: 'The user switches out after using it.',
     futuresight: 'Two turns later, the target slot is hit by a psychic attack.',
     trick: 'Swaps held items with the target.',
@@ -50,7 +50,7 @@
     gigaton: 'A massive hammer blow.',
     steelbeam: 'The user loses half its max HP.',
     freezedry: 'Super effective against Water types.',
-    leechseed: 'Each turn, drains 1/8 of the target\'s HP to the user\'s slot. Grass types are immune.',
+    leechseed: 'Each turn, drains 1/8 of the target\'s HP to the user\'s slot. Nature types are immune.',
     ingrain: 'Restores 1/16 HP each turn, but the user can\'t switch out.',
     taunt: 'The target can only use attacking moves for 3 turns.',
     defog: 'Clears hazards on both sides and the target side\'s screens; lowers the target\'s evasion.',
@@ -67,12 +67,12 @@
     meanlook: "The target can't switch out while the user is in battle.",
     endure: 'The user survives any hit this turn with at least 1 HP. Likely to fail if used repeatedly.',
     lunardance: 'The user faints. The hero that replaces it is fully healed (HP, status and PP).',
-    curse: 'Ghost types: lose half max HP to curse the target (it loses 1/4 HP every turn). Others: +1 Attack and Defense, −1 Speed.',
+    curse: 'Magic types: lose half max HP to curse the target (it loses 1/4 HP every turn). Others: +1 Attack and Defense, −1 Speed.',
     lockon: "The user's next move against the target can't miss.",
     laserfocus: "The user's next attack is a guaranteed critical hit.",
     destinybond: "If the user is knocked out before it moves again, the hero that knocked it out faints too.",
-    magnetrise: 'The user floats for 5 turns: immune to Ground moves.',
-    charge: "Raises Sp. Def by 1, and the user's next Electric move deals double damage.",
+    magnetrise: 'The user floats for 5 turns: immune to ground-based moves like Earthquake.',
+    charge: "Raises Sp. Def by 1, and the user's next Energy move deals double damage.",
     aquaring: 'The user restores 1/16 of its max HP every turn.',
     transform: "The user becomes a copy of the target (types, stats, ability, boosts and moves with 5 PP each) until it switches out.",
     helpinghand: "Goes first and powers up your ally's move by 1.5× this turn. Fails without an ally.",
@@ -85,7 +85,7 @@
     spite: "Removes 4 PP from the target's last move.",
     attract: 'Infatuates a target of the opposite gender (50% chance it can\'t move).',
     captivate: 'Sharply lowers the Sp. Atk of foes of the opposite gender.',
-    foresight: "Removes the target's evasion boosts, and Normal and Fighting moves can hit it even if it is a Ghost.",
+    foresight: "Removes the target's evasion boosts, and moves can hit it through type immunities.",
     confuse: 'Confuses the target.',
     recharge: 'The user must spend the next turn recharging.',
     bind: 'Traps the target for 4–5 turns and deals 1/8 of its max HP each turn.',
@@ -111,9 +111,9 @@
     venoshock: 'Power doubles if the target is poisoned.',
     alluring: 'Confuses the target if its stats rose this turn.',
     mindblown: 'The user loses half its max HP.',
-    burnup: 'The user loses its Fire type afterwards.',
+    burnup: 'The user loses its Energy type afterwards.',
     spectralthief: "Steals the target's stat boosts before attacking.",
-    flyingpress: 'Fighting- and Flying-type at once.',
+    flyingpress: 'Brawler- and Nature-type at once.',
     expandingforce: 'Stronger (1.5×) when the user is on Psychic Terrain.',
     risingvoltage: 'Power doubles if the target is on Electric Terrain.',
     weatherball: 'Changes type and doubles in power in rain, sun or snow.',
@@ -121,10 +121,10 @@
     psyblade: 'Stronger (1.5×) on Electric Terrain.',
     futuresight: 'Hits the target 2 turns later.',
   };
-  const TERRAIN = { electric: 'Sets Electric Terrain for 5 turns: grounded heroes deal 1.3× with Electric moves and can\'t fall asleep.', psychic: 'Sets Psychic Terrain for 5 turns: grounded heroes deal 1.3× with Psychic moves and are protected from priority moves.', misty: "Sets Misty Terrain for 5 turns: grounded heroes can't get status conditions and take half damage from Dragon moves." };
+  const TERRAIN = { electric: 'Sets Electric Terrain for 5 turns: grounded heroes deal 1.3× with Energy moves and can\'t fall asleep.', psychic: 'Sets Psychic Terrain for 5 turns: grounded heroes deal 1.3× with Psionic moves and are protected from priority moves.', misty: "Sets Misty Terrain for 5 turns: grounded heroes can't get status conditions and take half damage from Dark moves." };
   const HAZ = { spikes: 'Sets Spikes on the opposing side: grounded heroes switching in take damage (stacks 3 times).', toxicspikes: 'Sets Toxic Spikes: grounded heroes switching in are poisoned (2 layers = badly poisoned).', stealthrock: 'Sets Stealth Rock: fighters switching in take Rock-type damage.', stickyweb: 'Sets Sticky Web: grounded heroes switching in lose Speed.' };
   const SIDE = { auroraveil: 'Only works in snow: reduces physical and special damage to your side for 5 turns.', luckychant: 'Your side can\'t be hit by critical hits for 5 turns.', reflect: 'Halves physical damage to your side for 5 turns (2/3 in doubles).', lightscreen: 'Halves special damage to your side for 5 turns (2/3 in doubles).', tailwind: "Doubles your side's Speed for 4 turns." };
-  const WEATHER = { sun: 'Sets harsh sunlight for 5 turns: Fire moves 1.5×, Water moves 0.5×.', rain: 'Sets rain for 5 turns: Water moves 1.5×, Fire moves 0.5×.', snow: 'Sets snow for 5 turns: Ice types get 1.5× Defense.' };
+  const WEATHER = { sun: 'Sets harsh sunlight for 5 turns: Energy moves 1.5×, Water moves 0.5×.', rain: 'Sets rain for 5 turns: Water moves 1.5×, Energy moves 0.5×.', snow: 'Sets snow for 5 turns: Crystal types get 1.5× Defense.' };
   const boostText = (b, who, bare) => {
     const list = Object.entries(b).filter(([k]) => k !== 'target');
     const same = list.every(([, v]) => v === list[0][1]);

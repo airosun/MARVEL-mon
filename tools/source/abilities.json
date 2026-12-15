@@ -46,7 +46,7 @@
  },
  {
   "name": "Widow's Bite",
-  "desc": "Electric moves have a 30% chance to paralyze.",
+  "desc": "Energy moves have a 30% chance to paralyze.",
   "heroes": [
    "Black Widow"
   ],
@@ -80,7 +80,7 @@
  },
  {
   "name": "Eternal Bond",
-  "desc": "Cloak and Dagger tag in for each other. Before a Dark or Ghost move, Cloak (Dark, bulky) takes over; before a Fairy or Psychic move, Dagger (Fairy, fast attacker) takes over. With no ally, Ally Switch tags them. HP, status, boosts and item carry over.",
+  "desc": "Cloak and Dagger tag in for each other. Before a Dark move, Cloak (Dark, bulky) takes over; before a Light move, Dagger (Light, fast attacker) takes over. With no ally, Ally Switch tags them. HP, status, boosts and item carry over.",
   "heroes": [
    "Cloak & Dagger"
   ],
@@ -105,7 +105,7 @@
  },
  {
   "name": "Sorcerer Supreme",
-  "desc": "Psychic and Ghost moves deal 1.2x damage.",
+  "desc": "Magic and Shield moves deal 1.2x damage.",
   "heroes": [
    "Doctor Strange"
   ],
@@ -177,7 +177,7 @@
  },
  {
   "name": "Puny Banner",
-  "desc": "At the end of a turn with HP below 1/3, reverts to Bruce Banner (Normal/Poison). Bruce turns back into Hulk once healed above 1/2 HP.",
+  "desc": "At the end of a turn with HP below 1/3, reverts to Bruce Banner (Energy). Bruce turns back into Hulk once healed above 1/2 HP.",
   "heroes": [
    "Hulk",
    "Hulk (Bruce Banner form)"
@@ -214,7 +214,7 @@
  },
  {
   "name": "Arc Reactor",
-  "desc": "Immune to Electric moves; restores 1/4 max HP when hit by one (like Volt Absorb).",
+  "desc": "Immune to Energy moves; restores 1/4 max HP when hit by one (like Volt Absorb).",
   "heroes": [
    "Iron Man"
   ],
@@ -304,7 +304,7 @@
  },
  {
   "name": "Master of Magnetism",
-  "desc": "Prevents Steel-type foes from switching out (like Magnet Pull).",
+  "desc": "Prevents Technology-type foes from switching out (like Magnet Pull).",
   "heroes": [
    "Magneto"
   ],
@@ -313,7 +313,7 @@
  },
  {
   "name": "Electromagnetic Field",
-  "desc": "Steel moves deal 1.5x damage (like Steelworker).",
+  "desc": "Shield moves deal 1.5x damage (like Steelworker).",
   "heroes": [
    "Magneto"
   ],
@@ -340,7 +340,7 @@
  },
  {
   "name": "Moon's Vengeance",
-  "desc": "Ghost moves deal 1.5x damage when HP is below 1/3.",
+  "desc": "God moves deal 1.5x damage when HP is below 1/3.",
   "heroes": [
    "Moon Knight"
   ],
@@ -529,7 +529,7 @@
  },
  {
   "name": "Weather Witch",
-  "desc": "Electric and Flying moves deal 1.2x damage in any weather.",
+  "desc": "Energy and Nature moves deal 1.2x damage in any weather.",
   "heroes": [
    "Storm"
   ],
@@ -547,7 +547,7 @@
  },
  {
   "name": "Thorforce",
-  "desc": "Draws in Electric moves, is immune to them, and Attack rises by 1 stage when hit by one.",
+  "desc": "Draws in Energy moves, is immune to them, and Attack rises by 1 stage when hit by one.",
   "heroes": [
    "Thor"
   ],
@@ -556,7 +556,7 @@
  },
  {
   "name": "Symbiote",
-  "desc": "Takes 20% less damage from all moves, except Fire and sound-based moves, which deal 2x damage.",
+  "desc": "Takes 20% less damage from all moves, except Energy and sound-based moves, which deal 2x damage.",
   "heroes": [
    "Venom"
   ],
@@ -583,7 +583,7 @@
  },
  {
   "name": "Cryo Stasis",
-  "desc": "Immune to Ice moves and freeze; restores 1/4 max HP when hit by an Ice move.",
+  "desc": "Immune to Crystal moves and freeze; restores 1/4 max HP when hit by a Crystal move.",
   "heroes": [
    "Winter Soldier"
   ],
@@ -646,7 +646,7 @@
  },
  {
   "name": "Flame On",
-  "desc": "Immune to Fire moves; when hit by one, his Fire moves get 1.5x power (like Flash Fire).",
+  "desc": "Immune to Energy moves; when hit by one, his Energy moves get 1.5x power (like Flash Fire).",
   "heroes": [
    "Human Torch"
   ],
@@ -745,7 +745,7 @@
  },
  {
   "name": "Vampire Hunter",
-  "desc": "Moves deal 1.5x damage to Dark and Ghost types.",
+  "desc": "Moves deal 1.5x damage to Blood and Dark types.",
   "heroes": [
    "Blade"
   ],
@@ -754,7 +754,7 @@
  },
  {
   "name": "Angel of Heven",
-  "desc": "At full HP, Flying moves get +1 priority (like Gale Wings).",
+  "desc": "At full HP, God moves get +1 priority (like Gale Wings).",
   "heroes": [
    "Angela"
   ],
@@ -772,7 +772,7 @@
  },
  {
   "name": "Radar Sense",
-  "desc": "Ignores the target's evasion and accuracy drops; Normal and Fighting moves can hit Ghost types (like Mind's Eye).",
+  "desc": "Ignores the target's evasion and accuracy drops; its moves hit through type immunities (like Mind's Eye).",
   "heroes": [
    "Daredevil"
   ],
@@ -853,7 +853,7 @@
  },
  {
   "name": "Monster Hunter",
-  "desc": "Moves deal 1.5x damage to Dragon, Ghost and Dark types.",
+  "desc": "Moves deal 1.5x damage to Beast, Blood and Dark types.",
   "heroes": [
    "Elsa Bloodstone"
   ],
@@ -961,7 +961,7 @@
  },
  {
   "name": "Levitation Boots",
-  "desc": "Immune to Ground moves (like Levitate).",
+  "desc": "Immune to ground-based moves like Earthquake (like Levitate).",
   "heroes": [
    "The Hood"
   ],

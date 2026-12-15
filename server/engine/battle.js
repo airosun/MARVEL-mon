@@ -2,7 +2,7 @@
 // A battle receives only the heroes each player brought (3 in singles, 4 in doubles), in lead order.
 const MOVES = require('../../shared/moves.js');
 const FIGHTERS = require('../../shared/fighters.json');
-const { effectiveness, calcStat, EVIOLITE_USERS } = require('../../shared/dex.js');
+const { effectiveness, CHART, calcStat, EVIOLITE_USERS } = require('../../shared/dex.js');
 const ABIL = require('./abilities.js');
 const GENDER = require('../../shared/genders.js');
 const { FINAL_SMASHES, FORMS } = require('../../shared/megas.js');
@@ -16,11 +16,11 @@ const STAT_LABEL = { atk: 'Attack', def: 'Defense', spa: 'Sp. Atk', spd: 'Sp. De
 const STATUS_LABEL = { brn: 'burned', par: 'paralyzed', psn: 'poisoned', tox: 'badly poisoned', slp: 'asleep', frz: 'frozen' };
 const NO_METRONOME = new Set(['Metronome', 'Copycat', 'Protect', 'Detect', "King's Shield", 'Counter', 'Mirror Coat', 'Focus Punch', 'Magic Coat', 'Thief', 'Trick', 'Fling']);
 const BERRIES = new Set(['Sitrus Berry', 'Lum Berry', 'Salac Berry', 'Liechi Berry', 'Petaya Berry', 'Custap Berry', 'Aguav Berry', 'Figy Berry']);
-const TYPE_ITEMS = { 'Silk Scarf': 'Normal', 'Charcoal': 'Fire', 'Mystic Water': 'Water', 'Magnet': 'Electric', 'Miracle Seed': 'Grass', 'Never-Melt Ice': 'Ice', 'Black Belt': 'Fighting', 'Poison Barb': 'Poison', 'Soft Sand': 'Ground', 'Sharp Beak': 'Flying', 'Twisted Spoon': 'Psychic', 'Silver Powder': 'Bug', 'Hard Stone': 'Rock', 'Spell Tag': 'Ghost', 'Dragon Fang': 'Dragon', 'Black Glasses': 'Dark', 'Metal Coat': 'Steel', 'Fairy Feather': 'Fairy' };
+const TYPE_ITEMS = {'Sacred Relic': 'God',  'Charcoal': 'Energy',  'Mystic Water': 'Water',  'Magnet': 'Technology',  'Miracle Seed': 'Nature',  'Never-Melt Ice': 'Crystal',  'Black Belt': 'Brawler',  'Blood Vial': 'Blood',  'Stardust': 'Cosmic',  'Feral Claw': 'Beast',  'Twisted Spoon': 'Psionic',  'Silver Powder': 'Spider',  'Iron Plate': 'Shield',  'Spell Tag': 'Magic',  'Hollow Points': 'Gun',  'Black Glasses': 'Dark',  'Whetstone': 'Weapon',  'Prism Lens': 'Light'};
 const PIVOT_MOVES = new Set(['Teleport', 'U-turn', 'Volt Switch', 'Ally Switch', 'Parting Shot']);
 const TERRAIN_LABEL = { electric: 'Electric Terrain', psychic: 'Psychic Terrain', misty: 'Misty Terrain' };
 const bst = sp => Object.values(sp.stats).reduce((a, b) => a + b, 0);
-const STRUGGLE = { name: 'Struggle', type: 'Normal', cat: 'Physical', power: 50, acc: true, pp: 1, prio: 0, contact: true, target: 'randomFoe' };
+const STRUGGLE = { name: 'Struggle', type: 'Brawler', origType: 'Normal', cat: 'Physical', power: 50, acc: true, pp: 1, prio: 0, contact: true, target: 'randomFoe' };
 
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const boostMult = s => s >= 0 ? (2 + s) / 2 : 2 / (2 - s);
@@ -193,9 +193,9 @@ class Battle {
   }
   isTrapped(mon) {
     if (mon.v.ingrain) return true;
-    if (mon.types.includes('Ghost')) return false;
+    if (mon.types.includes('Dark')) return false; // shadow-walkers slip any trap
     if (mon.v.bound && this.isActive(mon.v.bound.by)) return true;
-    if (mon.types.includes('Steel') && this.foesOf(mon).some(f => f.spec.magnetPull)) return true;
+    if (mon.types.includes('Technology') && this.foesOf(mon).some(f => f.spec.magnetPull)) return true;
     return !!(mon.v.trapped && this.isActive(mon.v.trapped));
   }
 
@@ -404,13 +404,13 @@ class Battle {
     }
     const hz = mon.spec.hazardImmune || [];
     if (!this.hasItem(mon, 'Heavy-Duty Boots')) {
-      if (cond.stealthrock) this.damage(mon, Math.floor(mon.maxhp * effectiveness('Rock', mon.types) / 8), `${mon.label} was hurt by the pointed stones!`);
+      if (cond.stealthrock) this.damage(mon, Math.floor(mon.maxhp * effectiveness('Crystal', mon.types) / 8), `${mon.label} was hurt by the pointed stones!`);
       if (mon.fainted) return;
       if (this.isGrounded(mon)) {
         if (cond.spikes && !hz.includes('spikes')) this.damage(mon, Math.floor(mon.maxhp * [0, 1 / 8, 1 / 6, 1 / 4][cond.spikes]), `${mon.label} was hurt by the spikes!`);
         if (mon.fainted) return;
         if (cond.toxicspikes && !hz.includes('toxicspikes')) {
-          if (mon.types.includes('Poison')) { delete cond.toxicspikes; this.add('effect', `${mon.label} absorbed the poison spikes!`); }
+          if (mon.types.includes('Spider')) { delete cond.toxicspikes; this.add('effect', `${mon.label} absorbed the poison spikes!`); }
           else this.trySetStatus(mon, cond.toxicspikes >= 2 ? 'tox' : 'psn', null, true);
         }
         if (cond.stickyweb && !hz.includes('stickyweb')) { this.add('effect', `${mon.label} was caught in a sticky web!`); this.boost(mon, { spe: -1 }, null); }
@@ -520,7 +520,7 @@ class Battle {
     }
     if (stat === 'spa') { if (item === 'Choice Specs') v *= 1.5; if (s.solarPower && this.field.weather === 'sun') v *= 1.5; if (mon.v.diamond) v *= 0.5; }
     if (stat === 'spd') { if (item === 'Assault Vest') v *= 1.5; if (evio) v *= 1.5; }
-    if (stat === 'def') { if (evio) v *= 1.5; if (this.field.weather === 'snow' && mon.types.includes('Ice')) v *= 1.5; if (mon.v.diamond) v *= 2; }
+    if (stat === 'def') { if (evio) v *= 1.5; if (this.field.weather === 'snow' && mon.types.includes('Crystal')) v *= 1.5; if (mon.v.diamond) v *= 2; }
     if (s.statMult && s.statMult[stat]) v *= s.statMult[stat];
     return Math.floor(v);
   }
@@ -539,13 +539,13 @@ class Battle {
     let p = md.prio || 0; const s = mon.spec;
     if (s.pivotPrio && PIVOT_MOVES.has(md.name)) p += s.pivotPrio;
     if (s.prankster && md.cat === 'Status') p += 1;
-    if (s.galeWings && md.type === 'Flying' && mon.hp === mon.maxhp) p += 1;
+    if (s.galeWings && md.type === 'God' && mon.hp === mon.maxhp) p += 1;
     if (s.firstMovePrio && !mon.movedSinceSwitch) p += 1;
     return p;
   }
   isGrounded(mon, attacker) {
     if (this.field.gravity || mon.v.ingrain) return true;
-    if (mon.types.includes('Flying') || mon.item === 'Air Balloon' || mon.v.magnetRise) return false;
+    if (mon.item === 'Air Balloon' || mon.v.magnetRise) return false;
     return !this.abilityActive(mon, attacker).levitate;
   }
 
@@ -634,10 +634,10 @@ class Battle {
     if (s.statusImmune && s.statusImmune.includes(status)) return false;
     if (s.statusImmuneTurns && mon.turnsActive < s.statusImmuneTurns) return false;
     const t = mon.types;
-    if (status === 'brn' && t.includes('Fire')) return false;
-    if (status === 'par' && t.includes('Electric')) return false;
-    if ((status === 'psn' || status === 'tox') && (t.includes('Poison') || t.includes('Steel'))) return false;
-    if (status === 'frz' && (t.includes('Ice') || this.field.weather === 'sun')) return false;
+    if (status === 'brn' && t.includes('Energy')) return false;
+    if (status === 'par' && t.includes('Energy')) return false;
+    if ((status === 'psn' || status === 'tox') && (t.includes('Spider') || t.includes('Technology'))) return false;
+    if (status === 'frz' && (t.includes('Crystal') || this.field.weather === 'sun')) return false;
     if (this.inTerrain(mon, 'misty')) return false;
     if (status === 'slp' && this.inTerrain(mon, 'electric')) return false;
     return true;
@@ -768,13 +768,13 @@ class Battle {
 
     let md = getMove(moveName);
     if (md.special === 'weatherball') {
-      const w = this.field.weather; const wt = { rain: 'Water', sun: 'Fire', snow: 'Ice' }[w];
+      const w = this.field.weather; const wt = { rain: 'Water', sun: 'Energy', snow: 'Crystal' }[w];
       if (wt && !(mon.item === 'Utility Umbrella' && (w === 'rain' || w === 'sun'))) md = Object.assign({}, md, { type: wt, power: 100 });
     }
-    // Eternal Bond: Cloak takes Dark/Ghost moves, Dagger takes Fairy/Psychic moves
+    // Eternal Bond: Cloak takes Dark moves, Dagger takes Light moves
     if (mon.spec.tagTeam && mon.spec.tagTeam.mode === 'move' && moveName !== 'Ally Switch') {
-      if (['Dark', 'Ghost'].includes(md.type)) this.tagSwap(mon, false);
-      else if (['Fairy', 'Psychic'].includes(md.type)) this.tagSwap(mon, true);
+      if (md.type === 'Dark') this.tagSwap(mon, false);
+      else if (md.type === 'Light') this.tagSwap(mon, true);
     }
     const slotObj = mon.moves.find(x => x.name === moveName);
     if (slotObj) { mon.v.usedMoves = mon.v.usedMoves || []; if (!mon.v.usedMoves.includes(moveName)) mon.v.usedMoves.push(moveName); }
@@ -789,7 +789,7 @@ class Battle {
     mon.movedSinceSwitch = true;
     if (slotObj && ['Choice Band', 'Choice Specs', 'Choice Scarf'].includes(mon.item)) mon.v.choiceLock = moveName;
     if (moveName === 'Metronome' || moveName === 'Copycat') {
-      this.add('move', `${mon.label} used ${moveName}!`, { k: 'move', u: this.P(mon), name: moveName, type: 'Normal', cat: 'Status', t: [] });
+      this.add('move', `${mon.label} used ${moveName}!`, { k: 'move', u: this.P(mon), name: moveName, type: 'Brawler', cat: 'Status', t: [] });
       let called;
       if (moveName === 'Metronome') { const pool = Object.keys(MOVES).filter(n => !NO_METRONOME.has(n)); called = pool[this.random(pool.length)]; }
       else called = this.lastMoveUsed && !NO_METRONOME.has(this.lastMoveUsed) ? this.lastMoveUsed : null;
@@ -813,7 +813,7 @@ class Battle {
       mon.types = [md.type]; mon.switchFlags.protean = true;
       this.add('ability', `${mon.label}'s ${mon.ability} made it the ${md.type} type!`, { k: 'types', m: this.P(mon), types: mon.types });
     }
-    this.moldBreaker = (mon.spec.moldBreaker || (mon.spec.fireBreaker && md.type === 'Fire')) ? mon : null;
+    this.moldBreaker = (mon.spec.moldBreaker || (mon.spec.fireBreaker && md.type === 'Energy')) ? mon : null;
     try {
       if (md.cat === 'Status') this.runStatusMove(mon, md, chosen);
       else this.runAttack(mon, md, chosen);
@@ -824,7 +824,7 @@ class Battle {
     }
     if (md.special === 'steelbeam' && !mon.fainted) this.damage(mon, Math.ceil(mon.maxhp / 2), `${mon.label} lost half its HP to power the beam!`);
     if (md.sound && mon.item === 'Throat Spray' && !mon.fainted && !this.inThroat) { this.add('item', `${mon.label} used its Throat Spray!`); this.boost(mon, { spa: 1 }, mon); this.loseItem(mon, true); }
-    if (md.type === 'Electric' && md.cat !== 'Status') delete mon.v.charge;
+    if (md.type === 'Energy' && md.cat !== 'Status') delete mon.v.charge;
     // Dance-Off (Dancer): other heroes with it copy a dance move right away
     if (md.dance && !this.dancing) {
       this.dancing = true;
@@ -845,7 +845,7 @@ class Battle {
     if (md.acc === true) return true;
     if (mon.spec.noMiss) return true;
     if (mon.v.lockOn && mon.v.lockOn.target === target) return true;
-    if (md.poisonNeverMiss && mon.types.includes('Poison')) return true;
+    if (md.poisonNeverMiss && mon.types.includes('Spider')) return true;
     if (moveName === 'Bounce' && mon.spec.bounceBoost) return true;
     const w = this.field.weather;
     if ((md.rainAcc && w === 'rain') || (md.snowAcc && w === 'snow')) return true;
@@ -913,7 +913,7 @@ class Battle {
       this.setMoveTargets([target]);
       if (md.acc !== true && !this.accuracyCheck(user, target, md, name)) return;
       if (target.v.substitute && !md.sound && !user.spec.infiltrator && md.special !== 'painsplit') { this.add('effect', 'But it failed!'); return; }
-      if (md.powder && target.types.includes('Grass')) { this.add('effect', `It doesn't affect ${target.label}...`); return; }
+      if (md.powder && target.types.includes('Nature')) { this.add('effect', `It doesn't affect ${target.label}...`); return; }
     }
     // status moves that affect every opposing hero (String Shot, Captivate in doubles)
     if (md.target === 'allFoes') {
@@ -1015,7 +1015,7 @@ class Battle {
         this.checkThresholds(target); return;
       }
       case 'leechseed':
-        if (target.types.includes('Grass') || target.v.leechSeed) { this.add('effect', `It doesn't affect ${target.label}...`); return; }
+        if (target.types.includes('Nature') || target.v.leechSeed) { this.add('effect', `It doesn't affect ${target.label}...`); return; }
         target.v.leechSeed = { side: user.side.n, pos: user.pos }; this.add('effect', `${target.label} was seeded!`); return;
       case 'ingrain':
         if (user.v.ingrain) { this.add('effect', 'But it failed!'); return; }
@@ -1112,7 +1112,7 @@ class Battle {
         return true;
       }
       case 'meanlook':
-        if (target.types.includes('Ghost') || target.v.trapped) return fail();
+        if (target.types.includes('Dark') || target.v.trapped) return fail();
         target.v.trapped = user; this.add('effect', `${target.label} can no longer escape!`); return true;
       case 'endure': {
         const ok = this.queue.length > 0 && this.chance(100 / Math.pow(3, user.protectCount));
@@ -1124,7 +1124,7 @@ class Battle {
         if (!this.bench(user.side).length) return fail();
         user.side.lunar[user.pos] = true; this.faint(user); return true;
       case 'curse':
-        if (user.types.includes('Ghost')) {
+        if (user.types.includes('Magic')) {
           if (!target || target.v.curse) return fail();
           this.damage(user, user.maxhp / 2, `${user.label} cut its own HP and laid a curse on ${target.label}!`);
           target.v.curse = true; return true;
@@ -1194,13 +1194,11 @@ class Battle {
 
   typeEff(mon, target, md) {
     let types = target.types;
-    if (md.special === 'thousandarrows' && types.includes('Flying')) types = types.filter(t => t !== 'Flying');
     let eff = effectiveness(md.type, types);
-    if (md.special === 'freezedry' && target.types.includes('Water')) eff = eff / effectiveness('Ice', ['Water']) * 2;
-    if (eff === 0 && md.type === 'Normal' && target.types.includes('Ghost') && mon.spec.scrappy) eff = effectiveness('Normal', target.types.filter(t => t !== 'Ghost'));
-    if (md.type === 'Normal' && mon.spec.normalVsGhost && target.types.includes('Ghost')) eff *= mon.spec.normalVsGhost;
-    if (eff === 0 && (md.type === 'Normal' || md.type === 'Fighting') && target.types.includes('Ghost') && target.v.foresight) eff = effectiveness(md.type, target.types.filter(t => t !== 'Ghost'));
-    if (md.special === 'flyingpress') eff *= effectiveness('Flying', target.types);
+    if (md.special === 'freezedry' && target.types.includes('Water')) eff = eff / effectiveness(md.type, ['Water']) * 2;
+    // Scrappy / Foresight: hit through type immunities (only Blood -> Technology is 0x)
+    if (eff === 0 && (mon.spec.scrappy || target.v.foresight)) eff = effectiveness(md.type, types.filter(t => (CHART[md.type] || {})[t] !== 0));
+    if (md.special === 'flyingpress') eff *= effectiveness('Nature', target.types);
     if (md.name === 'Struggle') eff = 1;
     return eff;
   }
@@ -1260,9 +1258,8 @@ class Battle {
     if (!this.accuracyCheck(mon, target, md, md.name)) return -1;
     const ts = this.abilityActive(target, mon);
     const eff = this.typeEff(mon, target, md);
-    const groundImmune = md.type === 'Ground' && md.special !== 'thousandarrows' && !this.isGrounded(target, mon);
+    const groundImmune = md.origType === 'Ground' && md.special !== 'thousandarrows' && !this.isGrounded(target, mon);
     if (md.special !== 'level' && (eff === 0 || groundImmune)) { this.add('effect', `It doesn't affect ${target.label}...`); return -1; }
-    if (md.special === 'level' && target.types.includes('Normal')) { this.add('effect', `It doesn't affect ${target.label}...`); return -1; }
     if (ts.absorb && ts.absorb.type === md.type) {
       this.add('ability', `${target.label}'s ${target.ability} absorbed the attack!`);
       if (ts.absorb.heal) this.heal(target, target.maxhp * ts.absorb.heal, `${target.label} restored HP!`);
@@ -1370,34 +1367,34 @@ class Battle {
     if (s.executioner && target.hpFrac() < 0.5) bp *= s.executioner;
     if (s.godButcher && bst(target.species) > bst(mon.species)) bp *= s.godButcher;
     if (mon.v.demon) bp *= s.demonicEnergy ? s.demonicEnergy.mult : 1.3;
-    if (mon.v.flashFire && md.type === 'Fire') bp *= 1.5;
-    if (mon.v.charge && md.type === 'Electric') bp *= 2;
+    if (mon.v.flashFire && md.type === 'Energy') bp *= 1.5;
+    if (mon.v.charge && md.type === 'Energy') bp *= 2;
     if (mon.v.helpingHand) bp *= 1.5;
     if (ally && ally.spec.allyPower) bp *= ally.spec.allyPower;
-    if (this.inTerrain(mon, 'electric') && md.type === 'Electric') bp *= 1.3;
-    if (this.inTerrain(mon, 'psychic') && md.type === 'Psychic') bp *= 1.3;
-    if (this.inTerrain(target, 'misty') && md.type === 'Dragon') bp *= 0.5;
+    if (this.inTerrain(mon, 'electric') && md.type === 'Energy') bp *= 1.3;
+    if (this.inTerrain(mon, 'psychic') && md.type === 'Psionic') bp *= 1.3;
+    if (this.inTerrain(target, 'misty') && md.type === 'Dark') bp *= 0.5;
     const it = mon.item;
     if (it === 'Muscle Band' && physical) bp *= 1.1;
     if (it === 'Wise Glasses' && !physical) bp *= 1.1;
     if (TYPE_ITEMS[it] === md.type) bp *= 1.2;
     if (it === 'Punching Glove' && md.punch) bp *= 1.1;
-    if (it === 'Mjolnir' && (md.type === 'Electric' || md.type === 'Fighting')) bp *= 1.2;
-    if (it === 'Darkhold' && (md.type === 'Dark' || md.type === 'Psychic')) bp *= 1.2;
-    if (it === 'Arc Reactor Core' && md.type === 'Electric') bp *= 1.1;
+    if (it === 'Mjolnir' && (md.type === 'God' || md.type === 'Energy')) bp *= 1.2;
+    if (it === 'Darkhold' && (md.type === 'Dark' || md.type === 'Magic')) bp *= 1.2;
+    if (it === 'Arc Reactor Core' && md.type === 'Energy') bp *= 1.1;
     bp = Math.max(1, Math.floor(bp));
     let dmg = Math.floor(Math.floor(Math.floor(2 * LEVEL / 5 + 2) * bp * atkStat / defStat) / 50) + 2;
     if (spread) dmg *= 0.75;
     const w = (mon.item === 'Utility Umbrella' || target.item === 'Utility Umbrella') ? '' : this.field.weather;
-    if (w === 'rain') { if (md.type === 'Water') dmg *= 1.5; if (md.type === 'Fire') dmg *= 0.5; }
-    if (w === 'sun') { if (md.type === 'Fire') dmg *= 1.5; if (md.type === 'Water') dmg *= 0.5; }
+    if (w === 'rain') { if (md.type === 'Water') dmg *= 1.5; if (md.type === 'Energy') dmg *= 0.5; }
+    if (w === 'sun') { if (md.type === 'Energy') dmg *= 1.5; if (md.type === 'Water') dmg *= 0.5; }
     if (crit) dmg *= s.sniper ? 2.25 : 1.5;
     dmg = Math.floor(dmg * (noRandom ? 0.925 : (85 + this.random(16)) / 100));
     if (mon.types.includes(md.type) && md.name !== 'Struggle') dmg *= s.adaptability ? 2 : 1.5;
     dmg *= eff;
     if (physical && mon.status === 'brn' && !s.guts && md.special !== 'facade') dmg *= 0.5;
     const c = target.side.conditions;
-    const ignoreScreens = crit || s.infiltrator || (s.fireBreaker && md.type === 'Fire');
+    const ignoreScreens = crit || s.infiltrator || (s.fireBreaker && md.type === 'Energy');
     if (!ignoreScreens && ((physical && c.reflect) || (!physical && c.lightscreen) || c.auroraveil)) dmg *= this.activeCount > 1 ? 2 / 3 : 0.5;
     if (ts.catTaken && ts.catTaken[md.cat]) dmg *= ts.catTaken[md.cat];
     if (ts.allTaken) dmg *= ts.allTaken;
@@ -1405,7 +1402,7 @@ class Battle {
     const tAlly = this.allyOf(target);
     if (tAlly && tAlly.spec.forceField) dmg *= tAlly.spec.forceField.ally;
     if (target.item === 'Vibranium Shield' && this.makesContact(mon, md)) dmg *= 0.8;
-    if (target.item === 'Symbiote Fragment' && md.type === 'Fire') dmg *= 1.5;
+    if (target.item === 'Symbiote Fragment' && md.type === 'Energy') dmg *= 1.5;
     if (ts.filter && eff > 1) dmg *= ts.filter;
     if (ts.typeTaken && ts.typeTaken[md.type]) dmg *= ts.typeTaken[md.type];
     if (ts.flagTaken && md[ts.flagTaken.flag]) dmg *= ts.flagTaken.mult;
@@ -1475,7 +1472,7 @@ class Battle {
     if (target.v.rage && target.boosts.atk < 6) { this.add('effect', `${target.label}'s rage is building!`); this.boost(target, { atk: 1 }, target); }
     if (s.cursedBody && mon !== target && md.name !== 'Struggle' && !mon.v.disable && mon.moves.some(x => x.name === md.name) && this.chance(s.cursedBody)) { act(); mon.v.disable = { move: md.name, turns: 4 }; this.add('effect', `${mon.label}'s ${md.name} was disabled!`); }
     if (s.hitByType && s.hitByType.type === md.type) { act(); this.boost(target, s.hitByType.boosts, target); }
-    if (s.rattled && ['Bug', 'Ghost', 'Dark'].includes(md.type)) { act(); this.boost(target, { spe: 1 }, target); }
+    if (s.rattled && ['Spider', 'Dark'].includes(md.type)) { act(); this.boost(target, { spe: 1 }, target); }
     if (s.hitBoost) { act(); this.boost(target, s.hitBoost, target); }
     if (s.angerPoint && info.crit && target.boosts.atk < 6) { target.boosts.atk = 6; this.add('ability', `${target.label}'s ${target.ability} maxed its Attack!`); }
     if (s.colorChange && !target.types.includes(md.type) && md.name !== 'Struggle') { target.types = [md.type]; this.add('ability', `${target.label}'s ${target.ability} made it the ${md.type} type!`, { k: 'types', m: this.P(target), types: target.types }); }
@@ -1508,10 +1505,10 @@ class Battle {
     if (total > 0 && mon.item === 'Life Orb' && !sheer && !mon.fainted) this.damage(mon, mon.maxhp / 10, `${mon.label} lost some of its HP!`);
     if (md.special === 'mindblown' && !mon.fainted) this.damage(mon, Math.ceil(mon.maxhp / 2), `${mon.label} lost half its HP!`);
     if (total > 0 && s.attackRecoil && !mon.fainted) this.damage(mon, mon.maxhp * s.attackRecoil, `${mon.label} is being consumed by its ${mon.ability}!`);
-    if (total > 0 && mon.item === 'Darkhold' && (md.type === 'Dark' || md.type === 'Psychic') && !mon.fainted) this.damage(mon, mon.maxhp / 10, `${mon.label} was drained by the Darkhold!`);
+    if (total > 0 && mon.item === 'Darkhold' && (md.type === 'Dark' || md.type === 'Magic') && !mon.fainted) this.damage(mon, mon.maxhp / 10, `${mon.label} was drained by the Darkhold!`);
     if (total > 0 && mon.item === 'Shell Bell' && !mon.fainted) this.heal(mon, Math.floor(total / 8), `${mon.label} restored a little HP using its Shell Bell!`);
     if (md.special === 'recharge' && total > 0 && !mon.fainted) mon.v.recharge = true;
-    if (md.special === 'burnup' && total > 0 && mon.types.includes('Fire')) { mon.types = mon.types.filter(x => x !== 'Fire'); if (!mon.types.length) mon.types = ['Normal']; this.add('effect', `${mon.label} burned itself out!`, { k: 'types', m: this.P(mon), types: mon.types }); }
+    if (md.special === 'burnup' && total > 0 && mon.types.includes('Energy')) { mon.types = mon.types.filter(x => x !== 'Energy'); if (!mon.types.length) mon.types = ['Brawler']; this.add('effect', `${mon.label} burned itself out!`, { k: 'types', m: this.P(mon), types: mon.types }); }
     if (md.special === 'rage' && !mon.fainted) mon.v.rage = true;
     // The Hood's Demonic Energy: every 3 attacks, 2 turns of Half-Demon State
     if (s.demonicEnergy && total > 0 && !mon.fainted && !mon.v.demon) {
@@ -1544,14 +1541,14 @@ class Battle {
           const bb = s.bindingBand; target.v.bound = { by: mon, turns: bb ? bb.turns : 4 + this.random(2), mult: bb ? bb.mult : 1, move: md.name };
           this.add('effect', `${target.label} was trapped by ${md.name}!`);
         }
-        if (md.special === 'jawlock' && !target.types.includes('Ghost')) { target.v.trapped = mon; if (!mon.types.includes('Ghost')) mon.v.trapped = target; this.add('effect', 'Neither hero can run away!'); }
+        if (md.special === 'jawlock' && !target.types.includes('Dark')) { target.v.trapped = mon; if (!mon.types.includes('Dark')) mon.v.trapped = target; this.add('effect', 'Neither hero can run away!'); }
         if (md.special === 'clearsmog' && BOOST_STATS.some(k => target.boosts[k])) { for (const k of BOOST_STATS) target.boosts[k] = 0; this.add('effect', `${target.label}'s stat changes were removed!`); }
         if (md.special === 'eeriespell') { const sl = target.lastMove && target.moves.find(x => x.name === target.lastMove); if (sl && sl.pp > 0) { sl.pp = Math.max(0, sl.pp - 3); this.add('effect', `It reduced the PP of ${target.label}'s ${sl.name} by 3!`); } }
         if (md.special === 'alluring' && target.v.statsRaised) this.tryConfuse(target, mon);
       }
       if (dealt > 0 && md.special === 'knockoff' && target.item && !target.fainted && this.canLoseItem(target)) { this.add('effect', `${mon.label} knocked off ${target.label}'s ${target.item}!`); this.loseItem(target, false); }
       if (dealt > 0 && (md.special === 'thief' || s.magician) && !mon.item && target.item && !mon.fainted && this.canLoseItem(target)) { mon.item = target.item; this.loseItem(target, false); this.add('effect', `${mon.label} stole ${target.label}'s ${mon.item}!`); }
-      if (md.special === 'trap' && dealt > 0 && !target.fainted && !target.types.includes('Ghost')) { target.v.trapped = mon; this.add('effect', `${target.label} can no longer escape!`); }
+      if (md.special === 'trap' && dealt > 0 && !target.fainted && !target.types.includes('Dark')) { target.v.trapped = mon; this.add('effect', `${target.label} can no longer escape!`); }
       if (md.special === 'dragout' && dealt > 0 && !target.fainted && !mon.fainted && !(target.v.ingrain || this.abilityActive(target, mon).suctionCups)) this.dragOut(target);
     }
     if (md.selfBoost && !mon.fainted && targets.length) this.boost(mon, md.selfBoost, mon);
@@ -1599,7 +1596,7 @@ class Battle {
       if (mon.item === 'Arc Reactor Core') this.heal(mon, mon.maxhp / 16, `${mon.label}'s Arc Reactor Core restored a little HP!`);
       if (s.residualHeal) this.heal(mon, mon.maxhp * s.residualHeal, `${mon.label}'s ${mon.ability} restored its HP!`);
       if (mon.v.aquaRing) this.heal(mon, mon.maxhp / 16 * (mon.item === 'Big Root' ? 1.3 : 1), `A veil of water restored ${mon.label}'s HP!`);
-      if (mon.item === 'Black Sludge') { if (mon.types.includes('Poison')) this.heal(mon, mon.maxhp / 16, `${mon.label} restored a little HP using its Black Sludge!`); else this.damage(mon, mon.maxhp / 8, `${mon.label} was hurt by its Black Sludge!`); }
+      if (mon.item === 'Black Sludge') { if (mon.types.includes('Spider')) this.heal(mon, mon.maxhp / 16, `${mon.label} restored a little HP using its Black Sludge!`); else this.damage(mon, mon.maxhp / 8, `${mon.label} was hurt by its Black Sludge!`); }
       if (mon.fainted) continue;
       if (s.iceBody && w === 'snow') this.heal(mon, mon.maxhp / 16, `${mon.label}'s ${mon.ability} restored HP!`);
       if (s.rainDish && w === 'rain') this.heal(mon, mon.maxhp / 16, `${mon.label}'s ${mon.ability} restored HP!`);
@@ -1763,7 +1760,7 @@ class Battle {
     if (!md || md.cat === 'Status' || !target || target.fainted) return 0;
     const eff = this.typeEff(mon, target, md);
     if (!eff) return 0;
-    if (md.type === 'Ground' && md.special !== 'thousandarrows' && !this.isGrounded(target, mon)) return 0;
+    if (md.origType === 'Ground' && md.special !== 'thousandarrows' && !this.isGrounded(target, mon)) return 0;
     const ts = target.spec;
     if ((ts.absorb && ts.absorb.type === md.type) || (ts.immuneFlag && md[ts.immuneFlag])) return 0;
     if (['counter', 'mirrorcoat', 'explosion', 'futuresight'].includes(md.special)) return 0;

@@ -50,7 +50,7 @@ function calc(input) {
   const eff = b.typeEff(a, d, md);
   const immune = note => Object.assign(out, { min: 0, max: 0, eff: 0, note });
   if (!eff) return immune(`${d.species.name} is immune to ${md.type}-type moves.`);
-  if (md.type === 'Ground' && md.special !== 'thousandarrows' && !b.isGrounded(d, a)) return immune(`${d.species.name} isn't on the ground.`);
+  if (md.origType === 'Ground' && md.special !== 'thousandarrows' && !b.isGrounded(d, a)) return immune(`${d.species.name} isn't on the ground.`);
   const ts = d.spec;
   if ((ts.absorb && ts.absorb.type === md.type) || (ts.immuneFlag && md[ts.immuneFlag])) return immune(`${d.species.name}'s ability ${d.ability} blocks this move.`);
   if (['counter', 'mirrorcoat'].includes(md.special)) return immune('This move\'s damage depends on the damage taken this turn.');

@@ -130,7 +130,7 @@ async function test(name, fn) { try { await fn(); passed++; console.log('ok  ', 
     assert.equal(req.actives[0].finalSmash.name, 'Darkchylde');
     const m = b.sides[0].team[0], hp = m.maxhp;
     b.choose(0, { actions: [{ pos: 0, type: 'move', index: 0, mega: true }] }); b.choose(1, mv(1));
-    assert.equal(m.species.id, 'darkchylde'); assert.deepEqual(m.types, ['Dark', 'Ghost']); assert.equal(m.maxhp, hp);
+    assert.equal(m.species.id, 'darkchylde'); assert.deepEqual(m.types, ['Dark', 'Magic']); assert.equal(m.maxhp, hp);
     assert.equal(m.ability, 'Queen of Limbo');
     assert.equal(b.sides[1].team[0].boosts.atk, 1 - 1, 'Intimidate on transforming (Thor +1 from Bulk Up, -1)');
     assert.equal(b.getRequest(0).actives[0].finalSmash, null, 'once per battle');
@@ -183,22 +183,22 @@ async function test(name, fn) { try { await fn(); passed++; console.log('ok  ', 
     const h = b.sides[0].team[0];
     h.hp = Math.floor(h.maxhp * 0.3);
     b.choose(0, mv(1)); b.choose(1, mv(0));
-    assert.equal(h.species.id, 'bruce-banner'); assert.deepEqual(h.types, ['Normal', 'Poison']);
+    assert.equal(h.species.id, 'bruce-banner'); assert.deepEqual(h.types, ['Energy']);
     assert(Math.abs(h.hpFrac() - 0.3) < 0.03, 'keeps its HP percentage');
     assert.match(text(b), /puny Bruce Banner/);
     assert(b.log.some(l => l.a && l.a.k === 'mega' && l.a.id === 'bruce-banner'), 'client sees the form change');
     h.hp = Math.floor(h.maxhp * 0.8);
     b.choose(0, mv(1)); b.choose(1, mv(0));
-    assert.equal(h.species.id, 'hulk'); assert.deepEqual(h.types, ['Fighting', 'Poison']);
+    assert.equal(h.species.id, 'hulk'); assert.deepEqual(h.types, ['Brawler', 'Energy']);
     assert.match(text(b), /HULK SMASH/);
   });
 
-  await test('Eternal Bond: Dagger tags in for Fairy/Psychic moves, Cloak for Dark/Ghost; Ally Switch tags in singles', () => {
-    const b = battle([mk('cloak-and-dagger', 'Eternal Bond', ['Moonblast', 'Dark Pulse', 'Ally Switch', 'Protect'])], [mk('groot', 'Flora Colossus', ['Protect', 'Bulk Up'])]);
+  await test('Eternal Bond: Dagger tags in for Light moves, Cloak for Dark moves; Ally Switch tags in singles', () => {
+    const b = battle([mk('cloak-and-dagger', 'Eternal Bond', ['Dazzling Gleam', 'Dark Pulse', 'Ally Switch', 'Protect'])], [mk('groot', 'Flora Colossus', ['Protect', 'Bulk Up'])]);
     const c = b.sides[0].team[0];
-    assert.equal(c.species.id, 'cloak-and-dagger'); assert.deepEqual(c.types, ['Fairy'], 'starts as Dagger');
+    assert.equal(c.species.id, 'cloak-and-dagger'); assert.deepEqual(c.types, ['Light'], 'starts as Dagger');
     b.choose(0, mv(0)); b.choose(1, mv(1));
-    assert.equal(c.species.id, 'cloak-and-dagger', 'Fairy move keeps Dagger in');
+    assert.equal(c.species.id, 'cloak-and-dagger', 'Light move keeps Dagger in');
     b.choose(0, mv(1)); b.choose(1, mv(1));
     assert.equal(c.species.id, 'cloak-form'); assert.deepEqual(c.types, ['Dark']);
     assert(b.log.some(l => l.a && l.a.k === 'mega' && l.a.id === 'cloak-form'), 'client sees the tag');
@@ -289,7 +289,7 @@ async function test(name, fn) { try { await fn(); passed++; console.log('ok  ', 
   });
 
   await test('Squirrel Army / Arsenal: Population Bomb always hits 10 times', () => {
-    const b = battle([mk('squirrel-girl', 'Squirrel Army', ['Population Bomb'])], [mk('groot', 'Flora Colossus', ['Synthesis'])]);
+    const b = battle([mk('squirrel-girl', 'Squirrel Army', ['Population Bomb'])], [mk('the-thing', 'Rock Hide', ['Iron Defense'])]);
     b.rng = () => 0.5;
     b.choose(0, mv(0)); b.choose(1, mv(0));
     assert.match(text(b), /Hit 10 times!/);
@@ -325,7 +325,7 @@ async function test(name, fn) { try { await fn(); passed++; console.log('ok  ', 
   });
 
   await test('Hyper Beam needs a recharge turn', () => {
-    const b = battle([mk('iron-man', 'Arc Reactor', ['Hyper Beam', 'Protect'])], [mk('groot', 'Flora Colossus', ['Synthesis'])]);
+    const b = battle([mk('iron-man', 'Arc Reactor', ['Hyper Beam', 'Protect'])], [mk('jeff-the-land-shark', require('../shared/fighters.json').find(f => f.id === 'jeff-the-land-shark').abilities[0].name, ['Aqua Ring'])]);
     b.sides[0].team[0].stats.spe = 999; b.rng = () => 0.3;
     b.choose(0, mv(0)); b.choose(1, mv(0));
     const r = b.getRequest(0); assert.equal(r.actives[0].locked, 'Recharge');

@@ -2,7 +2,7 @@
  {
   "hero": "Adam Warlock",
   "move": "Psybeam",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 65,
   "basedOn": "Quantum Magic beam"
@@ -12,37 +12,37 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Soul Bond healing"
  },
  {
   "hero": "Adam Warlock",
   "move": "Revival Blessing",
-  "type": "Normal",
+  "type": "God",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Karmic Revival ultimate"
  },
  {
   "hero": "Adam Warlock",
   "move": "Ingrain",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Regenerative Cocoon"
  },
  {
   "hero": "Adam Warlock",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Avatar Life Stream"
  },
  {
   "hero": "Adam Warlock",
   "move": "Moonblast",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Special",
   "power": 95,
   "basedOn": "Cosmic energy"
@@ -50,15 +50,15 @@
  {
   "hero": "Adam Warlock",
   "move": "Cosmic Power",
-  "type": "Psychic",
+  "type": "Cosmic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Soul Gem / cosmic being"
  },
  {
   "hero": "Adam Warlock",
   "move": "Shadow Ball",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 80,
   "basedOn": "Soul World"
@@ -66,7 +66,7 @@
  {
   "hero": "Adam Warlock",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -74,7 +74,7 @@
  {
   "hero": "Adam Warlock",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -82,7 +82,7 @@
  {
   "hero": "Adam Warlock",
   "move": "Dazzling Gleam",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -90,31 +90,31 @@
  {
   "hero": "Adam Warlock",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Adam Warlock",
   "move": "Recover",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Adam Warlock",
   "move": "Trick Room",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Black Panther",
   "move": "Metal Claw",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 50,
   "basedOn": "Vibranium claws"
@@ -122,7 +122,7 @@
  {
   "hero": "Black Panther",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Spear Toss"
@@ -130,15 +130,15 @@
  {
   "hero": "Black Panther",
   "move": "Triple Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": 10,
+  "power": 20,
   "basedOn": "Spinning Kick"
  },
  {
   "hero": "Black Panther",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": "Spirit Rend (bonus health)"
@@ -146,7 +146,7 @@
  {
   "hero": "Black Panther",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Bast's Descent ultimate"
@@ -154,23 +154,23 @@
  {
   "hero": "Black Panther",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Vibranium suit"
  },
  {
   "hero": "Black Panther",
   "move": "Hone Claws",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Panther instincts"
  },
  {
   "hero": "Black Panther",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -178,15 +178,15 @@
  {
   "hero": "Black Panther",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Black Panther",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -202,7 +202,7 @@
  {
   "hero": "Black Panther",
   "move": "Bullet Punch",
-  "type": "Steel",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -218,7 +218,7 @@
  {
   "hero": "Black Panther",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -226,7 +226,7 @@
  {
   "hero": "Black Widow",
   "move": "Thunder Punch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 75,
   "basedOn": "Widow's Bite batons"
@@ -234,7 +234,7 @@
  {
   "hero": "Black Widow",
   "move": "Electroweb",
-  "type": "Electric",
+  "type": "Spider",
   "category": "Special",
   "power": 55,
   "basedOn": "Widow's Bite"
@@ -242,7 +242,7 @@
  {
   "hero": "Black Widow",
   "move": "Zap Cannon",
-  "type": "Electric",
+  "type": "Gun",
   "category": "Special",
   "power": 120,
   "basedOn": "Red Room Rifle sniper shot"
@@ -250,7 +250,7 @@
  {
   "hero": "Black Widow",
   "move": "High Jump Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 130,
   "basedOn": "Edge Dancer"
@@ -258,7 +258,7 @@
  {
   "hero": "Black Widow",
   "move": "Discharge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": "Electro-Plasma Explosion ultimate"
@@ -266,7 +266,7 @@
  {
   "hero": "Black Widow",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Red Room spy training"
@@ -274,23 +274,23 @@
  {
   "hero": "Black Widow",
   "move": "Low Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 60,
   "basedOn": null
  },
  {
   "hero": "Black Widow",
   "move": "Triple Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": 10,
+  "power": 20,
   "basedOn": null
  },
  {
   "hero": "Black Widow",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -298,7 +298,7 @@
  {
   "hero": "Black Widow",
   "move": "Wild Charge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -306,7 +306,7 @@
  {
   "hero": "Black Widow",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -314,7 +314,7 @@
  {
   "hero": "Black Widow",
   "move": "Focus Blast",
-  "type": "Fighting",
+  "type": "Energy",
   "category": "Special",
   "power": 120,
   "basedOn": null
@@ -322,7 +322,7 @@
  {
   "hero": "Black Widow",
   "move": "Feint",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 30,
   "basedOn": null
@@ -330,7 +330,7 @@
  {
   "hero": "Black Widow",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -338,7 +338,7 @@
  {
   "hero": "Captain America",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Shield throw"
@@ -346,7 +346,7 @@
  {
   "hero": "Captain America",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": "Shield bash"
@@ -354,7 +354,7 @@
  {
   "hero": "Captain America",
   "move": "Body Press",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Physical",
   "power": 80,
   "basedOn": "Shield charge"
@@ -362,15 +362,15 @@
  {
   "hero": "Captain America",
   "move": "Wide Guard",
-  "type": "Rock",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Living Legend shield"
  },
  {
   "hero": "Captain America",
   "move": "Superpower",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Super-Soldier Slam"
@@ -378,23 +378,23 @@
  {
   "hero": "Captain America",
   "move": "Coaching",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Leading the Charge ultimate"
  },
  {
   "hero": "Captain America",
   "move": "Agility",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Liberty Rush"
  },
  {
   "hero": "Captain America",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -402,7 +402,7 @@
  {
   "hero": "Captain America",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -410,7 +410,7 @@
  {
   "hero": "Captain America",
   "move": "Mach Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -418,23 +418,23 @@
  {
   "hero": "Captain America",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Captain America",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Captain America",
   "move": "Stone Edge",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -466,7 +466,7 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Phantom Force",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 90,
   "basedOn": "Dark Teleportation ultimate"
@@ -474,23 +474,23 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Ally Switch",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Eternal Bond (Cloak and Dagger tag in)"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Mean Look",
-  "type": "Normal",
+  "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Darkforce dimension trap"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Shadow Ball",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -498,7 +498,7 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Snarl",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Special",
   "power": 55,
   "basedOn": null
@@ -516,7 +516,7 @@
   "move": "Taunt",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -524,7 +524,7 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -532,13 +532,13 @@
   "move": "Parting Shot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Hex",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Special",
   "power": 65,
   "basedOn": null
@@ -554,15 +554,15 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Obstruct",
-  "type": "Dark",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Dazzling Gleam",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Special",
   "power": 80,
   "basedOn": "Lightforce daggers"
@@ -572,45 +572,45 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Dagger Storm"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Veil of Lightforce"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Lunar Dance",
-  "type": "Psychic",
+  "type": "Cosmic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Eternal Bond ultimate"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Purify",
-  "type": "Poison",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Light purifies"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Flash",
-  "type": "Normal",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Blinding light"
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Draining Kiss",
-  "type": "Fairy",
+  "type": "Blood",
   "category": "Special",
   "power": 50,
   "basedOn": null
@@ -618,7 +618,7 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Moonblast",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Special",
   "power": 95,
   "basedOn": null
@@ -626,15 +626,15 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Wish",
-  "type": "Normal",
+  "type": "God",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -642,31 +642,31 @@
  {
   "hero": "Cloak & Dagger",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Light Screen",
-  "type": "Psychic",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cloak & Dagger",
   "move": "Misty Terrain",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Doctor Strange",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": "Daggers of Denak"
@@ -674,39 +674,39 @@
  {
   "hero": "Doctor Strange",
   "move": "Light Screen",
-  "type": "Psychic",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Shield of the Seraphim"
  },
  {
   "hero": "Doctor Strange",
   "move": "Reflect",
-  "type": "Psychic",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Shield of the Seraphim"
  },
  {
   "hero": "Doctor Strange",
   "move": "Teleport",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Pentagram of Farallah"
  },
  {
   "hero": "Doctor Strange",
   "move": "Magic Coat",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Cloak of Levitation"
  },
  {
   "hero": "Doctor Strange",
   "move": "Expanding Force",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": "Maelstrom of Madness"
@@ -714,7 +714,7 @@
  {
   "hero": "Doctor Strange",
   "move": "Infernal Parade",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 60,
   "basedOn": "Astral form"
@@ -722,7 +722,7 @@
  {
   "hero": "Doctor Strange",
   "move": "Future Sight",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Special",
   "power": 120,
   "basedOn": "Eye of Agamotto (Time Stone)"
@@ -730,15 +730,15 @@
  {
   "hero": "Doctor Strange",
   "move": "Trick Room",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Eye of Agamotto ultimate"
  },
  {
   "hero": "Doctor Strange",
   "move": "Shadow Ball",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -746,15 +746,15 @@
  {
   "hero": "Doctor Strange",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Doctor Strange",
   "move": "Hex",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Special",
   "power": 65,
   "basedOn": null
@@ -762,7 +762,7 @@
  {
   "hero": "Doctor Strange",
   "move": "Focus Blast",
-  "type": "Fighting",
+  "type": "Energy",
   "category": "Special",
   "power": 120,
   "basedOn": null
@@ -770,7 +770,7 @@
  {
   "hero": "Doctor Strange",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -778,7 +778,7 @@
  {
   "hero": "Groot",
   "move": "Bullet Seed",
-  "type": "Grass",
+  "type": "Gun",
   "category": "Physical",
   "power": 25,
   "basedOn": "Thorny Volley"
@@ -786,7 +786,7 @@
  {
   "hero": "Groot",
   "move": "Seed Bomb",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Physical",
   "power": 80,
   "basedOn": "Spore Bomb"
@@ -794,23 +794,23 @@
  {
   "hero": "Groot",
   "move": "Spiky Shield",
-  "type": "Grass",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Thornlash Wall"
  },
  {
   "hero": "Groot",
   "move": "Wide Guard",
-  "type": "Rock",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Ironwood Wall"
  },
  {
   "hero": "Groot",
   "move": "Snap Trap",
-  "type": "Grass",
+  "type": "Weapon",
   "category": "Physical",
   "power": 35,
   "basedOn": "Strangling Prison ultimate"
@@ -818,15 +818,15 @@
  {
   "hero": "Groot",
   "move": "Ingrain",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Flora colossus"
  },
  {
   "hero": "Groot",
   "move": "Wood Hammer",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Physical",
   "power": 120,
   "basedOn": "Branch smash"
@@ -834,7 +834,7 @@
  {
   "hero": "Groot",
   "move": "Power Whip",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -842,7 +842,7 @@
  {
   "hero": "Groot",
   "move": "Horn Leech",
-  "type": "Grass",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -850,7 +850,7 @@
  {
   "hero": "Groot",
   "move": "Rock Slide",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -858,7 +858,7 @@
  {
   "hero": "Groot",
   "move": "Stone Edge",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -866,7 +866,7 @@
  {
   "hero": "Groot",
   "move": "Body Press",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -874,23 +874,23 @@
  {
   "hero": "Groot",
   "move": "Curse",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Groot",
   "move": "Synthesis",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Hawkeye",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Precision arrows"
@@ -898,7 +898,7 @@
  {
   "hero": "Hawkeye",
   "move": "Pin Missile",
-  "type": "Bug",
+  "type": "Gun",
   "category": "Physical",
   "power": 25,
   "basedOn": "Blast Arrow"
@@ -906,7 +906,7 @@
  {
   "hero": "Hawkeye",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Ronin Slash"
@@ -914,23 +914,23 @@
  {
   "hero": "Hawkeye",
   "move": "Lock-On",
-  "type": "Normal",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Hunter's Sight ultimate"
  },
  {
   "hero": "Hawkeye",
   "move": "Focus Energy",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Hypersonic Arrow draw"
  },
  {
   "hero": "Hawkeye",
   "move": "Explosion",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Physical",
   "power": 250,
   "basedOn": "Explosive trick arrow"
@@ -938,15 +938,15 @@
  {
   "hero": "Hawkeye",
   "move": "Thunder Wave",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Trick arrow"
  },
  {
   "hero": "Hawkeye",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -954,7 +954,7 @@
  {
   "hero": "Hawkeye",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -962,7 +962,7 @@
  {
   "hero": "Hawkeye",
   "move": "Double-Edge",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -970,15 +970,15 @@
  {
   "hero": "Hawkeye",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Hawkeye",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -986,7 +986,7 @@
  {
   "hero": "Hawkeye",
   "move": "Rapid Spin",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 50,
   "basedOn": null
@@ -994,7 +994,7 @@
  {
   "hero": "Hawkeye",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -1002,7 +1002,7 @@
  {
   "hero": "Hela",
   "move": "Shadow Ball",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 80,
   "basedOn": "Nightsword Thorn"
@@ -1018,7 +1018,7 @@
  {
   "hero": "Hela",
   "move": "Air Slash",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 75,
   "basedOn": "Astral Flock crows"
@@ -1026,7 +1026,7 @@
  {
   "hero": "Hela",
   "move": "Infernal Parade",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 60,
   "basedOn": "Goddess of Death ultimate"
@@ -1034,7 +1034,7 @@
  {
   "hero": "Hela",
   "move": "Bitter Malice",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 75,
   "basedOn": "Ruler of Hel"
@@ -1042,9 +1042,9 @@
  {
   "hero": "Hela",
   "move": "Destiny Bond",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Goddess of Death"
  },
  {
@@ -1058,7 +1058,7 @@
  {
   "hero": "Hela",
   "move": "Hex",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Special",
   "power": 65,
   "basedOn": null
@@ -1068,15 +1068,15 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Hela",
   "move": "Will-O-Wisp",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -1100,13 +1100,13 @@
   "move": "Taunt",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Hela",
   "move": "Ominous Wind",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 60,
   "basedOn": null
@@ -1114,7 +1114,7 @@
  {
   "hero": "Hulk",
   "move": "Hammer Arm",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 100,
   "basedOn": "Heavy Blow"
@@ -1122,7 +1122,7 @@
  {
   "hero": "Hulk",
   "move": "Bounce",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 85,
   "basedOn": "Incredible Leap"
@@ -1130,7 +1130,7 @@
  {
   "hero": "Hulk",
   "move": "Gunk Shot",
-  "type": "Poison",
+  "type": "Gun",
   "category": "Physical",
   "power": 120,
   "basedOn": "Gamma Burst"
@@ -1138,23 +1138,23 @@
  {
   "hero": "Hulk",
   "move": "Endure",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Indestructible Guard"
  },
  {
   "hero": "Hulk",
   "move": "Toxic",
-  "type": "Poison",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Radioactive Lockdown"
  },
  {
   "hero": "Hulk",
   "move": "Rage Fist",
-  "type": "Ghost",
+  "type": "Brawler",
   "category": "Physical",
   "power": 50,
   "basedOn": "The madder Hulk gets..."
@@ -1162,7 +1162,7 @@
  {
   "hero": "Hulk",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Hulk Smash"
@@ -1170,7 +1170,7 @@
  {
   "hero": "Hulk",
   "move": "Superpower",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -1178,7 +1178,7 @@
  {
   "hero": "Hulk",
   "move": "Earthquake",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -1186,7 +1186,7 @@
  {
   "hero": "Hulk",
   "move": "Rock Slide",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -1194,7 +1194,7 @@
  {
   "hero": "Hulk",
   "move": "Poison Jab",
-  "type": "Poison",
+  "type": "Spider",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -1202,7 +1202,7 @@
  {
   "hero": "Hulk",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -1210,15 +1210,15 @@
  {
   "hero": "Hulk",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Hulk",
   "move": "Stomping Tantrum",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -1226,7 +1226,7 @@
  {
   "hero": "Iron Fist",
   "move": "High Jump Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 130,
   "basedOn": "Kun-Lun Kick"
@@ -1234,7 +1234,7 @@
  {
   "hero": "Iron Fist",
   "move": "Dragon Hammer",
-  "type": "Dragon",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": "The Iron Fist: chi of Shou-Lao the Undying"
@@ -1242,7 +1242,7 @@
  {
   "hero": "Iron Fist",
   "move": "Mach Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Jeet Kune Do"
@@ -1250,15 +1250,15 @@
  {
   "hero": "Iron Fist",
   "move": "Detect",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Dragon's Defense"
  },
  {
   "hero": "Iron Fist",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": "Harmony Recovery"
@@ -1266,7 +1266,7 @@
  {
   "hero": "Iron Fist",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Living Chi ultimate"
@@ -1274,7 +1274,7 @@
  {
   "hero": "Iron Fist",
   "move": "Dragon Rush",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 100,
   "basedOn": "Crane Soars"
@@ -1282,15 +1282,15 @@
  {
   "hero": "Iron Fist",
   "move": "Dragon Dance",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Heart of Shou-Lao"
  },
  {
   "hero": "Iron Fist",
   "move": "Dragon Claw",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -1298,7 +1298,7 @@
  {
   "hero": "Iron Fist",
   "move": "Outrage",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -1306,7 +1306,7 @@
  {
   "hero": "Iron Fist",
   "move": "Fire Punch",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -1314,31 +1314,31 @@
  {
   "hero": "Iron Fist",
   "move": "Triple Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": 10,
+  "power": 20,
   "basedOn": null
  },
  {
   "hero": "Iron Fist",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Iron Fist",
   "move": "Focus Energy",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Iron Fist",
   "move": "Rapid Spin",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 50,
   "basedOn": null
@@ -1346,15 +1346,15 @@
  {
   "hero": "Iron Fist",
   "move": "Low Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 60,
   "basedOn": null
  },
  {
   "hero": "Iron Man",
   "move": "Charge Beam",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 50,
   "basedOn": "Repulsor Blast"
@@ -1362,7 +1362,7 @@
  {
   "hero": "Iron Man",
   "move": "Steel Beam",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Special",
   "power": 140,
   "basedOn": "Unibeam"
@@ -1370,7 +1370,7 @@
  {
   "hero": "Iron Man",
   "move": "Hyper Beam",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 150,
   "basedOn": "Invincible Pulse Cannon ultimate"
@@ -1378,31 +1378,31 @@
  {
   "hero": "Iron Man",
   "move": "Electro Ball",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
-  "power": null,
+  "power": 0,
   "basedOn": "Micro-Missile Barrage"
  },
  {
   "hero": "Iron Man",
   "move": "Autotomize",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Armor Overdrive"
  },
  {
   "hero": "Iron Man",
   "move": "Magnet Rise",
-  "type": "Electric",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Repulsor flight"
  },
  {
   "hero": "Iron Man",
   "move": "Flash Cannon",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -1410,7 +1410,7 @@
  {
   "hero": "Iron Man",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -1418,7 +1418,7 @@
  {
   "hero": "Iron Man",
   "move": "Zap Cannon",
-  "type": "Electric",
+  "type": "Gun",
   "category": "Special",
   "power": 120,
   "basedOn": null
@@ -1426,7 +1426,7 @@
  {
   "hero": "Iron Man",
   "move": "Discharge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -1434,15 +1434,15 @@
  {
   "hero": "Iron Man",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Iron Man",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -1450,7 +1450,7 @@
  {
   "hero": "Iron Man",
   "move": "Volt Switch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 70,
   "basedOn": null
@@ -1458,9 +1458,9 @@
  {
   "hero": "Iron Man",
   "move": "Charge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -1468,7 +1468,7 @@
   "move": "Aqua Ring",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Joyful Splash"
  },
  {
@@ -1484,13 +1484,13 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing Bubble"
  },
  {
   "hero": "Jeff the Land Shark",
   "move": "Dig",
-  "type": "Ground",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": "Hide and Seek"
@@ -1506,9 +1506,9 @@
  {
   "hero": "Jeff the Land Shark",
   "move": "Baby-Doll Eyes",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Too cute to hit"
  },
  {
@@ -1538,7 +1538,7 @@
  {
   "hero": "Jeff the Land Shark",
   "move": "Crunch",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -1546,7 +1546,7 @@
  {
   "hero": "Jeff the Land Shark",
   "move": "Earthquake",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -1570,49 +1570,49 @@
  {
   "hero": "Jeff the Land Shark",
   "move": "Charm",
-  "type": "Fairy",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Loki",
   "move": "Transform",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "God of Mischief ultimate"
  },
  {
   "hero": "Loki",
   "move": "Substitute",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Doppelganger"
  },
  {
   "hero": "Loki",
   "move": "Double Team",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Deception illusion"
  },
  {
   "hero": "Loki",
   "move": "Ally Switch",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Devious Exchange"
  },
  {
   "hero": "Loki",
   "move": "Wish",
-  "type": "Normal",
+  "type": "God",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Regeneration Domain"
  },
  {
@@ -1626,7 +1626,7 @@
  {
   "hero": "Loki",
   "move": "Ice Beam",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 90,
   "basedOn": "Frost Giant heritage"
@@ -1634,7 +1634,7 @@
  {
   "hero": "Loki",
   "move": "Freeze-Dry",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 70,
   "basedOn": "Frost Giant heritage"
@@ -1652,7 +1652,7 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -1660,21 +1660,21 @@
   "move": "Taunt",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Loki",
   "move": "Trick",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Loki",
   "move": "Snarl",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Special",
   "power": 55,
   "basedOn": null
@@ -1684,13 +1684,13 @@
   "move": "Parting Shot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Luna Snow",
   "move": "Ice Shard",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Physical",
   "power": 40,
   "basedOn": "Light & Dark Ice"
@@ -1698,7 +1698,7 @@
  {
   "hero": "Luna Snow",
   "move": "Ice Beam",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 90,
   "basedOn": "Ice Arts"
@@ -1706,7 +1706,7 @@
  {
   "hero": "Luna Snow",
   "move": "Freeze-Dry",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 70,
   "basedOn": "Absolute Zero"
@@ -1714,23 +1714,23 @@
  {
   "hero": "Luna Snow",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Share the Stage"
  },
  {
   "hero": "Luna Snow",
   "move": "Quiver Dance",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Fate of Both Worlds ultimate"
  },
  {
   "hero": "Luna Snow",
   "move": "Alluring Voice",
-  "type": "Fairy",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": "K-pop idol"
@@ -1738,15 +1738,15 @@
  {
   "hero": "Luna Snow",
   "move": "Sing",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "K-pop idol"
  },
  {
   "hero": "Luna Snow",
   "move": "Icy Wind",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 55,
   "basedOn": null
@@ -1754,7 +1754,7 @@
  {
   "hero": "Luna Snow",
   "move": "Moonblast",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Special",
   "power": 95,
   "basedOn": null
@@ -1762,7 +1762,7 @@
  {
   "hero": "Luna Snow",
   "move": "Dazzling Gleam",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -1772,29 +1772,29 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Luna Snow",
   "move": "Aurora Veil",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Luna Snow",
   "move": "Snowscape",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Luna Snow",
   "move": "Draining Kiss",
-  "type": "Fairy",
+  "type": "Blood",
   "category": "Special",
   "power": 50,
   "basedOn": null
@@ -1802,7 +1802,7 @@
  {
   "hero": "Magik",
   "move": "Psyblade",
-  "type": "Psychic",
+  "type": "Weapon",
   "category": "Physical",
   "power": 80,
   "basedOn": "Soulsword"
@@ -1810,7 +1810,7 @@
  {
   "hero": "Magik",
   "move": "Psycho Cut",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Physical",
   "power": 70,
   "basedOn": "Soulsword"
@@ -1818,9 +1818,9 @@
  {
   "hero": "Magik",
   "move": "Teleport",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Stepping Discs"
  },
  {
@@ -1842,7 +1842,7 @@
  {
   "hero": "Magik",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Limbo sorcery"
@@ -1850,7 +1850,7 @@
  {
   "hero": "Magik",
   "move": "Phantom Force",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 90,
   "basedOn": "Limbo portal"
@@ -1858,9 +1858,9 @@
  {
   "hero": "Magik",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -1874,7 +1874,7 @@
  {
   "hero": "Magik",
   "move": "Zen Headbutt",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -1890,7 +1890,7 @@
  {
   "hero": "Magik",
   "move": "Shadow Claw",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -1898,7 +1898,7 @@
  {
   "hero": "Magik",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -1914,7 +1914,7 @@
  {
   "hero": "Magneto",
   "move": "Flash Cannon",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Special",
   "power": 80,
   "basedOn": "Iron Volley"
@@ -1922,7 +1922,7 @@
  {
   "hero": "Magneto",
   "move": "Magnet Bomb",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 60,
   "basedOn": "Mag-Cannon"
@@ -1930,23 +1930,23 @@
  {
   "hero": "Magneto",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Metal Bulwark"
  },
  {
   "hero": "Magneto",
   "move": "Wide Guard",
-  "type": "Rock",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Metallic Curtain"
  },
  {
   "hero": "Magneto",
   "move": "Doom Desire",
-  "type": "Steel",
+  "type": "Cosmic",
   "category": "Special",
   "power": 140,
   "basedOn": "Meteor M ultimate"
@@ -1954,23 +1954,23 @@
  {
   "hero": "Magneto",
   "move": "Magnet Rise",
-  "type": "Electric",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Magnetic flight"
  },
  {
   "hero": "Magneto",
   "move": "Magnetic Flux",
-  "type": "Electric",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Master of Magnetism"
  },
  {
   "hero": "Magneto",
   "move": "Steel Beam",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Special",
   "power": 140,
   "basedOn": null
@@ -1978,7 +1978,7 @@
  {
   "hero": "Magneto",
   "move": "Mirror Shot",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Special",
   "power": 65,
   "basedOn": null
@@ -1986,23 +1986,23 @@
  {
   "hero": "Magneto",
   "move": "Gravity",
-  "type": "Psychic",
+  "type": "Cosmic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Magneto",
   "move": "Light Screen",
-  "type": "Psychic",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Magneto",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2010,7 +2010,7 @@
  {
   "hero": "Magneto",
   "move": "Earth Power",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2018,7 +2018,7 @@
  {
   "hero": "Magneto",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2026,25 +2026,25 @@
  {
   "hero": "Mantis",
   "move": "Floral Healing",
-  "type": "Fairy",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing Flower"
  },
  {
   "hero": "Mantis",
   "move": "Sleep Powder",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Spore Slumber"
  },
  {
   "hero": "Mantis",
   "move": "Helping Hand",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Allied Inspiration"
  },
  {
@@ -2052,7 +2052,7 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Natural Anger"
  },
  {
@@ -2060,13 +2060,13 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Soul Resurgence ultimate"
  },
  {
   "hero": "Mantis",
   "move": "Psybeam",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 65,
   "basedOn": "Life Energy Blast"
@@ -2074,7 +2074,7 @@
  {
   "hero": "Mantis",
   "move": "Pollen Puff",
-  "type": "Bug",
+  "type": "Nature",
   "category": "Special",
   "power": 90,
   "basedOn": "Plant communion"
@@ -2082,15 +2082,15 @@
  {
   "hero": "Mantis",
   "move": "Hypnosis",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Empath"
  },
  {
   "hero": "Mantis",
   "move": "Bug Buzz",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2098,7 +2098,7 @@
  {
   "hero": "Mantis",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2106,7 +2106,7 @@
  {
   "hero": "Mantis",
   "move": "Energy Ball",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2114,23 +2114,23 @@
  {
   "hero": "Mantis",
   "move": "Quiver Dance",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Mantis",
   "move": "Leech Seed",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Mantis",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -2138,7 +2138,7 @@
  {
   "hero": "Moon Knight",
   "move": "Spirit Shackle",
-  "type": "Ghost",
+  "type": "Gun",
   "category": "Physical",
   "power": 80,
   "basedOn": "Crescent Darts"
@@ -2146,15 +2146,15 @@
  {
   "hero": "Moon Knight",
   "move": "Gravity",
-  "type": "Psychic",
+  "type": "Cosmic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Ankh"
  },
  {
   "hero": "Moon Knight",
   "move": "Shadow Sneak",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 40,
   "basedOn": "Night Glider"
@@ -2162,7 +2162,7 @@
  {
   "hero": "Moon Knight",
   "move": "Poltergeist",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Physical",
   "power": 110,
   "basedOn": "Hand of Khonshu ultimate"
@@ -2170,7 +2170,7 @@
  {
   "hero": "Moon Knight",
   "move": "High Jump Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 130,
   "basedOn": "Moon Kick"
@@ -2178,7 +2178,7 @@
  {
   "hero": "Moon Knight",
   "move": "Rage Fist",
-  "type": "Ghost",
+  "type": "Brawler",
   "category": "Physical",
   "power": 50,
   "basedOn": "Fist of Khonshu"
@@ -2186,7 +2186,7 @@
  {
   "hero": "Moon Knight",
   "move": "Moonblast",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Special",
   "power": 95,
   "basedOn": "Moon power"
@@ -2194,15 +2194,15 @@
  {
   "hero": "Moon Knight",
   "move": "Moonlight",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Khonshu's moon"
  },
  {
   "hero": "Moon Knight",
   "move": "Shadow Claw",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -2210,7 +2210,7 @@
  {
   "hero": "Moon Knight",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -2218,7 +2218,7 @@
  {
   "hero": "Moon Knight",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -2226,7 +2226,7 @@
  {
   "hero": "Moon Knight",
   "move": "Phantom Force",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -2234,15 +2234,15 @@
  {
   "hero": "Moon Knight",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Moon Knight",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -2282,7 +2282,7 @@
  {
   "hero": "Namor",
   "move": "Brave Bird",
-  "type": "Flying",
+  "type": "Beast",
   "category": "Physical",
   "power": 120,
   "basedOn": "Ankle wings"
@@ -2306,7 +2306,7 @@
  {
   "hero": "Namor",
   "move": "Dual Wingbeat",
-  "type": "Flying",
+  "type": "God",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -2314,7 +2314,7 @@
  {
   "hero": "Namor",
   "move": "Hurricane",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -2338,7 +2338,7 @@
  {
   "hero": "Namor",
   "move": "Ice Beam",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2348,21 +2348,21 @@
   "move": "Rain Dance",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Namor",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Peni Parker",
   "move": "Electroweb",
-  "type": "Electric",
+  "type": "Spider",
   "category": "Special",
   "power": 55,
   "basedOn": "Cyber-Web"
@@ -2370,31 +2370,31 @@
  {
   "hero": "Peni Parker",
   "move": "Sticky Web",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Bionic Spider-Nest"
  },
  {
   "hero": "Peni Parker",
   "move": "Spikes",
-  "type": "Ground",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Arachno-Mine"
  },
  {
   "hero": "Peni Parker",
   "move": "Silk Trap",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Cyber-Web shield"
  },
  {
   "hero": "Peni Parker",
   "move": "Lunge",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Physical",
   "power": 80,
   "basedOn": "Spider-Sweeper ultimate"
@@ -2402,23 +2402,23 @@
  {
   "hero": "Peni Parker",
   "move": "Shift Gear",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "SP//dr mech"
  },
  {
   "hero": "Peni Parker",
   "move": "Gyro Ball",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
-  "power": null,
+  "power": 0,
   "basedOn": "SP//dr mech"
  },
  {
   "hero": "Peni Parker",
   "move": "Bug Bite",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Physical",
   "power": 60,
   "basedOn": null
@@ -2426,7 +2426,7 @@
  {
   "hero": "Peni Parker",
   "move": "X-Scissor",
-  "type": "Bug",
+  "type": "Weapon",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -2434,7 +2434,7 @@
  {
   "hero": "Peni Parker",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -2442,23 +2442,23 @@
  {
   "hero": "Peni Parker",
   "move": "Heavy Slam",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Physical",
-  "power": null,
+  "power": 100,
   "basedOn": null
  },
  {
   "hero": "Peni Parker",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Peni Parker",
   "move": "Thunder Punch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -2466,7 +2466,7 @@
  {
   "hero": "Peni Parker",
   "move": "Leech Life",
-  "type": "Bug",
+  "type": "Blood",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -2474,7 +2474,7 @@
  {
   "hero": "Psylocke",
   "move": "Psyblade",
-  "type": "Psychic",
+  "type": "Weapon",
   "category": "Physical",
   "power": 80,
   "basedOn": "Psionic katana"
@@ -2482,7 +2482,7 @@
  {
   "hero": "Psylocke",
   "move": "Psycho Cut",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Physical",
   "power": 70,
   "basedOn": "Psi-Blade Dash"
@@ -2490,7 +2490,7 @@
  {
   "hero": "Psylocke",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Wing Shurikens"
@@ -2498,23 +2498,23 @@
  {
   "hero": "Psylocke",
   "move": "Double Team",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Psychic Stealth"
  },
  {
   "hero": "Psylocke",
   "move": "Quiver Dance",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Dance of the Butterfly ultimate"
  },
  {
   "hero": "Psylocke",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": "Ninja swordsmanship"
@@ -2522,7 +2522,7 @@
  {
   "hero": "Psylocke",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -2530,7 +2530,7 @@
  {
   "hero": "Psylocke",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -2538,15 +2538,15 @@
  {
   "hero": "Psylocke",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Psylocke",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2562,7 +2562,7 @@
  {
   "hero": "Psylocke",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -2570,7 +2570,7 @@
  {
   "hero": "Psylocke",
   "move": "Steel Wing",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -2578,7 +2578,7 @@
  {
   "hero": "Psylocke",
   "move": "Zen Headbutt",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -2586,7 +2586,7 @@
  {
   "hero": "The Punisher",
   "move": "Spike Cannon",
-  "type": "Normal",
+  "type": "Gun",
   "category": "Physical",
   "power": 20,
   "basedOn": "Final Judgement gatling ultimate"
@@ -2594,15 +2594,15 @@
  {
   "hero": "The Punisher",
   "move": "Smokescreen",
-  "type": "Normal",
+  "type": "Gun",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Scourge Grenade"
  },
  {
   "hero": "The Punisher",
   "move": "Retaliate",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": "Vengeance"
@@ -2618,15 +2618,15 @@
  {
   "hero": "The Punisher",
   "move": "Spikes",
-  "type": "Ground",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Culling Turret"
  },
  {
   "hero": "The Punisher",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Vantage Connection zipline"
@@ -2642,7 +2642,7 @@
  {
   "hero": "The Punisher",
   "move": "Crunch",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -2666,7 +2666,7 @@
  {
   "hero": "The Punisher",
   "move": "Facade",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -2674,7 +2674,7 @@
  {
   "hero": "The Punisher",
   "move": "Double-Edge",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -2682,15 +2682,15 @@
  {
   "hero": "The Punisher",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "The Punisher",
   "move": "Bullet Punch",
-  "type": "Steel",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -2698,47 +2698,47 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Electro Ball",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
-  "power": null,
+  "power": 0,
   "basedOn": "Bombard Mode"
  },
  {
   "hero": "Rocket Raccoon",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Repair Mode"
  },
  {
   "hero": "Rocket Raccoon",
   "move": "Wish",
-  "type": "Normal",
+  "type": "God",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Battle Rebirth Beacon"
  },
  {
   "hero": "Rocket Raccoon",
   "move": "Helping Hand",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "C.Y.A. ultimate"
  },
  {
   "hero": "Rocket Raccoon",
   "move": "Gear Up",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Ammo Overload"
  },
  {
   "hero": "Rocket Raccoon",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Jetpack Dash"
@@ -2754,7 +2754,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -2762,7 +2762,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Discharge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -2770,7 +2770,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Volt Switch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 70,
   "basedOn": null
@@ -2778,7 +2778,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -2786,7 +2786,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Tri Attack",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -2794,7 +2794,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "Spark",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 65,
   "basedOn": null
@@ -2802,7 +2802,7 @@
  {
   "hero": "Rocket Raccoon",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -2810,7 +2810,7 @@
  {
   "hero": "Scarlet Witch",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": "Chaos Control"
@@ -2818,7 +2818,7 @@
  {
   "hero": "Scarlet Witch",
   "move": "Psybeam",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 65,
   "basedOn": "Chaotic Bolt"
@@ -2826,15 +2826,15 @@
  {
   "hero": "Scarlet Witch",
   "move": "Imprison",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Dark Seal"
  },
  {
   "hero": "Scarlet Witch",
   "move": "Expanding Force",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": "Reality Erasure ultimate"
@@ -2842,7 +2842,7 @@
  {
   "hero": "Scarlet Witch",
   "move": "Mystical Fire",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Special",
   "power": 75,
   "basedOn": "Chaos magic"
@@ -2858,15 +2858,15 @@
  {
   "hero": "Scarlet Witch",
   "move": "Magic Room",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Mystic Projection"
  },
  {
   "hero": "Scarlet Witch",
   "move": "Eerie Spell",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Special",
   "power": 80,
   "basedOn": "\"No more mutants\""
@@ -2884,21 +2884,21 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Scarlet Witch",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Scarlet Witch",
   "move": "Hex",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Special",
   "power": 65,
   "basedOn": null
@@ -2906,15 +2906,15 @@
  {
   "hero": "Scarlet Witch",
   "move": "Trick Room",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Scarlet Witch",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -2922,15 +2922,15 @@
  {
   "hero": "Spider-Man",
   "move": "Detect",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Spider-Sense"
  },
  {
   "hero": "Spider-Man",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": "Web-Swing"
@@ -2938,15 +2938,15 @@
  {
   "hero": "Spider-Man",
   "move": "String Shot",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Web-Cluster"
  },
  {
   "hero": "Spider-Man",
   "move": "Lunge",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Physical",
   "power": 80,
   "basedOn": "Get Over Here!"
@@ -2954,15 +2954,15 @@
  {
   "hero": "Spider-Man",
   "move": "Triple Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": 10,
+  "power": 20,
   "basedOn": "Amazing Combo"
  },
  {
   "hero": "Spider-Man",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Spectacular Spin ultimate"
@@ -2970,7 +2970,7 @@
  {
   "hero": "Spider-Man",
   "move": "First Impression",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Physical",
   "power": 90,
   "basedOn": "Friendly neighborhood ambush"
@@ -2978,7 +2978,7 @@
  {
   "hero": "Spider-Man",
   "move": "Electroweb",
-  "type": "Electric",
+  "type": "Spider",
   "category": "Special",
   "power": 55,
   "basedOn": "Web-shooter tech"
@@ -2986,7 +2986,7 @@
  {
   "hero": "Spider-Man",
   "move": "Mach Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -2994,7 +2994,7 @@
  {
   "hero": "Spider-Man",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -3002,7 +3002,7 @@
  {
   "hero": "Spider-Man",
   "move": "Acrobatics",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 55,
   "basedOn": null
@@ -3010,7 +3010,7 @@
  {
   "hero": "Spider-Man",
   "move": "Leech Life",
-  "type": "Bug",
+  "type": "Blood",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -3018,23 +3018,23 @@
  {
   "hero": "Spider-Man",
   "move": "Sticky Web",
-  "type": "Bug",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Spider-Man",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Squirrel Girl",
   "move": "Population Bomb",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 20,
   "basedOn": "Unbeatable Squirrel Tsunami ultimate"
@@ -3042,7 +3042,7 @@
  {
   "hero": "Squirrel Girl",
   "move": "Seed Bomb",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Physical",
   "power": 80,
   "basedOn": "Burst Acorn"
@@ -3050,15 +3050,15 @@
  {
   "hero": "Squirrel Girl",
   "move": "Block",
-  "type": "Normal",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Squirrel Blockade"
  },
  {
   "hero": "Squirrel Girl",
   "move": "Tail Slap",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 25,
   "basedOn": "Squirrel tail"
@@ -3066,31 +3066,31 @@
  {
   "hero": "Squirrel Girl",
   "move": "Super Fang",
-  "type": "Normal",
+  "type": "Blood",
   "category": "Physical",
-  "power": null,
+  "power": 0,
   "basedOn": "Squirrel bite"
  },
  {
   "hero": "Squirrel Girl",
   "move": "Follow Me",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Squirrel army"
  },
  {
   "hero": "Squirrel Girl",
   "move": "Tidy Up",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Squirrel army"
  },
  {
   "hero": "Squirrel Girl",
   "move": "Bullet Seed",
-  "type": "Grass",
+  "type": "Gun",
   "category": "Physical",
   "power": 25,
   "basedOn": null
@@ -3098,7 +3098,7 @@
  {
   "hero": "Squirrel Girl",
   "move": "Play Rough",
-  "type": "Fairy",
+  "type": "Brawler",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -3106,23 +3106,23 @@
  {
   "hero": "Squirrel Girl",
   "move": "Charm",
-  "type": "Fairy",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Squirrel Girl",
   "move": "Baby-Doll Eyes",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Squirrel Girl",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -3130,7 +3130,7 @@
  {
   "hero": "Squirrel Girl",
   "move": "Spirit Break",
-  "type": "Fairy",
+  "type": "Magic",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -3138,7 +3138,7 @@
  {
   "hero": "Squirrel Girl",
   "move": "Facade",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -3146,7 +3146,7 @@
  {
   "hero": "Star-Lord",
   "move": "Tri Attack",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": "Element Guns"
@@ -3154,7 +3154,7 @@
  {
   "hero": "Star-Lord",
   "move": "Swift",
-  "type": "Normal",
+  "type": "Cosmic",
   "category": "Special",
   "power": 60,
   "basedOn": "Galactic Legend ultimate (auto-aim)"
@@ -3162,7 +3162,7 @@
  {
   "hero": "Star-Lord",
   "move": "Acrobatics",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 55,
   "basedOn": "Rocket Propulsion"
@@ -3170,7 +3170,7 @@
  {
   "hero": "Star-Lord",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": "Stellar Shift"
@@ -3178,23 +3178,23 @@
  {
   "hero": "Star-Lord",
   "move": "Teeter Dance",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Dance-off"
  },
  {
   "hero": "Star-Lord",
   "move": "Tailwind",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Jet boots"
  },
  {
   "hero": "Star-Lord",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": "Element Guns"
@@ -3202,7 +3202,7 @@
  {
   "hero": "Star-Lord",
   "move": "Ice Beam",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 90,
   "basedOn": "Element Guns"
@@ -3210,7 +3210,7 @@
  {
   "hero": "Star-Lord",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": "Element Guns"
@@ -3218,7 +3218,7 @@
  {
   "hero": "Star-Lord",
   "move": "Air Slash",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 75,
   "basedOn": null
@@ -3226,7 +3226,7 @@
  {
   "hero": "Star-Lord",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -3234,7 +3234,7 @@
  {
   "hero": "Star-Lord",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -3242,7 +3242,7 @@
  {
   "hero": "Star-Lord",
   "move": "Brave Bird",
-  "type": "Flying",
+  "type": "Beast",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -3250,7 +3250,7 @@
  {
   "hero": "Star-Lord",
   "move": "Hyper Voice",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -3258,7 +3258,7 @@
  {
   "hero": "Storm",
   "move": "Air Slash",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 75,
   "basedOn": "Wind Blade"
@@ -3266,7 +3266,7 @@
  {
   "hero": "Storm",
   "move": "Hurricane",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 110,
   "basedOn": "Omega Hurricane ultimate"
@@ -3274,7 +3274,7 @@
  {
   "hero": "Storm",
   "move": "Bleakwind Storm",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 100,
   "basedOn": "Weather Control (tornado)"
@@ -3282,7 +3282,7 @@
  {
   "hero": "Storm",
   "move": "Rising Voltage",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 70,
   "basedOn": "Bolt Rush"
@@ -3292,21 +3292,21 @@
   "move": "Rain Dance",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Weather Control"
  },
  {
   "hero": "Storm",
   "move": "Sunny Day",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Weather Control"
  },
  {
   "hero": "Storm",
   "move": "Weather Ball",
-  "type": "Normal",
+  "type": "Nature",
   "category": "Special",
   "power": 50,
   "basedOn": "Goddess of weather"
@@ -3314,7 +3314,7 @@
  {
   "hero": "Storm",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -3322,7 +3322,7 @@
  {
   "hero": "Storm",
   "move": "Thunder",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -3330,7 +3330,7 @@
  {
   "hero": "Storm",
   "move": "Blizzard",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -3338,15 +3338,15 @@
  {
   "hero": "Storm",
   "move": "Tailwind",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Storm",
   "move": "Electro Shot",
-  "type": "Electric",
+  "type": "Technology",
   "category": "Special",
   "power": 130,
   "basedOn": null
@@ -3354,23 +3354,23 @@
  {
   "hero": "Storm",
   "move": "Roost",
-  "type": "Flying",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Storm",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Thor",
   "move": "Gigaton Hammer",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 160,
   "basedOn": "Mjolnir Bash"
@@ -3378,7 +3378,7 @@
  {
   "hero": "Thor",
   "move": "Supercell Slam",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 100,
   "basedOn": "Hammer Throw / leap"
@@ -3386,15 +3386,15 @@
  {
   "hero": "Thor",
   "move": "Electric Terrain",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Lightning Realm"
  },
  {
   "hero": "Thor",
   "move": "Bolt Strike",
-  "type": "Electric",
+  "type": "God",
   "category": "Physical",
   "power": 130,
   "basedOn": "God of Thunder ultimate"
@@ -3402,7 +3402,7 @@
  {
   "hero": "Thor",
   "move": "Thunder Punch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 75,
   "basedOn": "Storm Surge"
@@ -3410,15 +3410,15 @@
  {
   "hero": "Thor",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Awakening Rune (Thorforce)"
  },
  {
   "hero": "Thor",
   "move": "Thunder",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": "Asgardian storms"
@@ -3426,7 +3426,7 @@
  {
   "hero": "Thor",
   "move": "Wild Charge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -3434,7 +3434,7 @@
  {
   "hero": "Thor",
   "move": "Hammer Arm",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -3442,7 +3442,7 @@
  {
   "hero": "Thor",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -3450,7 +3450,7 @@
  {
   "hero": "Thor",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -3458,7 +3458,7 @@
  {
   "hero": "Thor",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -3466,7 +3466,7 @@
  {
   "hero": "Thor",
   "move": "Thunderclap",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 70,
   "basedOn": null
@@ -3474,7 +3474,7 @@
  {
   "hero": "Thor",
   "move": "Fly",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -3482,7 +3482,7 @@
  {
   "hero": "Venom",
   "move": "Power Whip",
-  "type": "Grass",
+  "type": "Nature",
   "category": "Physical",
   "power": 120,
   "basedOn": "Dark Tendrils"
@@ -3490,7 +3490,7 @@
  {
   "hero": "Venom",
   "move": "Bind",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 15,
   "basedOn": "Cellular Corrosion"
@@ -3498,7 +3498,7 @@
  {
   "hero": "Venom",
   "move": "Jaw Lock",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": "Feast of the Abyss ultimate"
@@ -3506,15 +3506,15 @@
  {
   "hero": "Venom",
   "move": "Substitute",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Symbiotic Resilience"
  },
  {
   "hero": "Venom",
   "move": "Body Slam",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 85,
   "basedOn": "Frenzied Arrival"
@@ -3522,7 +3522,7 @@
  {
   "hero": "Venom",
   "move": "Crunch",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": "\"We are Venom\""
@@ -3530,7 +3530,7 @@
  {
   "hero": "Venom",
   "move": "Poison Fang",
-  "type": "Poison",
+  "type": "Spider",
   "category": "Physical",
   "power": 50,
   "basedOn": "Symbiote bite"
@@ -3538,7 +3538,7 @@
  {
   "hero": "Venom",
   "move": "Poison Jab",
-  "type": "Poison",
+  "type": "Spider",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -3546,7 +3546,7 @@
  {
   "hero": "Venom",
   "move": "Gunk Shot",
-  "type": "Poison",
+  "type": "Gun",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -3578,23 +3578,23 @@
  {
   "hero": "Venom",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Venom",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Winter Soldier",
   "move": "Meteor Mash",
-  "type": "Steel",
+  "type": "Cosmic",
   "category": "Physical",
   "power": 90,
   "basedOn": "Trooper's Fist"
@@ -3602,7 +3602,7 @@
  {
   "hero": "Winter Soldier",
   "move": "Thunder Punch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 75,
   "basedOn": "Tainted Voltage"
@@ -3610,15 +3610,15 @@
  {
   "hero": "Winter Soldier",
   "move": "Heavy Slam",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Physical",
-  "power": null,
+  "power": 100,
   "basedOn": "Kraken Impact ultimate"
  },
  {
   "hero": "Winter Soldier",
   "move": "Ice Punch",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": "Cryo sleep"
@@ -3634,7 +3634,7 @@
  {
   "hero": "Winter Soldier",
   "move": "Bullet Punch",
-  "type": "Steel",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Roterstern"
@@ -3642,7 +3642,7 @@
  {
   "hero": "Winter Soldier",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -3674,7 +3674,7 @@
  {
   "hero": "Winter Soldier",
   "move": "Shadow Claw",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -3682,15 +3682,15 @@
  {
   "hero": "Winter Soldier",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Winter Soldier",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -3698,7 +3698,7 @@
  {
   "hero": "Winter Soldier",
   "move": "Flash Cannon",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -3706,7 +3706,7 @@
  {
   "hero": "Wolverine",
   "move": "Metal Claw",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 50,
   "basedOn": "Savage Claw"
@@ -3714,7 +3714,7 @@
  {
   "hero": "Wolverine",
   "move": "Crush Claw",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 75,
   "basedOn": "Berserk Claw Strike"
@@ -3722,7 +3722,7 @@
  {
   "hero": "Wolverine",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Feral Leap"
@@ -3730,31 +3730,31 @@
  {
   "hero": "Wolverine",
   "move": "Recover",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Undying Animal (healing factor)"
  },
  {
   "hero": "Wolverine",
   "move": "Endeavor",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 0,
   "basedOn": "Last Stand ultimate"
  },
  {
   "hero": "Wolverine",
   "move": "Reversal",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 0,
   "basedOn": "Berserker rage"
  },
  {
   "hero": "Wolverine",
   "move": "Dire Claw",
-  "type": "Poison",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": "Adamantium claws"
@@ -3762,7 +3762,7 @@
  {
   "hero": "Wolverine",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -3770,7 +3770,7 @@
  {
   "hero": "Wolverine",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -3778,23 +3778,23 @@
  {
   "hero": "Wolverine",
   "move": "Hone Claws",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Wolverine",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Wolverine",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -3802,7 +3802,7 @@
  {
   "hero": "Wolverine",
   "move": "Thrash",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -3810,7 +3810,7 @@
  {
   "hero": "Wolverine",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -3818,7 +3818,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Mega Punch",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 80,
   "basedOn": "Stretch Punch"
@@ -3826,7 +3826,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Wrap",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 15,
   "basedOn": "Flexible Elongation"
@@ -3834,7 +3834,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Bounce",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 85,
   "basedOn": "Reflexive Rubber"
@@ -3842,7 +3842,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Body Slam",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 85,
   "basedOn": "Brainiac Bounce ultimate"
@@ -3850,31 +3850,31 @@
  {
   "hero": "Mister Fantastic",
   "move": "Coil",
-  "type": "Poison",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Elastic body"
  },
  {
   "hero": "Mister Fantastic",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Elastic Strength"
  },
  {
   "hero": "Mister Fantastic",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Smartest man alive"
  },
  {
   "hero": "Mister Fantastic",
   "move": "Comet Punch",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 18,
   "basedOn": null
@@ -3882,7 +3882,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Double-Edge",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -3890,7 +3890,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Power-Up Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -3898,7 +3898,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Ice Punch",
-  "type": "Ice",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -3906,7 +3906,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Thunder Punch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -3914,7 +3914,7 @@
  {
   "hero": "Mister Fantastic",
   "move": "Facade",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -3930,7 +3930,7 @@
  {
   "hero": "Invisible Woman",
   "move": "Psybeam",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 65,
   "basedOn": "Orb Projection"
@@ -3938,7 +3938,7 @@
  {
   "hero": "Invisible Woman",
   "move": "Expanding Force",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": "Psionic Vortex"
@@ -3946,47 +3946,47 @@
  {
   "hero": "Invisible Woman",
   "move": "Light Screen",
-  "type": "Psychic",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Guardian Shield"
  },
  {
   "hero": "Invisible Woman",
   "move": "Reflect",
-  "type": "Psychic",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Guardian Shield"
  },
  {
   "hero": "Invisible Woman",
   "move": "Double Team",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Veiled Step"
  },
  {
   "hero": "Invisible Woman",
   "move": "Wide Guard",
-  "type": "Rock",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Invisible Boundary ultimate"
  },
  {
   "hero": "Invisible Woman",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Force-field healing"
  },
  {
   "hero": "Invisible Woman",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -3994,7 +3994,7 @@
  {
   "hero": "Invisible Woman",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -4004,29 +4004,29 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Invisible Woman",
   "move": "Substitute",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Invisible Woman",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Invisible Woman",
   "move": "Force Palm",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 60,
   "basedOn": null
@@ -4034,15 +4034,15 @@
  {
   "hero": "Invisible Woman",
   "move": "Barrier",
-  "type": "Psychic",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Human Torch",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": "Plasma Disk"
@@ -4050,7 +4050,7 @@
  {
   "hero": "Human Torch",
   "move": "Fire Blast",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": "Blazing Blast"
@@ -4058,7 +4058,7 @@
  {
   "hero": "Human Torch",
   "move": "Fire Spin",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 35,
   "basedOn": "Pyro-Prison"
@@ -4066,7 +4066,7 @@
  {
   "hero": "Human Torch",
   "move": "Burn Up",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 130,
   "basedOn": "Supernova ultimate"
@@ -4074,7 +4074,7 @@
  {
   "hero": "Human Torch",
   "move": "Flare Blitz",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Physical",
   "power": 120,
   "basedOn": "Flaming Meteor"
@@ -4082,7 +4082,7 @@
  {
   "hero": "Human Torch",
   "move": "Fly",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Physical",
   "power": 90,
   "basedOn": "Flame On"
@@ -4090,7 +4090,7 @@
  {
   "hero": "Human Torch",
   "move": "Heat Wave",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 95,
   "basedOn": null
@@ -4098,7 +4098,7 @@
  {
   "hero": "Human Torch",
   "move": "Overheat",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 130,
   "basedOn": null
@@ -4106,7 +4106,7 @@
  {
   "hero": "Human Torch",
   "move": "Air Slash",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 75,
   "basedOn": null
@@ -4114,7 +4114,7 @@
  {
   "hero": "Human Torch",
   "move": "Hurricane",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -4122,7 +4122,7 @@
  {
   "hero": "Human Torch",
   "move": "Flame Charge",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Physical",
   "power": 50,
   "basedOn": null
@@ -4130,23 +4130,23 @@
  {
   "hero": "Human Torch",
   "move": "Will-O-Wisp",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Human Torch",
   "move": "Sunny Day",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Human Torch",
   "move": "Inferno",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 100,
   "basedOn": null
@@ -4154,7 +4154,7 @@
  {
   "hero": "The Thing",
   "move": "Rock Smash",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Rock Smasher"
@@ -4162,7 +4162,7 @@
  {
   "hero": "The Thing",
   "move": "Hammer Arm",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 100,
   "basedOn": "Stone Haymaker"
@@ -4170,7 +4170,7 @@
  {
   "hero": "The Thing",
   "move": "Body Press",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Physical",
   "power": 80,
   "basedOn": "Yancy Street Charge"
@@ -4178,7 +4178,7 @@
  {
   "hero": "The Thing",
   "move": "Stomping Tantrum",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 75,
   "basedOn": "Embattled Leap"
@@ -4186,7 +4186,7 @@
  {
   "hero": "The Thing",
   "move": "Head Smash",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 150,
   "basedOn": "Clobberin' Time ultimate"
@@ -4194,15 +4194,15 @@
  {
   "hero": "The Thing",
   "move": "Wide Guard",
-  "type": "Rock",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Protects his team"
  },
  {
   "hero": "The Thing",
   "move": "Stone Edge",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -4210,7 +4210,7 @@
  {
   "hero": "The Thing",
   "move": "Rock Slide",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -4218,23 +4218,23 @@
  {
   "hero": "The Thing",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "The Thing",
   "move": "Stealth Rock",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "The Thing",
   "move": "Earthquake",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -4242,7 +4242,7 @@
  {
   "hero": "The Thing",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -4250,7 +4250,7 @@
  {
   "hero": "The Thing",
   "move": "Mach Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -4258,15 +4258,15 @@
  {
   "hero": "The Thing",
   "move": "Rock Polish",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Emma Frost",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": "Psychic Grasp"
@@ -4274,7 +4274,7 @@
  {
   "hero": "Emma Frost",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": "Psychic Spear"
@@ -4282,7 +4282,7 @@
  {
   "hero": "Emma Frost",
   "move": "Diamond Storm",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 100,
   "basedOn": "Diamond Form"
@@ -4290,7 +4290,7 @@
  {
   "hero": "Emma Frost",
   "move": "Power Gem",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Special",
   "power": 80,
   "basedOn": "Faceted Fury ultimate"
@@ -4298,31 +4298,31 @@
  {
   "hero": "Emma Frost",
   "move": "Hypnosis",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Mind's Aegis / telepathy"
  },
  {
   "hero": "Emma Frost",
   "move": "Attract",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Psionic Seduction"
  },
  {
   "hero": "Emma Frost",
   "move": "Iron Defense",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Diamond Form"
  },
  {
   "hero": "Emma Frost",
   "move": "Zen Headbutt",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -4330,7 +4330,7 @@
  {
   "hero": "Emma Frost",
   "move": "Stone Edge",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -4338,7 +4338,7 @@
  {
   "hero": "Emma Frost",
   "move": "Rock Slide",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -4346,31 +4346,31 @@
  {
   "hero": "Emma Frost",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Emma Frost",
   "move": "Psychic Terrain",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Emma Frost",
   "move": "Stealth Rock",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Emma Frost",
   "move": "Body Press",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -4378,7 +4378,7 @@
  {
   "hero": "Ultron",
   "move": "Charge Beam",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 50,
   "basedOn": "Encephalo-Ray"
@@ -4386,31 +4386,31 @@
  {
   "hero": "Ultron",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Imperative: Patch drones"
  },
  {
   "hero": "Ultron",
   "move": "Magnet Rise",
-  "type": "Electric",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Dynamic Flight"
  },
  {
   "hero": "Ultron",
   "move": "Light Screen",
-  "type": "Psychic",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Imperative: Firewall"
  },
  {
   "hero": "Ultron",
   "move": "Hyper Beam",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 150,
   "basedOn": "Concentrated beam ultimate"
@@ -4418,23 +4418,23 @@
  {
   "hero": "Ultron",
   "move": "Recover",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Rebuilds himself"
  },
  {
   "hero": "Ultron",
   "move": "Metal Sound",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Machine"
  },
  {
   "hero": "Ultron",
   "move": "Zap Cannon",
-  "type": "Electric",
+  "type": "Gun",
   "category": "Special",
   "power": 120,
   "basedOn": null
@@ -4442,7 +4442,7 @@
  {
   "hero": "Ultron",
   "move": "Thunderbolt",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -4450,7 +4450,7 @@
  {
   "hero": "Ultron",
   "move": "Flash Cannon",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -4458,7 +4458,7 @@
  {
   "hero": "Ultron",
   "move": "Steel Beam",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Special",
   "power": 140,
   "basedOn": null
@@ -4466,7 +4466,7 @@
  {
   "hero": "Ultron",
   "move": "Discharge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -4474,7 +4474,7 @@
  {
   "hero": "Ultron",
   "move": "Volt Switch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 70,
   "basedOn": null
@@ -4484,13 +4484,13 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Phoenix",
   "move": "Psychic",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 90,
   "basedOn": "Telekinesis"
@@ -4498,7 +4498,7 @@
  {
   "hero": "Phoenix",
   "move": "Mystical Fire",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Special",
   "power": 75,
   "basedOn": "Phoenix Force flames"
@@ -4506,7 +4506,7 @@
  {
   "hero": "Phoenix",
   "move": "Fiery Dance",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": "Firebird"
@@ -4514,15 +4514,15 @@
  {
   "hero": "Phoenix",
   "move": "Gravity",
-  "type": "Psychic",
+  "type": "Cosmic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Psionic Gravity"
  },
  {
   "hero": "Phoenix",
   "move": "Burn Up",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 130,
   "basedOn": "Endsong ultimate"
@@ -4530,15 +4530,15 @@
  {
   "hero": "Phoenix",
   "move": "Morning Sun",
-  "type": "Normal",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Rebirth"
  },
  {
   "hero": "Phoenix",
   "move": "Future Sight",
-  "type": "Psychic",
+  "type": "Magic",
   "category": "Special",
   "power": 120,
   "basedOn": "Psychic precognition"
@@ -4546,7 +4546,7 @@
  {
   "hero": "Phoenix",
   "move": "Psyshock",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -4554,7 +4554,7 @@
  {
   "hero": "Phoenix",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -4562,7 +4562,7 @@
  {
   "hero": "Phoenix",
   "move": "Fire Blast",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -4570,7 +4570,7 @@
  {
   "hero": "Phoenix",
   "move": "Heat Wave",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 95,
   "basedOn": null
@@ -4578,7 +4578,7 @@
  {
   "hero": "Phoenix",
   "move": "Expanding Force",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -4586,15 +4586,15 @@
  {
   "hero": "Phoenix",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Phoenix",
   "move": "Shadow Ball",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -4602,7 +4602,7 @@
  {
   "hero": "Blade",
   "move": "Kowtow Cleave",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 85,
   "basedOn": "Ancestral Sword"
@@ -4610,7 +4610,7 @@
  {
   "hero": "Blade",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": "Silver blade"
@@ -4618,7 +4618,7 @@
  {
   "hero": "Blade",
   "move": "Bullet Punch",
-  "type": "Steel",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Hunter's Shotgun"
@@ -4626,7 +4626,7 @@
  {
   "hero": "Blade",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": "Dhampir lifesteal"
@@ -4634,7 +4634,7 @@
  {
   "hero": "Blade",
   "move": "Leech Life",
-  "type": "Bug",
+  "type": "Blood",
   "category": "Physical",
   "power": 80,
   "basedOn": "Dhampir"
@@ -4642,7 +4642,7 @@
  {
   "hero": "Blade",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Vampire hunter"
@@ -4650,15 +4650,15 @@
  {
   "hero": "Blade",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Bloody Edge ultimate"
  },
  {
   "hero": "Blade",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -4690,7 +4690,7 @@
  {
   "hero": "Blade",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -4698,7 +4698,7 @@
  {
   "hero": "Blade",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -4706,7 +4706,7 @@
  {
   "hero": "Blade",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -4714,7 +4714,7 @@
  {
   "hero": "Angela",
   "move": "Flying Press",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 100,
   "basedOn": "Assassin's Charge"
@@ -4722,7 +4722,7 @@
  {
   "hero": "Angela",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": "Divine Judgement"
@@ -4730,7 +4730,7 @@
  {
   "hero": "Angela",
   "move": "Sky Attack",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Physical",
   "power": 140,
   "basedOn": "Heven's Retribution ultimate"
@@ -4738,7 +4738,7 @@
  {
   "hero": "Angela",
   "move": "Wrap",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 15,
   "basedOn": "Ichor ribbons"
@@ -4746,15 +4746,15 @@
  {
   "hero": "Angela",
   "move": "Wide Guard",
-  "type": "Rock",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Ichor shield"
  },
  {
   "hero": "Angela",
   "move": "Brave Bird",
-  "type": "Flying",
+  "type": "Beast",
   "category": "Physical",
   "power": 120,
   "basedOn": "Angel of Heven"
@@ -4762,7 +4762,7 @@
  {
   "hero": "Angela",
   "move": "Spirit Break",
-  "type": "Fairy",
+  "type": "Magic",
   "category": "Physical",
   "power": 75,
   "basedOn": "Angel"
@@ -4770,7 +4770,7 @@
  {
   "hero": "Angela",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -4778,7 +4778,7 @@
  {
   "hero": "Angela",
   "move": "Dual Wingbeat",
-  "type": "Flying",
+  "type": "God",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -4786,31 +4786,31 @@
  {
   "hero": "Angela",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Angela",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Angela",
   "move": "Roost",
-  "type": "Flying",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Angela",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -4818,7 +4818,7 @@
  {
   "hero": "Angela",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -4826,17 +4826,17 @@
  {
   "hero": "Daredevil",
   "move": "Foresight",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Radar sense"
  },
  {
   "hero": "Daredevil",
   "move": "Detect",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Radar sense"
  },
  {
@@ -4858,7 +4858,7 @@
  {
   "hero": "Daredevil",
   "move": "Acrobatics",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 55,
   "basedOn": "Rooftop acrobat"
@@ -4866,7 +4866,7 @@
  {
   "hero": "Daredevil",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -4874,7 +4874,7 @@
  {
   "hero": "Daredevil",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -4882,7 +4882,7 @@
  {
   "hero": "Daredevil",
   "move": "Mach Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -4906,23 +4906,23 @@
  {
   "hero": "Daredevil",
   "move": "Low Kick",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 60,
   "basedOn": null
  },
  {
   "hero": "Daredevil",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Daredevil",
   "move": "Feint",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 30,
   "basedOn": null
@@ -4930,15 +4930,15 @@
  {
   "hero": "Daredevil",
   "move": "Hone Claws",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Gambit",
   "move": "Mystical Fire",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Special",
   "power": 75,
   "basedOn": "Kinetically charged cards"
@@ -4946,7 +4946,7 @@
  {
   "hero": "Gambit",
   "move": "Dazzling Gleam",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Special",
   "power": 80,
   "basedOn": "Card fan"
@@ -4954,7 +4954,7 @@
  {
   "hero": "Gambit",
   "move": "Mind Blown",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 150,
   "basedOn": "Royal Flush ultimate"
@@ -4962,7 +4962,7 @@
  {
   "hero": "Gambit",
   "move": "Play Rough",
-  "type": "Fairy",
+  "type": "Brawler",
   "category": "Physical",
   "power": 90,
   "basedOn": "Bo staff"
@@ -4970,17 +4970,17 @@
  {
   "hero": "Gambit",
   "move": "Charm",
-  "type": "Fairy",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Cajun charm"
  },
  {
   "hero": "Gambit",
   "move": "Lucky Chant",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Lady luck"
  },
  {
@@ -4988,7 +4988,7 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing cards"
  },
  {
@@ -5002,7 +5002,7 @@
  {
   "hero": "Gambit",
   "move": "Moonblast",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Special",
   "power": 95,
   "basedOn": null
@@ -5010,7 +5010,7 @@
  {
   "hero": "Gambit",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -5018,7 +5018,7 @@
  {
   "hero": "Gambit",
   "move": "Fire Blast",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -5026,9 +5026,9 @@
  {
   "hero": "Gambit",
   "move": "Sweet Kiss",
-  "type": "Fairy",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -5036,13 +5036,13 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Gambit",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -5050,23 +5050,23 @@
  {
   "hero": "Rogue",
   "move": "Copycat",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Power absorption"
  },
  {
   "hero": "Rogue",
   "move": "Mimic",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Power absorption"
  },
  {
   "hero": "Rogue",
   "move": "Draining Kiss",
-  "type": "Fairy",
+  "type": "Blood",
   "category": "Special",
   "power": 50,
   "basedOn": "Her touch drains"
@@ -5074,7 +5074,7 @@
  {
   "hero": "Rogue",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": "Power absorption"
@@ -5082,7 +5082,7 @@
  {
   "hero": "Rogue",
   "move": "Fly",
-  "type": "Flying",
+  "type": "Nature",
   "category": "Physical",
   "power": 90,
   "basedOn": "Ms. Marvel flight"
@@ -5090,7 +5090,7 @@
  {
   "hero": "Rogue",
   "move": "Superpower",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Ms. Marvel strength"
@@ -5098,7 +5098,7 @@
  {
   "hero": "Rogue",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -5106,7 +5106,7 @@
  {
   "hero": "Rogue",
   "move": "Brick Break",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -5114,7 +5114,7 @@
  {
   "hero": "Rogue",
   "move": "Mach Punch",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -5122,31 +5122,31 @@
  {
   "hero": "Rogue",
   "move": "Reversal",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Rogue",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Rogue",
   "move": "Counter",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Rogue",
   "move": "Body Press",
-  "type": "Fighting",
+  "type": "Shield",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -5154,7 +5154,7 @@
  {
   "hero": "Rogue",
   "move": "Bounce",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 85,
   "basedOn": null
@@ -5162,15 +5162,15 @@
  {
   "hero": "Deadpool",
   "move": "Metronome",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Breaks the fourth wall"
  },
  {
   "hero": "Deadpool",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": "Katanas"
@@ -5178,7 +5178,7 @@
  {
   "hero": "Deadpool",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Katanas"
@@ -5186,25 +5186,25 @@
  {
   "hero": "Deadpool",
   "move": "Protect",
-  "type": "Normal",
+  "type": "Shield",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Blocks ultimates with his butt"
  },
  {
   "hero": "Deadpool",
   "move": "Endure",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing factor"
  },
  {
   "hero": "Deadpool",
   "move": "Recover",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing factor"
  },
  {
@@ -5212,21 +5212,21 @@
   "move": "Taunt",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Merc with a Mouth"
  },
  {
   "hero": "Deadpool",
   "move": "Splash",
-  "type": "Normal",
+  "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Gag move"
  },
  {
   "hero": "Deadpool",
   "move": "Poltergeist",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Physical",
   "power": 110,
   "basedOn": null
@@ -5234,7 +5234,7 @@
  {
   "hero": "Deadpool",
   "move": "Shadow Claw",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -5242,7 +5242,7 @@
  {
   "hero": "Deadpool",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -5250,7 +5250,7 @@
  {
   "hero": "Deadpool",
   "move": "Facade",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -5258,15 +5258,15 @@
  {
   "hero": "Deadpool",
   "move": "Spite",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Deadpool",
   "move": "Last Resort",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 140,
   "basedOn": null
@@ -5274,7 +5274,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Power Gem",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Special",
   "power": 80,
   "basedOn": "The Bloodstone"
@@ -5282,7 +5282,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Rock Blast",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 25,
   "basedOn": "Shotgun shells"
@@ -5290,7 +5290,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Accelerock",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 40,
   "basedOn": "Quick draw"
@@ -5298,7 +5298,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Monster hunter"
@@ -5306,7 +5306,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Bullet Punch",
-  "type": "Steel",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Sidearms"
@@ -5314,7 +5314,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Stone Edge",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -5322,7 +5322,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -5330,25 +5330,25 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Stealth Rock",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Elsa Bloodstone",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Elsa Bloodstone",
   "move": "Rock Polish",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -5362,7 +5362,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -5370,7 +5370,7 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Bulldoze",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 60,
   "basedOn": null
@@ -5378,15 +5378,15 @@
  {
   "hero": "Elsa Bloodstone",
   "move": "Heavy Slam",
-  "type": "Steel",
+  "type": "Shield",
   "category": "Physical",
-  "power": null,
+  "power": 100,
   "basedOn": null
  },
  {
   "hero": "White Fox",
   "move": "Spirit Break",
-  "type": "Fairy",
+  "type": "Magic",
   "category": "Physical",
   "power": 75,
   "basedOn": "Kumiho strikes"
@@ -5394,7 +5394,7 @@
  {
   "hero": "White Fox",
   "move": "Draining Kiss",
-  "type": "Fairy",
+  "type": "Blood",
   "category": "Special",
   "power": 50,
   "basedOn": "Kumiho essence drain"
@@ -5402,7 +5402,7 @@
  {
   "hero": "White Fox",
   "move": "Drain Punch",
-  "type": "Fighting",
+  "type": "Blood",
   "category": "Physical",
   "power": 75,
   "basedOn": "Kumiho essence drain"
@@ -5410,15 +5410,15 @@
  {
   "hero": "White Fox",
   "move": "Captivate",
-  "type": "Normal",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Fox charm"
  },
  {
   "hero": "White Fox",
   "move": "Close Combat",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Physical",
   "power": 120,
   "basedOn": "Kumiho Unleashed ultimate"
@@ -5426,7 +5426,7 @@
  {
   "hero": "White Fox",
   "move": "Aura Sphere",
-  "type": "Fighting",
+  "type": "Magic",
   "category": "Special",
   "power": 80,
   "basedOn": "Kumiho spirit energy"
@@ -5436,13 +5436,13 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing support"
  },
  {
   "hero": "White Fox",
   "move": "Play Rough",
-  "type": "Fairy",
+  "type": "Brawler",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -5450,7 +5450,7 @@
  {
   "hero": "White Fox",
   "move": "Moonblast",
-  "type": "Fairy",
+  "type": "Cosmic",
   "category": "Special",
   "power": 95,
   "basedOn": null
@@ -5458,15 +5458,15 @@
  {
   "hero": "White Fox",
   "move": "Wish",
-  "type": "Normal",
+  "type": "God",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "White Fox",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -5474,15 +5474,15 @@
  {
   "hero": "White Fox",
   "move": "Bulk Up",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "White Fox",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -5490,7 +5490,7 @@
  {
   "hero": "White Fox",
   "move": "Acrobatics",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 55,
   "basedOn": null
@@ -5506,7 +5506,7 @@
  {
   "hero": "Black Cat",
   "move": "Covet",
-  "type": "Normal",
+  "type": "Dark",
   "category": "Physical",
   "power": 60,
   "basedOn": "Cat burglar"
@@ -5514,7 +5514,7 @@
  {
   "hero": "Black Cat",
   "move": "Fury Swipes",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Physical",
   "power": 18,
   "basedOn": "Claws"
@@ -5522,7 +5522,7 @@
  {
   "hero": "Black Cat",
   "move": "Play Rough",
-  "type": "Fairy",
+  "type": "Brawler",
   "category": "Physical",
   "power": 90,
   "basedOn": "Bad luck"
@@ -5530,7 +5530,7 @@
  {
   "hero": "Black Cat",
   "move": "Acrobatics",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 55,
   "basedOn": "Rooftop acrobat"
@@ -5538,7 +5538,7 @@
  {
   "hero": "Black Cat",
   "move": "Fake Out",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": "Feline distraction"
@@ -5562,7 +5562,7 @@
  {
   "hero": "Black Cat",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -5578,7 +5578,7 @@
  {
   "hero": "Black Cat",
   "move": "U-turn",
-  "type": "Bug",
+  "type": "Brawler",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -5588,21 +5588,21 @@
   "move": "Taunt",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Black Cat",
   "move": "Hone Claws",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Black Cat",
   "move": "Quick Attack",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -5610,7 +5610,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Outrage",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 120,
   "basedOn": "Rampaging T-rex"
@@ -5618,7 +5618,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Crunch",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": "T-rex bite"
@@ -5626,7 +5626,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Stomping Tantrum",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 75,
   "basedOn": "Stomp"
@@ -5634,7 +5634,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Fire Fang",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Physical",
   "power": 65,
   "basedOn": "Red-hot jaws"
@@ -5642,23 +5642,23 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Helping Hand",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Moon Girl"
  },
  {
   "hero": "Devil Dinosaur",
   "move": "Roar",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Prehistoric roar"
  },
  {
   "hero": "Devil Dinosaur",
   "move": "Dragon Claw",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -5666,7 +5666,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Dragon Rush",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -5674,7 +5674,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Flare Blitz",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Physical",
   "power": 120,
   "basedOn": null
@@ -5682,7 +5682,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Earthquake",
-  "type": "Ground",
+  "type": "Nature",
   "category": "Physical",
   "power": 100,
   "basedOn": null
@@ -5690,7 +5690,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Rock Slide",
-  "type": "Rock",
+  "type": "Crystal",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -5698,7 +5698,7 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Dragon Tail",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Physical",
   "power": 60,
   "basedOn": null
@@ -5706,15 +5706,15 @@
  {
   "hero": "Devil Dinosaur",
   "move": "Dragon Dance",
-  "type": "Dragon",
+  "type": "Beast",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Devil Dinosaur",
   "move": "Fire Lash",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -5722,7 +5722,7 @@
  {
   "hero": "Cyclops",
   "move": "Hyper Beam",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 150,
   "basedOn": "Optic blast"
@@ -5730,7 +5730,7 @@
  {
   "hero": "Cyclops",
   "move": "Swift",
-  "type": "Normal",
+  "type": "Cosmic",
   "category": "Special",
   "power": 60,
   "basedOn": "Bank-shot optic blast"
@@ -5738,39 +5738,39 @@
  {
   "hero": "Cyclops",
   "move": "Laser Focus",
-  "type": "Normal",
+  "type": "Gun",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Visor focus"
  },
  {
   "hero": "Cyclops",
   "move": "Coaching",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "X-Men field leader"
  },
  {
   "hero": "Cyclops",
   "move": "Lock-On",
-  "type": "Normal",
+  "type": "Technology",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Tactician"
  },
  {
   "hero": "Cyclops",
   "move": "Flash",
-  "type": "Normal",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Visor flare"
  },
  {
   "hero": "Cyclops",
   "move": "Tri Attack",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -5778,7 +5778,7 @@
  {
   "hero": "Cyclops",
   "move": "Focus Blast",
-  "type": "Fighting",
+  "type": "Energy",
   "category": "Special",
   "power": 120,
   "basedOn": null
@@ -5786,7 +5786,7 @@
  {
   "hero": "Cyclops",
   "move": "Aura Sphere",
-  "type": "Fighting",
+  "type": "Magic",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -5794,7 +5794,7 @@
  {
   "hero": "Cyclops",
   "move": "Vacuum Wave",
-  "type": "Fighting",
+  "type": "Brawler",
   "category": "Special",
   "power": 40,
   "basedOn": null
@@ -5802,31 +5802,31 @@
  {
   "hero": "Cyclops",
   "move": "Focus Energy",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cyclops",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cyclops",
   "move": "Helping Hand",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Cyclops",
   "move": "Hyper Voice",
-  "type": "Normal",
+  "type": "Beast",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -5834,17 +5834,17 @@
  {
   "hero": "Jubilee",
   "move": "Electro Ball",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
-  "power": null,
+  "power": 0,
   "basedOn": "Plasmoids"
  },
  {
   "hero": "Jubilee",
   "move": "Flash",
-  "type": "Normal",
+  "type": "Light",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Blinding sparkles"
  },
  {
@@ -5852,13 +5852,13 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Blooming Ball"
  },
  {
   "hero": "Jubilee",
   "move": "Overdrive",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": "Firework Finale ultimate"
@@ -5866,7 +5866,7 @@
  {
   "hero": "Jubilee",
   "move": "Mystical Fire",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Special",
   "power": 75,
   "basedOn": "Fireworks"
@@ -5874,7 +5874,7 @@
  {
   "hero": "Jubilee",
   "move": "Leech Life",
-  "type": "Bug",
+  "type": "Blood",
   "category": "Physical",
   "power": 80,
   "basedOn": "Vampire era"
@@ -5882,15 +5882,15 @@
  {
   "hero": "Jubilee",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Sparkle Mark heal"
  },
  {
   "hero": "Jubilee",
   "move": "Discharge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -5898,7 +5898,7 @@
  {
   "hero": "Jubilee",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": null
@@ -5906,7 +5906,7 @@
  {
   "hero": "Jubilee",
   "move": "Fire Blast",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -5914,15 +5914,15 @@
  {
   "hero": "Jubilee",
   "move": "Charge",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Jubilee",
   "move": "Volt Switch",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Special",
   "power": 70,
   "basedOn": null
@@ -5930,7 +5930,7 @@
  {
   "hero": "Jubilee",
   "move": "Spark",
-  "type": "Electric",
+  "type": "Energy",
   "category": "Physical",
   "power": 65,
   "basedOn": null
@@ -5938,7 +5938,7 @@
  {
   "hero": "Jubilee",
   "move": "Explosion",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Physical",
   "power": 250,
   "basedOn": null
@@ -5948,7 +5948,7 @@
   "move": "Nasty Plot",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Demonic Energy"
  },
  {
@@ -5962,7 +5962,7 @@
  {
   "hero": "The Hood",
   "move": "Inferno",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 100,
   "basedOn": "Demon of the End ultimate"
@@ -5970,7 +5970,7 @@
  {
   "hero": "The Hood",
   "move": "Bitter Blade",
-  "type": "Fire",
+  "type": "Blood",
   "category": "Physical",
   "power": 90,
   "basedOn": "Lifesteal"
@@ -5978,23 +5978,23 @@
  {
   "hero": "The Hood",
   "move": "Double Team",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Invisibility cloak"
  },
  {
   "hero": "The Hood",
   "move": "Substitute",
-  "type": "Normal",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Clones"
  },
  {
   "hero": "The Hood",
   "move": "Flamethrower",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": "Dormammu's flames"
@@ -6010,7 +6010,7 @@
  {
   "hero": "The Hood",
   "move": "Fire Blast",
-  "type": "Fire",
+  "type": "Energy",
   "category": "Special",
   "power": 110,
   "basedOn": null
@@ -6018,15 +6018,15 @@
  {
   "hero": "The Hood",
   "move": "Will-O-Wisp",
-  "type": "Fire",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "The Hood",
   "move": "Snarl",
-  "type": "Dark",
+  "type": "Beast",
   "category": "Special",
   "power": 55,
   "basedOn": null
@@ -6036,7 +6036,7 @@
   "move": "Taunt",
   "type": "Dark",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
@@ -6050,7 +6050,7 @@
  {
   "hero": "The Hood",
   "move": "Infernal Parade",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Special",
   "power": 60,
   "basedOn": null
@@ -6058,7 +6058,7 @@
  {
   "hero": "Gorr",
   "move": "Shadow Claw",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 70,
   "basedOn": "All-Black the Necrosword"
@@ -6066,7 +6066,7 @@
  {
   "hero": "Gorr",
   "move": "Poltergeist",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Physical",
   "power": 110,
   "basedOn": "Black Berserkers"
@@ -6074,7 +6074,7 @@
  {
   "hero": "Gorr",
   "move": "Phantom Force",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 90,
   "basedOn": "Living Abyss"
@@ -6082,7 +6082,7 @@
  {
   "hero": "Gorr",
   "move": "Spectral Thief",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 90,
   "basedOn": "Steals the power of gods"
@@ -6090,7 +6090,7 @@
  {
   "hero": "Gorr",
   "move": "Last Respects",
-  "type": "Ghost",
+  "type": "God",
   "category": "Physical",
   "power": 50,
   "basedOn": "God Butcher"
@@ -6098,15 +6098,15 @@
  {
   "hero": "Gorr",
   "move": "Curse",
-  "type": "Ghost",
+  "type": "Magic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Necrosword curse"
  },
  {
   "hero": "Gorr",
   "move": "Smart Strike",
-  "type": "Steel",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Necrosword"
@@ -6114,7 +6114,7 @@
  {
   "hero": "Gorr",
   "move": "Shadow Sneak",
-  "type": "Ghost",
+  "type": "Dark",
   "category": "Physical",
   "power": 40,
   "basedOn": null
@@ -6122,7 +6122,7 @@
  {
   "hero": "Gorr",
   "move": "Iron Head",
-  "type": "Steel",
+  "type": "Technology",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -6130,7 +6130,7 @@
  {
   "hero": "Gorr",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": null
@@ -6138,15 +6138,15 @@
  {
   "hero": "Gorr",
   "move": "Swords Dance",
-  "type": "Normal",
+  "type": "Weapon",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Gorr",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -6162,7 +6162,7 @@
  {
   "hero": "Gorr",
   "move": "Spirit Shackle",
-  "type": "Ghost",
+  "type": "Gun",
   "category": "Physical",
   "power": 80,
   "basedOn": null
@@ -6170,23 +6170,23 @@
  {
   "hero": "Nightcrawler",
   "move": "Teleport",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "BAMF!"
  },
  {
   "hero": "Nightcrawler",
   "move": "Ally Switch",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Teleports allies"
  },
  {
   "hero": "Nightcrawler",
   "move": "Night Slash",
-  "type": "Dark",
+  "type": "Weapon",
   "category": "Physical",
   "power": 70,
   "basedOn": "Swords"
@@ -6194,7 +6194,7 @@
  {
   "hero": "Nightcrawler",
   "move": "Iron Tail",
-  "type": "Steel",
+  "type": "Beast",
   "category": "Physical",
   "power": 100,
   "basedOn": "Prehensile tail"
@@ -6204,21 +6204,21 @@
   "move": "Life Dew",
   "type": "Water",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Healing grenades"
  },
  {
   "hero": "Nightcrawler",
   "move": "Smokescreen",
-  "type": "Normal",
+  "type": "Gun",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Brimstone smoke"
  },
  {
   "hero": "Nightcrawler",
   "move": "Acrobatics",
-  "type": "Flying",
+  "type": "Brawler",
   "category": "Physical",
   "power": 55,
   "basedOn": "Circus acrobat"
@@ -6226,7 +6226,7 @@
  {
   "hero": "Nightcrawler",
   "move": "Sacred Sword",
-  "type": "Fighting",
+  "type": "Weapon",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -6242,7 +6242,7 @@
  {
   "hero": "Nightcrawler",
   "move": "Spirit Break",
-  "type": "Fairy",
+  "type": "Magic",
   "category": "Physical",
   "power": 75,
   "basedOn": null
@@ -6250,7 +6250,7 @@
  {
   "hero": "Nightcrawler",
   "move": "Play Rough",
-  "type": "Fairy",
+  "type": "Brawler",
   "category": "Physical",
   "power": 90,
   "basedOn": null
@@ -6258,15 +6258,15 @@
  {
   "hero": "Nightcrawler",
   "move": "Heal Pulse",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Nightcrawler",
   "move": "Feint",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 30,
   "basedOn": null
@@ -6281,8 +6281,8 @@
  },
  {
   "hero": "Hulk (Bruce Banner form)",
-  "move": "Sludge Bomb",
-  "type": "Poison",
+  "move": "Thunderbolt",
+  "type": "Energy",
   "category": "Special",
   "power": 90,
   "basedOn": "Gamma ray gun"
@@ -6290,7 +6290,7 @@
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Rage",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Physical",
   "power": 20,
   "basedOn": "Anger builds"
@@ -6298,63 +6298,63 @@
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Calm Mind",
-  "type": "Psychic",
+  "type": "Psionic",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": "Brilliant scientist"
  },
  {
   "hero": "Hulk (Bruce Banner form)",
-  "move": "Acid Spray",
-  "type": "Poison",
+  "move": "Charge Beam",
+  "type": "Energy",
   "category": "Special",
-  "power": 40,
+  "power": 50,
   "basedOn": "Gamma ray gun"
  },
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Hyper Beam",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 150,
   "basedOn": "Gamma surge"
  },
  {
   "hero": "Hulk (Bruce Banner form)",
-  "move": "Sludge Wave",
-  "type": "Poison",
+  "move": "Discharge",
+  "type": "Energy",
   "category": "Special",
-  "power": 95,
+  "power": 80,
   "basedOn": null
  },
  {
   "hero": "Hulk (Bruce Banner form)",
-  "move": "Clear Smog",
-  "type": "Poison",
+  "move": "Flamethrower",
+  "type": "Energy",
   "category": "Special",
-  "power": 50,
+  "power": 90,
   "basedOn": null
  },
  {
   "hero": "Hulk (Bruce Banner form)",
-  "move": "Venoshock",
-  "type": "Poison",
+  "move": "Volt Switch",
+  "type": "Energy",
   "category": "Special",
-  "power": 65,
+  "power": 70,
   "basedOn": null
  },
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Toxic",
-  "type": "Poison",
+  "type": "Spider",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
  },
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Swift",
-  "type": "Normal",
+  "type": "Cosmic",
   "category": "Special",
   "power": 60,
   "basedOn": null
@@ -6362,7 +6362,7 @@
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Tri Attack",
-  "type": "Normal",
+  "type": "Energy",
   "category": "Special",
   "power": 80,
   "basedOn": null
@@ -6370,9 +6370,449 @@
  {
   "hero": "Hulk (Bruce Banner form)",
   "move": "Endure",
-  "type": "Normal",
+  "type": "Brawler",
   "category": "Status",
-  "power": null,
+  "power": 0,
   "basedOn": null
+ },
+ {
+  "hero": "Adam Warlock",
+  "move": "Meteor Beam",
+  "type": "Cosmic",
+  "category": "Special",
+  "power": 120,
+  "basedOn": ""
+ },
+ {
+  "hero": "Adam Warlock",
+  "move": "Draco Meteor",
+  "type": "Cosmic",
+  "category": "Special",
+  "power": 130,
+  "basedOn": ""
+ },
+ {
+  "hero": "Black Panther",
+  "move": "Wild Charge",
+  "type": "Energy",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Black Panther",
+  "move": "Thunder Punch",
+  "type": "Energy",
+  "category": "Physical",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Black Widow",
+  "move": "Snipe Shot",
+  "type": "Gun",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Captain America",
+  "move": "Behemoth Bash",
+  "type": "Shield",
+  "category": "Physical",
+  "power": 100,
+  "basedOn": ""
+ },
+ {
+  "hero": "Captain America",
+  "move": "Psyshield Bash",
+  "type": "Shield",
+  "category": "Physical",
+  "power": 70,
+  "basedOn": ""
+ },
+ {
+  "hero": "Cloak & Dagger",
+  "move": "Light of Ruin",
+  "type": "Light",
+  "category": "Special",
+  "power": 140,
+  "basedOn": ""
+ },
+ {
+  "hero": "Doctor Strange",
+  "move": "Mystical Fire",
+  "type": "Magic",
+  "category": "Special",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Doctor Strange",
+  "move": "Flash Cannon",
+  "type": "Shield",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Hawkeye",
+  "move": "Triple Arrows",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Hawkeye",
+  "move": "Thousand Arrows",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Hela",
+  "move": "Judgment",
+  "type": "God",
+  "category": "Special",
+  "power": 100,
+  "basedOn": ""
+ },
+ {
+  "hero": "Hela",
+  "move": "Snipe Shot",
+  "type": "Gun",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Hulk",
+  "move": "Wild Charge",
+  "type": "Energy",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Hulk",
+  "move": "Thunder Punch",
+  "type": "Energy",
+  "category": "Physical",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Iron Fist",
+  "move": "Spirit Break",
+  "type": "Magic",
+  "category": "Physical",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Iron Man",
+  "move": "Electro Shot",
+  "type": "Technology",
+  "category": "Special",
+  "power": 130,
+  "basedOn": ""
+ },
+ {
+  "hero": "Loki",
+  "move": "Judgment",
+  "type": "God",
+  "category": "Special",
+  "power": 100,
+  "basedOn": ""
+ },
+ {
+  "hero": "Loki",
+  "move": "Mystical Fire",
+  "type": "Magic",
+  "category": "Special",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Mantis",
+  "move": "Moonblast",
+  "type": "Cosmic",
+  "category": "Special",
+  "power": 95,
+  "basedOn": ""
+ },
+ {
+  "hero": "Moon Knight",
+  "move": "Sacred Sword",
+  "type": "Weapon",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Moon Knight",
+  "move": "Last Respects",
+  "type": "God",
+  "category": "Physical",
+  "power": 50,
+  "basedOn": ""
+ },
+ {
+  "hero": "Namor",
+  "move": "Smart Strike",
+  "type": "Weapon",
+  "category": "Physical",
+  "power": 70,
+  "basedOn": ""
+ },
+ {
+  "hero": "Namor",
+  "move": "Anchor Shot",
+  "type": "Weapon",
+  "category": "Physical",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "The Punisher",
+  "move": "Gunk Shot",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 120,
+  "basedOn": ""
+ },
+ {
+  "hero": "The Punisher",
+  "move": "Bullet Seed",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 25,
+  "basedOn": ""
+ },
+ {
+  "hero": "Rocket Raccoon",
+  "move": "Iron Head",
+  "type": "Technology",
+  "category": "Physical",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Rocket Raccoon",
+  "move": "Magnet Bomb",
+  "type": "Technology",
+  "category": "Physical",
+  "power": 60,
+  "basedOn": ""
+ },
+ {
+  "hero": "Rocket Raccoon",
+  "move": "Steel Beam",
+  "type": "Technology",
+  "category": "Special",
+  "power": 140,
+  "basedOn": ""
+ },
+ {
+  "hero": "Star-Lord",
+  "move": "Bullet Seed",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 25,
+  "basedOn": ""
+ },
+ {
+  "hero": "Star-Lord",
+  "move": "Meteor Mash",
+  "type": "Cosmic",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Star-Lord",
+  "move": "Snipe Shot",
+  "type": "Gun",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Winter Soldier",
+  "move": "Gunk Shot",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 120,
+  "basedOn": ""
+ },
+ {
+  "hero": "Winter Soldier",
+  "move": "Bullet Seed",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 25,
+  "basedOn": ""
+ },
+ {
+  "hero": "Invisible Woman",
+  "move": "Dazzling Gleam",
+  "type": "Light",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Invisible Woman",
+  "move": "Flash Cannon",
+  "type": "Shield",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Phoenix",
+  "move": "Moonblast",
+  "type": "Cosmic",
+  "category": "Special",
+  "power": 95,
+  "basedOn": ""
+ },
+ {
+  "hero": "Phoenix",
+  "move": "Draco Meteor",
+  "type": "Cosmic",
+  "category": "Special",
+  "power": 130,
+  "basedOn": ""
+ },
+ {
+  "hero": "Daredevil",
+  "move": "Smart Strike",
+  "type": "Weapon",
+  "category": "Physical",
+  "power": 70,
+  "basedOn": ""
+ },
+ {
+  "hero": "Gambit",
+  "move": "Secret Sword",
+  "type": "Weapon",
+  "category": "Special",
+  "power": 85,
+  "basedOn": ""
+ },
+ {
+  "hero": "Rogue",
+  "move": "Thunder Punch",
+  "type": "Energy",
+  "category": "Physical",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Rogue",
+  "move": "Wild Charge",
+  "type": "Energy",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Deadpool",
+  "move": "Gunk Shot",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 120,
+  "basedOn": ""
+ },
+ {
+  "hero": "Deadpool",
+  "move": "Bullet Seed",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 25,
+  "basedOn": ""
+ },
+ {
+  "hero": "Elsa Bloodstone",
+  "move": "Gunk Shot",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 120,
+  "basedOn": ""
+ },
+ {
+  "hero": "Elsa Bloodstone",
+  "move": "Spike Cannon",
+  "type": "Gun",
+  "category": "Physical",
+  "power": 20,
+  "basedOn": ""
+ },
+ {
+  "hero": "Elsa Bloodstone",
+  "move": "Body Slam",
+  "type": "Beast",
+  "category": "Physical",
+  "power": 85,
+  "basedOn": ""
+ },
+ {
+  "hero": "Elsa Bloodstone",
+  "move": "Crunch",
+  "type": "Beast",
+  "category": "Physical",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "The Hood",
+  "move": "Snipe Shot",
+  "type": "Gun",
+  "category": "Special",
+  "power": 80,
+  "basedOn": ""
+ },
+ {
+  "hero": "Nightcrawler",
+  "move": "Sunsteel Strike",
+  "type": "Light",
+  "category": "Physical",
+  "power": 100,
+  "basedOn": ""
+ },
+ {
+  "hero": "Jubilee",
+  "move": "Draining Kiss",
+  "type": "Blood",
+  "category": "Special",
+  "power": 50,
+  "basedOn": ""
+ },
+ {
+  "hero": "Jubilee",
+  "move": "Giga Drain",
+  "type": "Blood",
+  "category": "Special",
+  "power": 75,
+  "basedOn": ""
+ },
+ {
+  "hero": "Blade",
+  "move": "Bitter Blade",
+  "type": "Blood",
+  "category": "Physical",
+  "power": 90,
+  "basedOn": ""
+ },
+ {
+  "hero": "Ultron",
+  "move": "Electro Shot",
+  "type": "Technology",
+  "category": "Special",
+  "power": 130,
+  "basedOn": ""
  }
 ]

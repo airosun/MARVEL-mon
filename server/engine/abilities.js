@@ -19,9 +19,9 @@ def('World Breaker', { flagBoost: { flag: 'contact', mult: 1.3 }, noFlinch: true
 def('Queen of Limbo', { intimidate: true, flagBoost: { flag: 'slicing', mult: 1.5 } });
 def("Dormammu's Vessel", { adaptability: true });
 def('Nine-Tailed Fox', { drainAll: 1 / 3, contactAttract: 30 });
-def('Endsong', { typeBoost: { Fire: 1.3, Psychic: 1.3 }, surviveOnce: true });
+def('Endsong', { typeBoost: { Cosmic: 1.3, Energy: 1.3 }, surviveOnce: true });
 def('Feast of the Abyss', { contactDrain: 1 / 3, onKOHeal: 0.25 });
-def('All-Black the Necrosword', { typeBoost: { Ghost: 1.3 }, onKO: { atk: 1 } });
+def('All-Black the Necrosword', { typeBoost: { Dark: 1.3 }, onKO: { atk: 1 } });
 
 // ---- Damage dealt modifiers ----
 def(['Iron Fist', 'Fist of Khonshu'], { flagBoost: { flag: 'punch', mult: 1.2 } });
@@ -31,12 +31,12 @@ def("Clobberin' Time", { flagBoost: { flag: 'contact', mult: 1.3 } });
 def('Optic Blast', { flagBoost: { flag: 'beam', mult: 1.3 } });
 def('Genius Engineer', { flagBoost: { flag: 'pulse', mult: 1.5 }, healPulseBoost: 0.75 });
 def('K-pop Idol', { flagBoost: { flag: 'sound', mult: 1.3 }, flagTaken: { flag: 'sound', mult: 0.5 } });
-def('Sorcerer Supreme', { typeBoost: { Psychic: 1.2, Ghost: 1.2 } });
-def('Electromagnetic Field', { typeBoost: { Steel: 1.5 } });
-def('Weather Witch', { weatherTypeBoost: { Electric: 1.2, Flying: 1.2 } });
-def('Vampire Hunter', { vsType: { Dark: 1.5, Ghost: 1.5 } });
-def('Monster Hunter', { vsType: { Dragon: 1.5, Ghost: 1.5, Dark: 1.5 } });
-def("Moon's Vengeance", { pinch: { type: 'Ghost' } });
+def('Sorcerer Supreme', { typeBoost: { Magic: 1.2, Shield: 1.2 } });
+def('Electromagnetic Field', { typeBoost: { Shield: 1.5 } });
+def('Weather Witch', { weatherTypeBoost: { Energy: 1.2, Nature: 1.2 } });
+def('Vampire Hunter', { vsType: { Blood: 1.5, Dark: 1.5 } });
+def('Monster Hunter', { vsType: { Beast: 1.5, Blood: 1.5, Dark: 1.5 } });
+def("Moon's Vengeance", { pinch: { type: 'God' } });
 def("Death's Embrace", { executioner: 1.3 });
 def('God Butcher', { godButcher: 1.3 });
 def('Smartest Man Alive', { analytic: true });
@@ -63,17 +63,17 @@ def(['Nanotech Armor', 'Rock Hide'], { filter: 0.75 });
 def('Vibranium Weave', { catTaken: { Physical: 0.75 } });
 def('Rubber Body', { catTaken: { Physical: 0.75 }, battleArmor: true });
 def('SP//dr Armor', { battleArmor: true });
-def('Symbiote', { allTaken: 0.8, typeTaken: { Fire: 2 / 0.8 }, flagTaken: { flag: 'sound', mult: 2 / 0.8 } });
+def('Symbiote', { allTaken: 0.8, typeTaken: { Energy: 2 / 0.8 }, flagTaken: { flag: 'sound', mult: 2 / 0.8 } });
 def('Bloodstone', { allTaken: 0.8, statusImmune: ['psn', 'tox'] });
 def('Force Field', { forceField: { ally: 0.75, self: 0.9 } });
 def('Invisibility', { disguise: true, disguiseText: 'turned invisible and the attack missed!' });
 def('Reality Warping', { magicGuard: true });
 
 // ---- Immunities / absorbs ----
-def('Arc Reactor', { absorb: { type: 'Electric', heal: 0.25 } });
-def('Thorforce', { absorb: { type: 'Electric', boosts: { atk: 1 } } });
-def('Cryo Stasis', { absorb: { type: 'Ice', heal: 0.25 }, statusImmune: ['frz'] });
-def('Flame On', { absorb: { type: 'Fire', flashFire: true } });
+def('Arc Reactor', { absorb: { type: 'Energy', heal: 0.25 } });
+def('Thorforce', { absorb: { type: 'Energy', boosts: { atk: 1 } } });
+def('Cryo Stasis', { absorb: { type: 'Crystal', heal: 0.25 }, statusImmune: ['frz'] });
+def('Flame On', { absorb: { type: 'Energy', flashFire: true } });
 def('Levitation Boots', { levitate: true });
 def('I Am Groot', { immuneFlag: 'sound', noTaunt: true, noAttract: true });
 def('The Man Without Fear', { noFlinch: true, noIntimidate: true, noTaunt: true });
@@ -93,7 +93,7 @@ def('Vengeance', { allyFaintBoost: { atk: 1 } });
 def('Trained Assassin', { onKO: { atk: 1 } });
 
 // ---- Reactions when attacking ----
-def("Widow's Bite", { attackStatus: { type: 'Electric', status: 'par', chance: 30 } });
+def("Widow's Bite", { attackStatus: { type: 'Energy', status: 'par', chance: 30 } });
 def('Trick Arrows', { attackStatus: { status: ['brn', 'par', 'psn'], chance: 20 } });
 def('Fireworks', { attackFoeBoost: { chance: 20, boosts: { accuracy: -1 } } });
 def('Cat Burglar', { magician: true });

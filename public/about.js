@@ -30,7 +30,7 @@
     const nItems = Object.keys(d.items).filter(i => !(d.finalSmashes || {})[i]).length;
     const showcase = ['spider-man', 'iron-man', 'thor', 'storm', 'hulk', 'scarlet-witch', 'wolverine', 'jeff-the-land-shark'].filter(id => S.byId[id]);
     const fsExamples = fs.filter(x => ['giga-bowser', 'mega-charizard-x', 'super-sonic', 'devil-kazuya', 'pneuma', 'grima'].includes(x.id));
-    const types = Object.keys(d.chart || {}).length ? Object.keys(d.chart) : ['Normal', 'Fire', 'Water', 'Electric', 'Grass', 'Ice', 'Fighting', 'Poison', 'Ground', 'Flying', 'Psychic', 'Bug', 'Rock', 'Ghost', 'Dragon', 'Dark', 'Steel', 'Fairy'];
+    const types = Object.keys(d.chart || {}).length ? Object.keys(d.chart) : DEX.TYPES;
 
     $('#view').innerHTML = `<div class="about">
       <nav class="about-nav card"><div class="muted small" style="text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px">On this page</div>${SECTIONS.map(([id, t]) => `<a href="#" data-jump="${id}">${esc(t)}</a>`).join('')}</nav>
@@ -80,7 +80,7 @@
           <li><b>Moves</b> have a type, category (Physical, Special or Status), power, accuracy and sometimes priority. <b>Hover</b> a move to see exactly what it does.</li>
           <li><b>Targeting:</b> in Doubles, tap a hero's picture to target it. Every hero a move will hit <b>flashes</b> before you confirm, including both foes for spread moves.</li>
           <li><b>Switching</b> takes your turn. Some moves (like U-turn and Volt Switch) attack and then switch out.</li>
-          <li><b>Type matchups</b> work like Pokémon's 18 types. Super effective hits do 2× (or 4×), resisted hits do ½×, and immunities do nothing. Press <b>Types</b> at the top of any screen to see the full chart and check how a type combo takes damage. In battle, the opponents' types are highlighted (the battle's <b>Type chart</b> button opens the same chart).</li>
+          <li><b>Type matchups</b> use MARVEL-mon's own 18 types (Beast, Blood, Brawler, Cosmic, Crystal, Dark, Energy, God, Gun, Light, Magic, Nature, Psionic, Shield, Spider, Technology, Water, Weapon), with Pokémon-style rules. Super effective hits do 2× (or 4×), resisted hits do ½×, and immunities do nothing. Press <b>Types</b> at the top of any screen to see the full chart and check how a type combo takes damage. In battle, the opponents' types are highlighted (the battle's <b>Type chart</b> button opens the same chart).</li>
           <li><b>Same-type bonus (STAB):</b> a move matching its user's type does 1.5× damage.</li>
           <li><b>Status, weather, terrain and field effects</b> (burn, paralysis, sleep, Sun, Rain, Trick Room, Tailwind, screens…) all work as they do in Pokémon. Hover a field tag to see how many turns are left.</li>
           <li><b>Abilities</b> are custom and lore-based. Hover your own hero to see its stats, ability and item.</li>
@@ -110,12 +110,12 @@
 
       <section class="card" id="ab-marvel"><h2>Marvel mechanics</h2>
         <ul class="about-list">
-          <li><b>Cloak &amp; Dagger:</b> one hero, two partners, starting as Dagger. With <b>Eternal Bond</b>, Cloak (Dark, bulky) steps in before a Dark or Ghost move and Dagger (Fairy, fast special attacker) before a Fairy or Psychic move. With <b>Light and Darkforce</b> they trade places at the end of every turn, and the partner coming in heals 1/16 HP. In singles, Ally Switch tags them too. HP, status, stat changes and item carry over.</li>
-          <li><b>Hulk's Puny Banner:</b> below 1/3 HP, Hulk turns into <b>Bruce Banner</b> (Normal/Poison, much weaker stats) at the end of the turn. Heal him above half HP and he turns back into the Hulk. He keeps his moves, item and HP percentage.</li>
+          <li><b>Cloak &amp; Dagger:</b> one hero, two partners, starting as Dagger. With <b>Eternal Bond</b>, Cloak (Dark, bulky) steps in before a Dark move and Dagger (Light, fast special attacker) before a Light move. With <b>Light and Darkforce</b> they trade places at the end of every turn, and the partner coming in heals 1/16 HP. In singles, Ally Switch tags them too. HP, status, stat changes and item carry over.</li>
+          <li><b>Hulk's Puny Banner:</b> below 1/3 HP, Hulk turns into <b>Bruce Banner</b> (Energy, much weaker stats) at the end of the turn. Heal him above half HP and he turns back into the Hulk. He keeps his moves, item and HP percentage.</li>
           <li><b>Rogue's Power Absorption</b> copies the foe's ability when she comes in, but only abilities on the designer's approved list. Anything else makes it fail.</li>
           <li><b>Deadpool's Fourth Wall</b> gives him a random ability (from an approved list) every time he enters battle.</li>
           <li><b>Comebacks:</b> Phoenix revives once at half HP the moment she's knocked out; Adam Warlock revives at the end of the turn after; Doctor Strange and Deadpool can survive one knockout hit with 1 HP; Squirrel Girl survives any hit from full HP.</li>
-          <li><b>Terrains:</b> Thor sets Electric Terrain (Electric moves 1.3×, no sleep) and Psylocke sets Psychic Terrain (Psychic moves 1.3×, no priority moves against grounded heroes). Misty Terrain blocks status.</li>
+          <li><b>Terrains:</b> Thor sets Electric Terrain (Energy moves 1.3×, no sleep) and Psylocke sets Psychic Terrain (Psionic moves 1.3×, no priority moves against grounded heroes). Misty Terrain blocks status.</li>
           <li><b>Hero tricks:</b> The Hood enters a Half-Demon State after every 3 attacks; Emma Frost hardens into Diamond Form below half HP; Gorr hits heroes with a higher base stat total 1.3× harder; Black Cat's Bad Luck stops critical hits; Squirrel Girl's squirrel army always hits 10 times with Population Bomb.</li>
           <li>Hover any ability in the Herodex or in battle to see exactly what it does.</li>
         </ul>

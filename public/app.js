@@ -42,22 +42,23 @@
   };
 
   // ---------- helpers ----------
-  const typeChip = t => `<span class="type" style="background:var(--t-${t})">${t}</span>`;
+  const typeChip = t => `<span class="type${DEX.TYPE_DARK_TEXT.includes(t) ? ' dk' : ''}" style="background:var(--t-${t})">${t}</span>`;
   // Which picture to show for a hero. Hand-drawn sprites (public/sprites/, see tools/process_sprites.py)
   // are only used for heroes standing on the battlefield (sprite class "battle"); everywhere else
   // (Herodex, Battler Cards, menus, team builder) keeps the official art in public/images/.
   //   back = true: the player's own hero in battle (back view; the original image is mirrored)
   //   gender: picks the alternate-gender art when that gender has its own
   const USE_DRAWN_BACKS = true;
+  const sprExt = n => ((S.dex || {}).drawnExt || {})[n] || 'png';
   function spriteSrc(full, back, gender) {
     const drawn = S.drawn || new Set(); const id = full.id;
     const sex = gender === 'F' ? 'female' : gender === 'M' ? 'male' : null;
     const nonDefault = sex && window.GENDER && GENDER.image(id, gender, null);   // this gender has its own original art
     const pick = view => (sex && drawn.has(`${id}_${sex}_${view}`) && `${id}_${sex}_${view}`) || (!nonDefault && drawn.has(`${id}_${view}`) && `${id}_${view}`) || null;
     // For now back views always use the front drawing mirrored; flip to true to use *_back drawings again.
-    if (back && USE_DRAWN_BACKS) { const b = pick('back'); if (b) return { url: `/sprites/${b}.png`, flip: false, drawn: true }; }
+    if (back && USE_DRAWN_BACKS) { const b = pick('back'); if (b) return { url: `/sprites/${b}.${sprExt(b)}`, flip: false, drawn: true }; }
     const fr = pick('front');
-    if (fr) return { url: `/sprites/${fr}.png`, flip: back, drawn: true, h: (S.drawnH || {})[fr] || 0.9, hover: ((S.drawnH || {})._hover || []).includes(fr) };
+    if (fr) return { url: `/sprites/${fr}.${sprExt(fr)}`, flip: back, drawn: true, h: (S.drawnH || {})[fr] || 0.9, hover: ((S.drawnH || {})._hover || []).includes(fr) };
     const img = gender && window.GENDER ? GENDER.image(id, gender, full.image) : full.image;
     return { url: `/images/${encodeURIComponent(img)}`, flip: back, drawn: false };
   }
@@ -79,7 +80,7 @@
   function badge(f, cls = '', gender = null) {
     if (!f) return `<div class="badge ${cls}">?</div>`;
     if ((f.image || hasDrawn(f)) && !cls.includes('nobadge')) return sprite(f, cls, false, gender);
-    const t = f.types || ['Normal'];
+    const t = f.types || ['Brawler'];
     const sub = f.name.match(/\((.*?)\)/);
     const words = f.name.replace(/\(.*?\)/g, '').replace(/[^A-Za-z0-9 &.]/g, '').split(/[\s&.]+/).filter(Boolean);
     const ini = sub ? words[0][0] + sub[1][0] : words.map(w => w[0]).join('').slice(0, 2);
@@ -564,7 +565,7 @@
 
   // ---------- Herodex ----------
   // Herodex: search, type / type-combination filter (Ultimate forms included), and sorting
-  const TYPE_ORDER = ['Normal', 'Fire', 'Water', 'Electric', 'Grass', 'Ice', 'Fighting', 'Poison', 'Ground', 'Flying', 'Psychic', 'Bug', 'Rock', 'Ghost', 'Dragon', 'Dark', 'Steel', 'Fairy'];
+  const TYPE_ORDER = DEX.TYPES;
   const DEX_SORTS = [['num', 'Herodex #'], ['bst', 'BST'], ['hp', 'HP'], ['atk', 'Attack'], ['def', 'Defense'], ['spa', 'Sp. Atk'], ['spd', 'Sp. Def'], ['spe', 'Speed'], ['name', 'Name']];
   S.dexOpt = S.dexOpt || { t1: '', t2: '', fs: true, sort: 'num', dir: 'asc' };
   const FORM_OF = { 'cloak-and-dagger': 'Starts as Dagger; tags with Cloak' };
@@ -634,7 +635,8 @@
     const gs = genders.length ? genders : [null];
     const forms = [f, ...Object.values(S.dex.forms || {}).filter(x => x.base === f.id).map(x => S.byId[x.id]).filter(Boolean),
       ...Object.values(S.dex.finalSmashes || {}).filter(x => x.bases.includes(f.id)).map(x => S.byId[x.id]).filter(Boolean),
-      ...(f.id === 'the-hood' && (S.drawn || new Set()).has('the-hood-half-demon-form_front') ? [Object.assign({}, f, { id: 'the-hood-half-demon-form', name: 'Half-Demon State', image: null })] : [])];
+      ...(f.id === 'the-hood' && (S.drawn || new Set()).has('the-hood-half-demon-form_front') ? [Object.assign({}, f, { id: 'the-hood-half-demon-form', name: 'Half-Demon State', image: null })] : []),
+      ...(f.id === 'emma-frost' && (S.drawn || new Set()).has('emma-frost-diamond-form_front') ? [Object.assign({}, f, { id: 'emma-frost-diamond-form', name: 'Diamond Form', image: null })] : [])];
     const byUrl = new Map(), missing = [];   // one tile per distinct sprite; note which genders use it
     for (const form of forms) for (const g of gs) {
       const src = spriteSrc(form, false, g);

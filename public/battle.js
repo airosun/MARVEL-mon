@@ -14,8 +14,8 @@
   S.animSpeed = U.load('ssbu-anim', 'normal');
   const typeColor = t => getComputedStyle(document.documentElement).getPropertyValue('--t-' + t).trim() || '#999';
 
-  // a look that only changes the battle sprite: The Hood in his Half-Demon State (Demonic Energy)
-  const LOOKS = [{ id: 'the-hood', vol: 'demon', look: 'the-hood-half-demon-form' }];
+  // looks that only change the battle sprite: The Hood in his Half-Demon State (Demonic Energy), Emma Frost in Diamond Form
+  const LOOKS = [{ id: 'the-hood', vol: 'demon', look: 'the-hood-half-demon-form' }, { id: 'emma-frost', vol: 'diamond', look: 'emma-frost-diamond-form' }];
   function battleLook(a) {
     const f = F(a.id) || a;
     const L = LOOKS.find(x => x.id === a.id && (a.volatiles || []).includes(x.vol) && (S.drawn || new Set()).has(x.look + '_front'));
@@ -147,16 +147,16 @@
     const mult = (a, defs) => defs.reduce((m, d) => m * (C[a][d] ?? 1), 1);
     const sym = v => v === 0 ? '0' : v === 0.25 ? '¼' : v === 0.5 ? '½' : v === 4 ? '4' : v === 2 ? '2' : '';
     const cls = v => v === 0 ? 'tc-0' : v > 1 ? 'tc-2' : v < 1 ? 'tc-h' : '';
-    const badge = t => `<span class="type" style="background:var(--t-${t})">${t}</span>`;
+    const badge = t => `<span class="type${DEX.TYPE_DARK_TEXT.includes(t) ? ' dk' : ''}" style="background:var(--t-${t})">${t}</span>`;
     const opts = (sel, none) => (none ? `<option value="">${none}</option>` : '') + T.map(t => `<option ${t === sel ? 'selected' : ''}>${t}</option>`).join('');
     modal(`<div class="row" style="margin-bottom:8px"><h2 class="grow" style="margin:0">Type chart</h2><button id="tcX">Close</button></div>
       <p class="muted small" style="margin-top:0">Rows = attacking move type · columns = defending type. ${hl.length ? 'Highlighted columns: the opposing heroes\' types.' : ''}</p>
-      <div class="tchart"><table><tr><th class="corner">ATK ↓ / DEF →</th>${T.map(d => `<th class="${hl.includes(d) ? 'hl' : ''}" title="${d}"><span class="type" style="background:var(--t-${d})">${d.slice(0, 3)}</span></th>`).join('')}</tr>
+      <div class="tchart"><table><tr><th class="corner">ATK ↓ / DEF →</th>${T.map(d => `<th class="${hl.includes(d) ? 'hl' : ''}" title="${d}"><span class="type${DEX.TYPE_DARK_TEXT.includes(d) ? ' dk' : ''}" style="background:var(--t-${d})">${d === 'Technology' ? 'Tch' : d.slice(0, 3)}</span></th>`).join('')}</tr>
       ${T.map(a => `<tr><th>${badge(a)}</th>${T.map(d => { const v = mult(a, [d]); return `<td class="${cls(v)}" data-hl="${hl.includes(d) ? 1 : 0}">${sym(v)}</td>`; }).join('')}</tr>`).join('')}</table></div>
       <div class="row small" style="margin-top:8px"><span class="tc-2 legend">2</span> super effective <span class="tc-h legend">½</span> not very effective <span class="tc-0 legend">0</span> no effect</div>
       <div class="tc-combo">
         <h3>Check a type combo</h3>
-        <div class="row wrap"><label>Defending <select id="tcA">${opts(pre[0] || 'Normal')}</select></label><label>and <select id="tcB">${opts(pre[1] || '', '— none —')}</select></label></div>
+        <div class="row wrap"><label>Defending <select id="tcA">${opts(pre[0] || T[0])}</select></label><label>and <select id="tcB">${opts(pre[1] || '', '— none —')}</select></label></div>
         <div id="tcOut"></div>
       </div>`);
     const out = () => {
@@ -450,7 +450,7 @@
     if (f.trickroom) c.push([`Trick Room · ${f.trickroom}`, `Trick Room: ${turnsLeft(f.trickroom)}<br>Slower heroes move first (priority still applies).`]);
     if (f.gravity) c.push([`Gravity · ${f.gravity}`, `Gravity: ${turnsLeft(f.gravity)}<br>Everyone is grounded, moves are more accurate, and flying moves can't be used.`]);
     if (f.terrain) c.push([`${{ electric: '⚡ Electric', psychic: '🔮 Psychic', misty: '🌫 Misty' }[f.terrain]} Terrain · ${f.terrainTurns}`,
-      `${{ electric: 'Electric', psychic: 'Psychic', misty: 'Misty' }[f.terrain]} Terrain: ${turnsLeft(f.terrainTurns)}<br>${{ electric: 'Grounded heroes: Electric moves 1.3×, and they can\'t fall asleep.', psychic: 'Grounded heroes: Psychic moves 1.3×, and they can\'t be hit by priority moves.', misty: 'Grounded heroes can\'t get status conditions or confusion, and take half damage from Dragon moves.' }[f.terrain]}`]);
+      `${{ electric: 'Electric', psychic: 'Psychic', misty: 'Misty' }[f.terrain]} Terrain: ${turnsLeft(f.terrainTurns)}<br>${{ electric: 'Grounded heroes: Energy moves 1.3×, and they can\'t fall asleep.', psychic: 'Grounded heroes: Psionic moves 1.3×, and they can\'t be hit by priority moves.', misty: 'Grounded heroes can\'t get status conditions or confusion, and take half damage from Dark moves.' }[f.terrain]}`]);
     if (f.magicroom) c.push([`Magic Room · ${f.magicroom}`, `Magic Room: ${turnsLeft(f.magicroom)}<br>Held items have no effect.`]);
     for (const s of st.sides) {
       const k = s.conditions || {}; const n = esc(s.name);

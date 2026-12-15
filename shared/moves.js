@@ -449,8 +449,65 @@ const ALLY_TARGET = ["Coaching","Helping Hand"];
 for (const n of ["Hyper Beam","Tri Attack","Swift","Focus Blast","Charge Beam","Zap Cannon","Psybeam","Steel Beam","Ice Beam","Signal Beam","Aurora Beam","Solar Beam","Flash Cannon","Electro Shot","Meteor Beam","Dazzling Gleam","Bubble Beam","Mirror Shot","Power Gem"]) if (MOVES[n]) MOVES[n].beam = true;
 for (const n of ['Swords Dance','Dragon Dance','Quiver Dance','Teeter Dance','Fiery Dance','Lunar Dance','Feather Dance','Petal Dance']) if (MOVES[n]) MOVES[n].dance = true;
 
+// ---------- MARVEL-mon types (Dec 2026) ----------
+// Real Pokémon moves for the new themed types. They're added before the retype pass, so each one's
+// Pokémon type is listed here and RETYPE below maps it to the new type.
+m('Judgment', 'Normal', 'Special', 100, 100, 10, {});
+m('Snipe Shot', 'Water', 'Special', 80, 100, 15, { crit: 1 });
+m('Triple Arrows', 'Fighting', 'Physical', 90, 100, 10, { crit: 1, sec: [{ chance: 50, boosts: { def: -1 } }, { chance: 30, volatile: 'flinch' }] });
+m('Secret Sword', 'Fighting', 'Special', 85, 100, 10, { useDef: true, slicing: true });
+m('Behemoth Blade', 'Steel', 'Physical', 100, 100, 5, { ...C, slicing: true });
+m('Behemoth Bash', 'Steel', 'Physical', 100, 100, 5, { ...C });
+m('Psyshield Bash', 'Psychic', 'Physical', 70, 90, 10, { ...C, selfBoost: { def: 1 } });
+m('Sunsteel Strike', 'Steel', 'Physical', 100, 100, 5, { ...C });
+m('Light of Ruin', 'Fairy', 'Special', 140, 90, 5, { recoil: 0.5 });
+
+// Every move keeps its Pokémon type as `origType` (used by a few move-specific rules, such as
+// Earthquake missing airborne heroes), and gets a MARVEL-mon type: its row in RETYPE, or else the
+// default for its old type.
+const DEFAULT_TYPE = {
+  Normal: 'Brawler', Fire: 'Energy', Water: 'Water', Electric: 'Energy', Grass: 'Nature', Ice: 'Crystal',
+  Fighting: 'Brawler', Poison: 'Spider', Ground: 'Nature', Flying: 'Nature', Psychic: 'Psionic', Bug: 'Spider',
+  Rock: 'Crystal', Ghost: 'Dark', Dragon: 'Beast', Dark: 'Dark', Steel: 'Technology', Fairy: 'Light',
+};
+const RETYPE = {
+  Beast: ['Body Slam', 'Hyper Fang', 'Rollout', 'Skull Bash', 'Belly Drum', 'Roar', 'Bind', 'Wrap', 'Crush Claw', 'Fury Swipes',
+    'Population Bomb', 'Tail Slap', 'Thrash', 'Slack Off', 'Bite', 'Crunch', 'Jaw Lock', 'Hone Claws', 'Snarl', 'Hyper Voice',
+    'Coil', 'Dire Claw', 'Dig', 'High Horsepower', 'Headlong Rush', 'Drill Peck', 'Brave Bird', 'Roost', 'Iron Tail'],
+  Blood: ['Super Fang', 'Pain Split', 'Bitter Blade', 'Horn Leech', 'Giga Drain', 'Drain Punch', 'Draining Kiss', 'Leech Life'],
+  Brawler: ['Rage Fist', 'Acrobatics', 'Bounce', 'Play Rough', 'U-turn', 'Bullet Punch'],
+  Cosmic: ['Swift', 'Gravity', 'Cosmic Power', 'Lunar Dance', 'Moonlight', 'Moonblast', 'Meteor Beam', 'Meteor Mash', 'Draco Meteor', 'Doom Desire'],
+  Dark: ['Mean Look', 'Covet'],
+  Energy: ['Tri Attack', 'Boomburst', 'Explosion', 'Hyper Beam', 'Dragon Pulse', 'Focus Blast'],
+  God: ['Judgment', 'Wish', 'Revival Blessing', 'Sacred Fire', 'Bolt Strike', 'Dual Wingbeat', 'Last Respects'],
+  Gun: ['Snipe Shot', 'Triple Arrows', 'Gunk Shot', 'Spike Cannon', 'Egg Bomb', 'Bullet Seed', 'Pin Missile', 'Thousand Arrows', 'Spirit Shackle',
+    'Smokescreen', 'Laser Focus', 'Zap Cannon'],
+  Light: ['Flash', 'Morning Sun', 'Light Screen', 'Solar Beam', 'Purify', 'Sunsteel Strike', 'Light of Ruin'],
+  Magic: ['Metronome', 'Substitute', 'Transform', 'Double Team', 'Lucky Chant', 'Trick Room', 'Trick', 'Magic Coat', 'Eerie Spell',
+    'Imprison', 'Magic Room', 'Future Sight', 'Mystical Fire', 'Will-O-Wisp', 'Hex', 'Poltergeist', 'Curse', 'Spirit Break', 'Aura Sphere'],
+  Nature: ['Weather Ball', 'Pollen Puff', 'Floral Healing'],
+  Psionic: ['Sing', 'Encore', 'Disable', 'Copycat', 'Attract', 'Captivate', 'Foresight', 'Mimic', 'Teeter Dance', 'Alluring Voice', 'Charm'],
+  Shield: ['Protect', 'Block', 'Shell Smash', 'Obstruct', 'Reflect', 'Barrier', 'Mirror Coat', 'Spiky Shield', 'Body Press', 'Detect',
+    'Heavy Slam', 'Iron Defense', "King's Shield", 'Wide Guard', 'Behemoth Bash', 'Psyshield Bash', 'Flash Cannon', 'Mirror Shot'],
+  Spider: ['Electroweb'],
+  Technology: ['Lock-On', 'Drill Run', 'Electro Shot', 'Magnet Rise', 'Magnetic Flux'],
+  Water: ['Splash'],
+  Weapon: ['Swords Dance', 'Night Slash', 'Kowtow Cleave', 'Sacred Sword', 'Secret Sword', 'Aerial Ace', 'Smart Strike', 'Gigaton Hammer',
+    'Anchor Shot', 'Metal Claw', 'Steel Wing', 'Dragon Hammer', 'X-Scissor', 'Snap Trap', 'Spikes', 'Psyblade', 'Behemoth Blade'],
+};
+const RETYPE_BY_MOVE = {};
+for (const [t, names] of Object.entries(RETYPE)) for (const n of names) {
+  if (!MOVES[n]) throw new Error(`RETYPE lists unknown move ${n}`);
+  if (RETYPE_BY_MOVE[n]) throw new Error(`RETYPE lists ${n} twice`);
+  RETYPE_BY_MOVE[n] = t;
+}
+for (const mv of Object.values(MOVES)) {
+  mv.origType = mv.type;
+  mv.type = RETYPE_BY_MOVE[mv.name] || DEFAULT_TYPE[mv.type];
+}
+
 // Recharge turn after Hyper Beam (not a selectable move)
-m('Recharge', 'Normal', 'Status', 0, true, 1, { special: 'rechargeturn' });
+m('Recharge', 'Brawler', 'Status', 0, true, 1, { special: 'rechargeturn', origType: 'Normal' });
 
 // ---------- Targeting (matters in doubles) ----------
 // normal: one chosen target · allFoes: every opposing fighter · all: everyone else on the field (ally too)
